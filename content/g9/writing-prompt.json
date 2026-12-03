@@ -7,7 +7,7 @@
     "ar": "استوديو الكتابة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Plan first: what is your main idea?",
@@ -257,7 +257,7 @@
           },
           "options": [
             "Because of",
-            "However",
+            "Although",
             "To solve this"
           ],
           "answer": 2,
@@ -306,64 +306,64 @@
         "ar": "تقدّم"
       },
       "session": {
-        "en": "A formal request",
-        "ar": "طلب رسمي"
+        "en": "An informal email: invitation",
+        "ar": "بريد ودّي: دعوة صديق"
       },
       "lesson": {
-        "en": "Formal: Dear… / I am writing to… / I would be grateful if… / Yours sincerely,",
-        "ar": "اكتب الطلب الرسمي بلغة مهذبة وواضحة، وتجنب الاختصارات.",
-        "example": "I would be grateful if you could extend the library hours.",
-        "more": "Avoid: wanna, gonna, thx."
+        "en": "Informal email: Hi … · Thank you for your email! · news + invitation (when and where) · Best wishes, / Take care, / See you soon,",
+        "ar": "في البريد الودّي: تحية، ثم شكر أو سؤال عن الحال، ثم خبر ودعوة مع الزمان والمكان، ثم خاتمة ودّية.",
+        "example": "Hi Maha, Thank you for your email! Would you like to come to the book fair with me on Saturday? Best wishes, Noor",
+        "more": "Informal is friendly, but still polite."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Which sentence is suitable for a formal request?",
-          "hint": "الطلب الرسمي مهذب وبلا اختصارات.",
-          "explain": "'I would be grateful if you could…' is polite and formal.",
+          "prompt": "Your friend invited you to a party, but you can't go. Which reply is friendly and polite?",
+          "hint": "الرد الودّي يشكر ثم يعتذر بلطف.",
+          "explain": "Thank your friend, then say no kindly: Thank you for inviting me, but … The other replies are rude or too cold.",
           "options": [
-            "Send me the timetable now.",
-            "Can u send the timetable?",
-            "I would be grateful if you could send me the timetable."
+            "No. I'm busy.",
+            "I refuse your invitation.",
+            "Thank you for inviting me, but I can't come this time."
           ],
           "answer": 2,
           "id": "g9-writi-s4-1"
         },
         {
           "type": "categorize",
-          "prompt": "Formal or informal?",
+          "prompt": "Friendly email or formal letter?",
           "categories": [
-            "Formal",
-            "Informal"
+            "Friendly email",
+            "Formal letter"
           ],
           "items": [
             [
-              "I look forward to your reply.",
+              "See you soon,",
               0
             ],
             [
-              "Cheers!",
+              "Yours faithfully,",
               1
             ],
             [
-              "Yours sincerely,",
+              "Thank you for your email!",
               0
             ],
             [
-              "Gotta go!",
+              "I am writing to complain about the service.",
               1
             ]
           ],
-          "hint": "فكّر: هل تكتبها لمدير المدرسة؟",
-          "explain": "Formal: look forward to your reply, Yours sincerely. Informal: Cheers, Gotta go.",
+          "hint": "تخيّل أنك تكتب إلى صديقك المقرّب.",
+          "explain": "Friendly email: See you soon, Thank you for your email! Formal letter: Yours faithfully, I am writing to complain …",
           "recovery": {
             "type": "mcq",
-            "prompt": "Which ending suits a formal email?",
-            "explain": "Formal → Yours sincerely.",
+            "prompt": "Which ending suits an email to your cousin?",
+            "explain": "Best wishes, / Take care, / See you soon, are friendly endings.",
             "options": [
-              "Yours sincerely,",
-              "See ya,",
-              "Love,"
+              "Best wishes,",
+              "Yours faithfully,",
+              "To whom it may concern,"
             ],
             "answer": 0
           },
@@ -371,34 +371,34 @@
         },
         {
           "type": "write",
-          "prompt": "Write ONE formal sentence asking the principal for permission to start a club.",
-          "model": "I would be grateful if you could allow us to start a science club.",
+          "prompt": "Write ONE sentence inviting a friend to an event. Say when and where.",
+          "model": "Would you like to come to the book fair with me on Saturday at ten?",
           "checklist": [
-            "My request is polite and clear.",
-            "I avoided informal words.",
+            "I invited my friend politely.",
+            "I said when and where.",
             "I used capital letters and full stops."
           ],
           "tips": [
-            "I would be grateful if you could …",
-            "I am writing to request …"
+            "Would you like to come to … with me?",
+            "It's on … at …"
           ],
           "id": "g9-writi-s4-3"
         },
         {
           "type": "write",
-          "prompt": "Write a formal email (5 sentences) to the principal requesting a new activity.",
-          "model": "Dear Mr Al-Ansari, I am writing to request a new chess club at our school. Many students are interested in chess. The club could meet once a week in the library. I would be grateful if you could consider this idea. Yours sincerely, Grade 9 Student Council",
+          "prompt": "Write a short informal email (4–5 sentences) to a friend: thank them, share one piece of news and invite them. Use made-up names.",
+          "model": "Hi Maha, Thank you for your email! I joined the school art club this term, and I love it. Would you like to come to our exhibition on Thursday at four? See you soon, Noor",
           "checklist": [
-            "I used a formal greeting and ending.",
-            "I stated the purpose in the first sentence.",
-            "I gave a reason.",
-            "I checked spelling and punctuation."
+            "I used a friendly greeting and ending (Best wishes, Take care or See you soon).",
+            "I shared one piece of news.",
+            "I made a clear invitation with when.",
+            "I used made-up names."
           ],
           "tips": [
-            "Dear …,",
-            "I am writing to …",
-            "I would be grateful if …",
-            "Yours sincerely,"
+            "Hi …,",
+            "Thank you for your email!",
+            "Would you like to …?",
+            "Best wishes, / See you soon,"
           ],
           "id": "g9-writi-s4-4"
         }
@@ -530,11 +530,11 @@
           "answer": [
             "Imagine a school with no litter!",
             "Litter harms animals and looks ugly.",
-            "Bins are easy to use.",
+            "Also, bins are easy to use.",
             "Let's keep our school clean together!"
           ],
           "hint": "جملة جاذبة ← سبب ← سبب ← دعوة.",
-          "explain": "Hook → reason → reason → call to action.",
+          "explain": "Hook → first reason → Also, second reason → call to action.",
           "layout": "lines",
           "recovery": {
             "type": "mcq",

@@ -7,7 +7,7 @@
     "ar": "محقق القراءة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Read the question, then find the sentence in the text that answers it.",
@@ -91,7 +91,7 @@
             },
             "options": [
               "at school",
-              "in a farm",
+              "on a farm",
               "on her balcony"
             ],
             "answer": 2
@@ -500,15 +500,15 @@
           "explain": "The text says: “The next day, he left home earlier.”",
           "recovery": {
             "type": "mcq",
-            "prompt": "Why did Reem share a sandwich?",
-            "explain": "Cause = she forgot her lunch.",
+            "prompt": "Why did Huda share a sandwich with Reem?",
+            "explain": "The cause comes before so: Reem forgot her lunch.",
             "passage": {
-              "text": "Reem forgot her lunch, so she shared her friend's sandwich."
+              "text": "Reem forgot her lunch, so her friend Huda shared a sandwich with Reem."
             },
             "options": [
-              "She forgot her lunch.",
-              "She bought one.",
-              "She was not hungry."
+              "Reem forgot her lunch.",
+              "Reem was ill.",
+              "Huda forgot her lunch."
             ],
             "answer": 0
           },
@@ -580,12 +580,12 @@
           "recovery": {
             "type": "mcq",
             "prompt": "How did Mona probably feel?",
-            "explain": "Looking down and red cheeks → embarrassed.",
+            "explain": "Forgetting words in front of others + looking down + red cheeks → embarrassed.",
             "passage": {
-              "text": "Mona looked at the floor and said nothing. Her cheeks turned red."
+              "text": "Mona forgot the words of her poem in front of the class. She looked at the floor, and her cheeks turned red."
             },
             "options": [
-              "angry",
+              "bored",
               "excited",
               "embarrassed"
             ],

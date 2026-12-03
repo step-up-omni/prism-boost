@@ -7,7 +7,7 @@
     "ar": "استوديو الكتابة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Plan first: what is your main idea?",
@@ -58,13 +58,12 @@
           "answer": [
             "My",
             "classroom",
-            "is",
-            "clean",
-            "and",
-            "bright."
+            "has",
+            "big",
+            "windows."
           ],
-          "hint": "ابدأ بالفاعل ثم الفعل is ثم الوصف.",
-          "explain": "Subject + verb + description: My classroom is clean and bright.",
+          "hint": "ابدأ بالفاعل ثم الفعل has ثم الوصف.",
+          "explain": "Subject + verb + description: My classroom has big windows.",
           "recovery": {
             "type": "mcq",
             "prompt": "Which one is a complete sentence?",
@@ -169,7 +168,7 @@
         },
         {
           "type": "write",
-          "prompt": "Write two sentences about someone you admire: one adjective and one example.",
+          "prompt": "Write two sentences about someone you admire: one adjective and one example. Use a made-up name if you write a name.",
           "model": "My grandmother is generous. She always shares food with our neighbours.",
           "checklist": [
             "I used an adjective for character.",
@@ -184,7 +183,7 @@
         },
         {
           "type": "write",
-          "prompt": "Write a short description (3 sentences) of a good friend.",
+          "prompt": "Write a short description (3 sentences) of a good friend. Use a made-up name.",
           "model": "My friend is kind and funny. We study together after school. He always shares his books with me.",
           "checklist": [
             "I described looks or character.",
@@ -238,9 +237,9 @@
         },
         {
           "type": "gap_fill",
-          "prompt": "Ali plays football ___ his sister plays basketball.",
-          "hint": "الفكرتان متشابهتان (كلاهما يمارس رياضة).",
-          "explain": "Similar ideas → and.",
+          "prompt": "Ali likes football ___ he likes basketball, too.",
+          "hint": "الفكرتان متشابهتان: يحب هذه ويحب تلك أيضًا.",
+          "explain": "Similar ideas → and. too also shows that the second idea is similar.",
           "recovery": {
             "type": "mcq",
             "prompt": "It was sunny ___ warm.",
@@ -486,7 +485,7 @@
         "en": "A note: greeting (Hi…,) + message + ending (See you soon, …)",
         "ar": "الرسالة القصيرة تبدأ بتحية، ثم الرسالة، ثم خاتمة.",
         "example": "Hi Omar, Can you bring my book tomorrow? Thanks, Salem",
-        "more": "Use the friend's name, not your full personal details."
+        "more": "Use made-up names. Never write your real address or phone number."
       },
       "items": [
         {
@@ -544,13 +543,13 @@
         },
         {
           "type": "write",
-          "prompt": "Write a short note (3–4 sentences) to a friend about a school event. Include a greeting and an ending.",
+          "prompt": "Write a short note (3–4 sentences) to a friend about a school event. Include a greeting and an ending. Use made-up names.",
           "model": "Hi Mona, Our school has a book fair on Wednesday. You can buy and exchange books. Would you like to go with me? See you soon, Sara",
           "checklist": [
             "I wrote a greeting and an ending.",
             "I said what, when and where.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I used made-up names.",
+            "I used capital letters and full stops."
           ],
           "tips": [
             "Hi …,",

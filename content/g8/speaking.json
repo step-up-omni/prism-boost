@@ -7,7 +7,7 @@
     "ar": "تحدّث بثقة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Listen to the model, then say it slowly and clearly.",
@@ -84,7 +84,7 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Talk about your last weekend: where you went, what you did and how it was.",
+          "prompt": "Talk about a weekend (real or invented): where you went, what you did and how it was.",
           "model": "Last weekend, I went to the desert with my family. We had a barbecue and looked at the stars. It was amazing.",
           "checklist": [
             "I answered the question.",
@@ -238,7 +238,7 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Invite a friend to an event. Say what, when and where.",
+          "prompt": "Invite a friend (use a made-up name) to an event. Say what, when and where.",
           "model": "Would you like to come to the science fair with me? It's on Thursday at ten in the main hall.",
           "checklist": [
             "I answered the question.",

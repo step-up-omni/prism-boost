@@ -7,7 +7,7 @@
     "ar": "بنّاء الكلمات"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Use the words around a new word to guess its meaning.",
@@ -88,8 +88,8 @@
         },
         {
           "type": "mcq",
-          "prompt": "A person who travels on a bus or plane is a ___.",
-          "hint": "ليس هو من يقود المركبة.",
+          "prompt": "A person who pays for a ticket to travel on a bus or plane is a ___.",
+          "hint": "هو من يشتري التذكرة، لا من يقود المركبة.",
           "explain": "passenger = a traveller. pilot = flies the plane. porter = carries bags.",
           "recovery": {
             "type": "mcq",
@@ -239,7 +239,7 @@
         },
         {
           "type": "mcq",
-          "prompt": "Choose the best word: 'Turtles are ___ animals, so we must protect their beaches.'",
+          "prompt": "Choose the best word: 'Sea turtles are ___ animals, so we must protect their beaches.'",
           "hint": "انتبه: endangered ليست dangerous.",
           "explain": "endangered = in danger of disappearing. dangerous = can hurt you. domestic = lives with people.",
           "options": [
@@ -317,8 +317,8 @@
         },
         {
           "type": "mcq",
-          "prompt": "How does Reem feel? 'Reem's sister got the highest mark in the class.'",
-          "hint": "ما الشعور الإيجابي تجاه نجاح أختها؟",
+          "prompt": "Reem's sister got the highest mark in the class. Reem smiled and hugged her sister. How did Reem feel?",
+          "hint": "ابتسمت ريم وعانقت أختها؛ ما الشعور الذي يدل عليه ذلك؟",
           "explain": "proud = happy about someone's success. We feel proud of our family when they work hard.",
           "recovery": {
             "type": "mcq",
@@ -332,7 +332,7 @@
             "answer": 0
           },
           "options": [
-            "jealous",
+            "scared",
             "proud",
             "bored"
           ],
@@ -651,7 +651,7 @@
           "explain": "pearl diving = swimming down to collect oysters with pearls.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Sadu is a traditional Bedouin ___ of weaving.",
+            "prompt": "Sadu weaving is a traditional Bedouin ___.",
             "explain": "Sadu weaving is a handmade craft.",
             "options": [
               "craft",

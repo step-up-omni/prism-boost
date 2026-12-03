@@ -7,7 +7,7 @@
     "ar": "بنّاء الكلمات"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Use the words around a new word to guess its meaning.",
@@ -191,12 +191,12 @@
           "prompt": "Put the morning actions in a sensible order.",
           "answer": [
             "wake up",
-            "wash my face",
+            "get up",
             "get dressed",
             "leave home"
           ],
           "hint": "ماذا تفعل أولًا عندما تستيقظ؟",
-          "explain": "A logical morning: wake up → wash my face → get dressed → leave home.",
+          "explain": "wake up (open your eyes) → get up (leave your bed) → get dressed → leave home. Each step must happen before the next.",
           "layout": "lines",
           "recovery": {
             "type": "mcq",
@@ -285,7 +285,7 @@
               0
             ],
             [
-              "cucumber",
+              "carrot",
               1
             ],
             [
@@ -298,7 +298,7 @@
             ]
           ],
           "hint": "الفاكهة غالبًا حلوة المذاق ونأكلها وحدها.",
-          "explain": "Mango and dates are fruit. Cucumber and onion are vegetables.",
+          "explain": "Mango and dates are fruit. Carrots and onions are vegetables.",
           "id": "g7-vocab-s3-1"
         },
         {

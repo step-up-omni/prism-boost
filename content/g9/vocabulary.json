@@ -7,7 +7,7 @@
     "ar": "بنّاء الكلمات"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Use the words around a new word to guess its meaning.",
@@ -297,12 +297,12 @@
           "options": [
             "watched",
             "looked",
-            "saw"
+            "heard"
           ],
           "answer": 0,
           "optionHints": {
-            "saw": "saw تدل على رؤية سريعة.",
-            "looked": "looked تحتاج at بعدها."
+            "heard": "heard للسماع لا للمشاهدة.",
+            "looked": "looked تحتاج at بعدها، ولا تناسب مشاهدة مباراة."
           },
           "id": "g9-vocab-s3-2"
         },
@@ -577,112 +577,120 @@
         "ar": "ارتقِ"
       },
       "session": {
-        "en": "Formal and informal words",
-        "ar": "الكلمات الرسمية وغير الرسمية"
+        "en": "Words for friendly emails",
+        "ar": "كلمات البريد الودّي"
       },
       "lesson": {
-        "en": "Formal words fit letters and reports; informal words fit friends and chats.",
-        "ar": "نستخدم الكلمات الرسمية في الرسائل والتقارير، وغير الرسمية مع الأصدقاء.",
-        "example": "informal: get · formal: receive · informal: help · formal: assist",
-        "more": "start → begin / commence · ask → request · need → require"
+        "en": "Friendly emails: Hi … · How are you? · Thank you for your email. · Best wishes, / Take care, / See you soon,",
+        "ar": "في البريد الودّي إلى صديق نستخدم عبارات بسيطة ولطيفة للتحية والسؤال عن الحال والشكر والختام.",
+        "example": "Hi Reem, How are you? Thank you for your email. See you soon, Mona",
+        "more": "Take care = I hope you stay well · Best wishes = I wish you good things · See you soon = we will meet soon"
       },
       "items": [
         {
           "type": "match",
-          "prompt": "Match the informal word with the formal word.",
+          "prompt": "Match each phrase with its job.",
           "pairs": [
             [
-              "get",
-              "receive"
+              "Hi Omar,",
+              "starts the email"
             ],
             [
-              "help",
-              "assist"
+              "Thank you for your email.",
+              "thanks your friend"
             ],
             [
-              "ask for",
-              "request"
+              "See you soon,",
+              "ends the email"
             ]
           ],
-          "hint": "ابحث عن الكلمة ذات المعنى نفسه في أسلوب رسمي.",
-          "explain": "get → receive, help → assist, ask for → request.",
+          "hint": "فكّر: أين تضع كل عبارة في البريد؟",
+          "explain": "Hi + name starts the email. Thank you for your email thanks your friend. See you soon, ends the email.",
           "id": "g9-vocab-s6-1"
         },
         {
           "type": "mcq",
-          "prompt": "Which sentence suits a formal email to a school principal?",
-          "hint": "الرسالة إلى مدير المدرسة رسمية.",
-          "explain": "Formal: I would like to request… Informal: wanna, hey.",
+          "prompt": "Your friend is ill. Which ending is the kindest?",
+          "hint": "اختر خاتمة تتمنى فيها لصديقك السلامة.",
+          "explain": "Take care, = I hope you stay well. It is a kind ending when a friend is ill. Hi Salem, starts an email; How are you? is a question.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Choose the formal ending for a letter.",
-            "explain": "Yours sincerely is formal.",
+            "prompt": "Which sentence asks how your friend is?",
+            "explain": "How are you? is a friendly question. See you soon, and Best wishes, are endings.",
             "options": [
-              "Yours sincerely,",
-              "See ya!",
-              "Bye for now!"
+              "How are you?",
+              "See you soon,",
+              "Best wishes,"
             ],
             "answer": 0
           },
           "options": [
-            "I wanna meet you.",
-            "I would like to request a meeting.",
-            "Hey, can we meet?"
+            "Hi Salem,",
+            "Take care,",
+            "How are you?"
           ],
           "answer": 1,
+          "optionHints": {
+            "Hi Salem,": "Hi تأتي في بداية البريد لا في نهايته.",
+            "How are you?": "هذا سؤال، وليس خاتمة."
+          },
           "id": "g9-vocab-s6-2"
         },
         {
           "type": "gap_fill",
-          "prompt": "Students are ___ to wear their uniform.",
-          "hint": "أسلوب لائحة رسمية.",
-          "explain": "required = must (formal). Another example: A passport is required for the trip.",
+          "prompt": "Thank you ___ your email!",
+          "hint": "نقول Thank you for …",
+          "explain": "Thank you for + noun: Thank you for your email. Another example: Thank you for the lovely gift.",
           "recovery": {
             "type": "mcq",
-            "prompt": "The meeting will ___ at 9 a.m.",
-            "explain": "Formal → begin.",
+            "prompt": "I'm writing ___ tell you about my holiday.",
+            "explain": "writing to + verb: I'm writing to tell you …",
             "options": [
-              "kick off",
-              "begin",
-              "get going"
+              "for",
+              "to",
+              "at"
             ],
             "answer": 1
           },
           "options": [
-            "required",
-            "wanted",
-            "liked"
+            "for",
+            "of",
+            "at"
           ],
           "answer": 0,
+          "optionHints": {
+            "of": "لا نقول Thank you of.",
+            "at": "at لا تأتي بعد Thank you."
+          },
           "id": "g9-vocab-s6-3"
         },
         {
           "type": "categorize",
-          "prompt": "Formal or informal?",
+          "prompt": "Start or end of a friendly email?",
           "categories": [
-            "Formal",
-            "Informal"
+            "Start",
+            "End"
           ],
           "items": [
             [
-              "I apologise for the delay.",
+              "Hi Omar,",
               0
             ],
             [
-              "Sorry I'm late!",
+              "Best wishes,",
               1
             ],
             [
-              "Please find attached the report.",
+              "How are you?",
               0
             ],
             [
-              "Here's the file.",
+              "Take care,",
               1
             ]
           ],
-          "hint": "تخيّل لمن تُكتب الجملة.",
-          "explain": "Formal: apologise, please find attached. Informal: sorry I'm late, here's the file.",
+          "hint": "التحية والسؤال عن الحال في البداية، والتمنيات في النهاية.",
+          "explain": "Start: Hi Omar, How are you? End: Best wishes, Take care,",
           "id": "g9-vocab-s6-4"
         }
       ]

@@ -6,13 +6,14 @@ Interactive English skill remediation for Grades 7–9. Powered by **Skill Prism
 ## How it works
 - Static web app for **GitHub Pages** only — no Firebase, database, accounts, APIs or paid services.
 - 18 paths: grades `7 | 8 | 9` × skills `listening · speaking · comprehension · vocabulary · grammar · writing-prompt`.
-- Direct links used by Skill Prism: `https://<pages-url>/?grade=8&skill=comprehension`
+- Live site: https://step-up-omni.github.io/prism-boost/
+- Direct links used by Skill Prism: `https://step-up-omni.github.io/prism-boost/?grade=8&skill=comprehension` (grades 7–9 × listening, speaking, comprehension, vocabulary, grammar, writing-prompt)
 - 432 activities: 18 paths × 3 levels (Start / Grow / Rise) × 2 sessions × 4 activities = 108 sessions.
 - Six experiences: Sound Explorer, Speak with Confidence, Reading Detective, Word Builder, Grammar Lab, Writing Studio.
 - Smart Error Recovery: hint linked to the error → second try → explanation with a new example → short remedial task.
 - Prism Power visual identity: inline-SVG glass prism, spectrum lights up with progress; light mode for low-power devices and Reduce Motion.
 - Links carry no names, marks or personal data. Only session statuses stay on the device.
-- Governance: all packs are **drafts**; students see «قريبًا» until a pack is approved (see `content/README.md`). Reviewers: add `&preview=1`.
+- Governance: all 18 packs were reviewed and **approved** by the owner on 2026-12-03 (manifest `approved` + pack `reviewed`). A pack set back to draft shows «قريبًا» again (see `content/README.md`). Reviewers: add `&preview=1`.
 
 ## Structure
 | Path | Purpose |
@@ -33,4 +34,4 @@ npm run validate    # content checks
 npm run serve       # http://localhost:8080/?grade=8&skill=grammar
 ```
 
-Publishing to GitHub Pages and merging to `main` happen only with the owner's approval.
+Published from `main` to GitHub Pages with the owner's approval (see `docs/final-release.md`). Further changes go through a branch and the owner's review.

@@ -7,8 +7,8 @@ The link from Skill Prism `?grade=8&skill=comprehension` opens `content/g8/compr
 ## Governance — listed is not approved
 | State | Manifest entry | Pack `status` | Students see |
 |---|---|---|---|
-| Draft (now) | `{ "status": "draft" }` | `"draft"` | «قريبًا» |
-| Approved | `{ "status": "approved" }` | `"reviewed"` | the path |
+| Draft | `{ "status": "draft" }` | `"draft"` | «قريبًا» |
+| Approved (all 18 now) | `{ "status": "approved" }` | `"reviewed"` | the path |
 
 Both must agree; `npm run validate` fails if the manifest says approved but the pack is not reviewed.
 Reviewers open any draft with `&preview=1` (a banner says it is not approved). Never approve a pack without a human pedagogical and language review.

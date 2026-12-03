@@ -133,7 +133,7 @@ Totals: **432 activities**, **162 recovery tasks**.
 | Grow | Choosing the precise word — اختيار الكلمة الدقيقة | gap_fill | gap_fill +R | mcq +R | match |
 | Grow | Collocations for study and life — التلازمات اللفظية | gap_fill | match +R | gap_fill +R | mcq |
 | Rise | Technology and study skills — التقنية ومهارات الدراسة | mcq | mcq +R | categorize +R | mcq |
-| Rise | Formal and informal words — الكلمات الرسمية وغير الرسمية | match | mcq +R | gap_fill +R | categorize |
+| Rise | Words for friendly emails — كلمات البريد الودّي | match | mcq +R | gap_fill +R | categorize |
 
 ## G7 · Grammar Lab (grammar)
 
@@ -188,7 +188,7 @@ Totals: **432 activities**, **162 recovery tasks**.
 | Grow | so, because and but — so وbecause وbut | gap_fill | gap_fill +R | write | write |
 | Grow | Topic sentence and support — الجملة المفتاحية والتفاصيل الداعمة | mcq | mcq +R | write | write |
 | Rise | Writing instructions — كتابة التعليمات | mcq | order·lines +R | write | write |
-| Rise | A short email — رسالة بريد إلكتروني قصيرة | mcq | order·lines +R | write | write |
+| Rise | A short email to a friend — بريد إلكتروني قصير إلى صديق | mcq | order·lines +R | write | write |
 
 ## G9 · Writing Studio (writing-prompt)
 
@@ -197,7 +197,7 @@ Totals: **432 activities**, **162 recovery tasks**.
 | Start | Opinion and reasons — الرأي والأسباب | mcq | order·lines +R | write | write |
 | Start | Contrast: however and although — التعارض: however وalthough | spot | gap_fill +R | write | write |
 | Grow | Problem and solution — المشكلة والحل | mcq | gap_fill +R | write | write |
-| Grow | A formal request — طلب رسمي | mcq | categorize +R | write | write |
+| Grow | An informal email: invitation — بريد ودّي: دعوة صديق | mcq | categorize +R | write | write |
 | Rise | Writing a summary sentence — كتابة جملة تلخيصية | mcq | mcq +R | write | write |
 | Rise | A persuasive paragraph — فقرة إقناعية | mcq | order·lines +R | write | write |
 

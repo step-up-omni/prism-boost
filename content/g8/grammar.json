@@ -7,7 +7,7 @@
     "ar": "مختبر القواعد"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Look at the subject and the time words before you choose.",
@@ -259,7 +259,7 @@
       "lesson": {
         "en": "Short adjectives: tall → taller → the tallest · Long adjectives: more / the most interesting",
         "ar": "للصفات القصيرة نضيف er وest، وللطويلة نستخدم more وthe most.",
-        "example": "A bus is bigger than a car. Doha Tower is one of the tallest buildings here.",
+        "example": "A bus is bigger than a car. This is the tallest building in our town.",
         "more": "Irregular: good → better → the best; bad → worse → the worst."
       },
       "items": [

@@ -3,58 +3,58 @@
   "note": "Governance: listing a pack here does NOT publish it. Students see a pack only when its entry has \"status\": \"approved\" AND the pack file itself has \"status\": \"reviewed\". Draft packs can be previewed by reviewers with &preview=1.",
   "packs": {
     "g7/listening": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/listening": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/listening": {
-      "status": "draft"
+      "status": "approved"
     },
     "g7/speaking": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/speaking": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/speaking": {
-      "status": "draft"
+      "status": "approved"
     },
     "g7/comprehension": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/comprehension": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/comprehension": {
-      "status": "draft"
+      "status": "approved"
     },
     "g7/vocabulary": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/vocabulary": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/vocabulary": {
-      "status": "draft"
+      "status": "approved"
     },
     "g7/grammar": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/grammar": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/grammar": {
-      "status": "draft"
+      "status": "approved"
     },
     "g7/writing-prompt": {
-      "status": "draft"
+      "status": "approved"
     },
     "g8/writing-prompt": {
-      "status": "draft"
+      "status": "approved"
     },
     "g9/writing-prompt": {
-      "status": "draft"
+      "status": "approved"
     }
   }
 }

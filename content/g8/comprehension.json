@@ -7,7 +7,7 @@
     "ar": "محقق القراءة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Read the question, then find the sentence in the text that answers it.",
@@ -553,7 +553,7 @@
       "lesson": {
         "en": "Facts can be proved. Opinions use words like best, beautiful, should, I think.",
         "ar": "الحقائق يمكن إثباتها، والآراء تستخدم كلمات مثل best وshould وI think.",
-        "example": "Fact: The souq opens at 4 p.m. Opinion: It's the most exciting place in the city.",
+        "example": "Fact: The souq is in the centre of Doha. Opinion: It's the most exciting place in the city.",
         "more": "Numbers and dates are usually facts."
       },
       "items": [
@@ -590,7 +590,7 @@
             "answer": 2
           },
           "options": [
-            "The souq opens in the afternoon.",
+            "The souq has small restaurants.",
             "It is in the centre of Doha.",
             "The food there is delicious."
           ],
@@ -606,7 +606,7 @@
           ],
           "items": [
             [
-              "The souq opens in the afternoon.",
+              "The souq is in the centre of Doha.",
               0
             ],
             [
@@ -614,7 +614,7 @@
               1
             ],
             [
-              "You can buy spices and perfume there.",
+              "You can buy spices there.",
               0
             ],
             [
@@ -623,7 +623,7 @@
             ]
           ],
           "hint": "هل يمكن إثباتها؟",
-          "explain": "Opening times and products are facts. 'beautiful' and 'best' are opinions.",
+          "explain": "The place and the products are facts. 'beautiful' and 'best' are opinions.",
           "recovery": {
             "type": "mcq",
             "prompt": "Is this a fact or an opinion?",
@@ -658,7 +658,7 @@
         }
       ],
       "passage": {
-        "text": "Souq Waqif is in the centre of Doha. It opens in the afternoon and has many spice shops. In my opinion, it is the most exciting place in Doha. The food there is delicious, and everyone should visit it."
+        "text": "Souq Waqif is in the centre of Doha. It has many spice shops and small restaurants. In my opinion, it is the most exciting place in Doha. The food there is delicious, and everyone should visit it."
       }
     }
   ]

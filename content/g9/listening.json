@@ -7,7 +7,7 @@
     "ar": "مستكشف الأصوات"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Read the question first, so you know what to listen for.",
@@ -41,7 +41,7 @@
           "type": "mcq",
           "prompt": "Where are the speakers?",
           "hint": "ابحث عن كلمات مثل medicine وtablets.",
-          "explain": "Clues: “Take two tablets a day after meals” and “cough medicine” → a pharmacy.",
+          "explain": "Clues: “Take two tablets a day after meals” and “cough tablets” → a pharmacy.",
           "options": [
             "at a restaurant",
             "at a pharmacy",
@@ -127,7 +127,7 @@
         }
       ],
       "passage": {
-        "audioText": "Good afternoon. I need something for a bad cough. — Try this cough medicine. Take two tablets a day after meals, and drink lots of warm water."
+        "audioText": "Good afternoon. I need something for a bad cough. — Try these cough tablets. Take two tablets a day after meals, and drink lots of warm water."
       }
     },
     {

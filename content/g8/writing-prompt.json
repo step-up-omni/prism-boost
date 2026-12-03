@@ -7,7 +7,7 @@
     "ar": "استوديو الكتابة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Plan first: what is your main idea?",
@@ -487,25 +487,25 @@
         "ar": "ارتقِ"
       },
       "session": {
-        "en": "A short email",
-        "ar": "رسالة بريد إلكتروني قصيرة"
+        "en": "A short email to a friend",
+        "ar": "بريد إلكتروني قصير إلى صديق"
       },
       "lesson": {
-        "en": "Email: greeting · reason for writing · details · polite ending",
-        "ar": "البريد الإلكتروني: تحية، وسبب الكتابة، والتفاصيل، وخاتمة مهذبة.",
-        "example": "Dear Mr Saleh, I am writing to ask about the science club.",
-        "more": "Teachers → Dear Mr / Ms + surname; friends → Hi + name"
+        "en": "Friendly email: Hi + name, · Thank you for your email. / How are you? · your news · Take care, / See you soon, / Best wishes,",
+        "ar": "البريد الودّي إلى صديق: تحية بالاسم، ثم شكر أو سؤال عن الحال، ثم خبرك، ثم خاتمة ودّية.",
+        "example": "Hi Nasser, How are you? I have a new bike. Take care, Hamad",
+        "more": "Use made-up names. Never write your real address or phone number."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Which opening suits an email to a teacher?",
-          "hint": "المعلمة تستحق أسلوبًا مهذبًا.",
-          "explain": "Teachers → Dear Ms / Mr + name. 'Hey' and 'Yo' are too informal.",
+          "prompt": "Which sentence asks about your friend?",
+          "hint": "اختر السؤال الودّي عن أحوال صديقك.",
+          "explain": "Friendly emails ask about the friend: How are you? How was your trip? The other two are for formal letters.",
           "options": [
-            "Dear Ms Huda,",
-            "Yo!",
-            "Hey Huda!"
+            "How was your trip?",
+            "Yours faithfully,",
+            "I am writing to request information."
           ],
           "answer": 0,
           "id": "g8-writi-s6-1"
@@ -514,22 +514,22 @@
           "type": "order",
           "prompt": "Put the email in order.",
           "answer": [
-            "Dear Mr Khalid,",
-            "I am writing to ask about the trip.",
-            "What time does the bus leave?",
-            "Thank you, Rashid"
+            "Hi Khalid,",
+            "Thank you for your email.",
+            "Yes, I can come to the science fair on Thursday.",
+            "See you soon, Rashid"
           ],
-          "hint": "تحية ← سبب الكتابة ← سؤال ← خاتمة.",
-          "explain": "Greeting → purpose → question → polite ending.",
+          "hint": "تحية ← شكر على رسالته ← الرد ← خاتمة.",
+          "explain": "Greeting → thanks → answer → friendly ending.",
           "layout": "lines",
           "recovery": {
             "type": "mcq",
-            "prompt": "Which sentence states the reason for writing?",
-            "explain": "I am writing to… = the purpose.",
+            "prompt": "Which is a friendly ending for an email?",
+            "explain": "Friendly endings: Take care, / See you soon, / Best wishes,",
             "options": [
-              "Thank you.",
+              "Yours faithfully,",
               "Dear Sir,",
-              "I am writing to ask about the exam."
+              "Take care,"
             ],
             "answer": 2
           },
@@ -537,34 +537,35 @@
         },
         {
           "type": "write",
-          "prompt": "Write the first sentence of an email to your teacher asking for help.",
-          "model": "Dear Ms Noor, I am writing to ask for help with the maths homework.",
+          "prompt": "Write the first two lines of an email to a friend: a greeting and a friendly question. Use a made-up name.",
+          "model": "Hi Salem, How are you? How was your weekend?",
           "checklist": [
-            "I used a polite greeting.",
-            "I stated my reason for writing.",
+            "I started with Hi + a made-up name.",
+            "I asked a friendly question.",
             "I used capital letters and full stops."
           ],
           "tips": [
-            "Dear Mr / Ms …,",
-            "I am writing to …"
+            "Hi …,",
+            "How are you?",
+            "How was your …?"
           ],
           "id": "g8-writi-s6-3"
         },
         {
           "type": "write",
-          "prompt": "Write a short email (4–5 sentences) to your teacher asking about a school trip.",
-          "model": "Dear Mr Saleh, I am writing to ask about the trip to the museum. What time will we leave school? Do we need to bring lunch? Thank you for your help. Best wishes, Ali",
+          "prompt": "Write a short email (3–4 sentences) to a friend about your weekend. Use made-up names. End with Take care, See you soon or Best wishes.",
+          "model": "Hi Salem, How are you? Last weekend, I visited my grandparents and we had a big lunch. It was fun! See you soon, Faisal",
           "checklist": [
-            "I used a suitable greeting and ending.",
-            "I stated the purpose.",
-            "I asked clear questions.",
-            "I checked spelling and punctuation."
+            "I wrote a greeting and a friendly ending.",
+            "I shared one piece of news.",
+            "I used made-up names.",
+            "I checked my spelling."
           ],
           "tips": [
-            "Dear …,",
-            "I am writing to …",
-            "Could you tell me …?",
-            "Thank you …"
+            "Hi …,",
+            "How are you?",
+            "Last weekend, I …",
+            "See you soon, / Take care, / Best wishes,"
           ],
           "id": "g8-writi-s6-4"
         }

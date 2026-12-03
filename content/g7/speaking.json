@@ -7,7 +7,7 @@
     "ar": "تحدّث بثقة"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Listen to the model, then say it slowly and clearly.",
@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "My name is… / I'm… years old. / I'm in Grade 7. / I like…",
-        "ar": "عرّف نفسك بجمل قصيرة كاملة. استخدم اسمًا وعمرًا افتراضيين إن أردت.",
+        "ar": "عرّف نفسك بجمل قصيرة كاملة، واستخدم دائمًا اسمًا وعمرًا خياليين.",
         "example": "Hello! My name is Ali. I'm twelve. I'm in Grade 7.",
         "more": "Say 'Nice to meet you' when you meet someone new."
       },
@@ -61,7 +61,7 @@
             "I said it again without looking."
           ],
           "tips": [
-            "Use a made-up name if you like.",
+            "Use a made-up name and age.",
             "Your voice is not recorded or saved."
           ],
           "id": "g7-speak-s1-2"
@@ -88,7 +88,7 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Introduce yourself in three sentences: name (made-up is fine), age, and one thing you like.",
+          "prompt": "Introduce yourself in three sentences: a made-up name, a made-up age and one thing you like.",
           "model": "Hi, I'm Sara. I'm thirteen years old. I like drawing because it relaxes me.",
           "checklist": [
             "I answered the question.",
@@ -323,7 +323,7 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Describe your favourite room at home in three sentences.",
+          "prompt": "Describe a favourite room in three sentences. It can be real or imaginary.",
           "model": "My favourite room is the living room. It is big and bright. There is a comfortable sofa where my family sits together.",
           "checklist": [
             "I answered the question.",

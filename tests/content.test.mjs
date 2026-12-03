@@ -21,11 +21,11 @@ test("exactly 432 activities: 18 paths × 3 levels × 2 sessions × 4", () => {
   assert.equal(all.length, 432);
   assert.equal(packs.reduce((n, x) => n + x.p.sets.length, 0), 108, "108 sessions");
 });
-test("every pack is valid and still a draft; listing ≠ approval", () => {
+test("every pack is valid, human-reviewed and approved in the manifest (both are required to go live)", () => {
   for (const { g, s, p } of packs) {
     assert.deepEqual(validatePack(p, { grade: g, skill: s }), [], `g${g}/${s}`);
-    assert.equal(p.status, "draft");
-    assert.deepEqual(manifest.packs[`g${g}/${s}`], { status: "draft" });
+    assert.equal(p.status, "reviewed");
+    assert.deepEqual(manifest.packs[`g${g}/${s}`], { status: "approved" });
   }
 });
 test("no duplicate activities (ids or content)", () => {
@@ -79,6 +79,17 @@ test("cultural and values screen", () => {
 test("no prompt asks for real personal data", () => {
   const pii = /\b(real name|surname|full name|home address|your address|phone number|email address|password is)\b/i;
   for (const { it } of all) assert.ok(!pii.test(it.prompt), it.id);
+});
+test("tasks that need names or personal details require made-up data", () => {
+  const needsData = /\b(introduce yourself|note|email|invite a friend|a good friend|someone you admire)\b/i;
+  for (const { it } of all) if (["speak", "write"].includes(it.type) && needsData.test(it.prompt))
+    assert.ok(/made-up|imaginary|invented/i.test(it.prompt), `${it.id}: ${it.prompt}`);
+});
+test("no formal-email practice: emails are friendly and use Best wishes / Take care / See you soon", () => {
+  for (const { it } of all) if (["speak", "write"].includes(it.type) && /email/i.test(it.prompt)) {
+    assert.ok(!/Dear (Mr|Ms|Sir|Madam)|Yours (sincerely|faithfully)|I am writing to/i.test(it.model), it.id);
+    if (/short email|informal email/i.test(it.prompt)) assert.ok(/(Best wishes|Take care|See you soon),/.test(it.model), it.id);
+  }
 });
 test("speaking/writing never gate on word count and always offer a checklist + model", () => {
   for (const { it } of all) if (["speak", "write"].includes(it.type)) {

@@ -7,7 +7,7 @@
     "ar": "مستكشف الأصوات"
   },
   "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
-  "status": "draft",
+  "status": "reviewed",
   "learn": [
     {
       "en": "Read the question first, so you know what to listen for.",
@@ -90,10 +90,10 @@
           "explain": "The speaker says: “He must return it next week.” So he did not return it the same day.",
           "recovery": {
             "type": "mcq",
-            "prompt": "When must the DVD go back?",
+            "prompt": "When must the book go back?",
             "explain": "by Sunday = no later than Sunday.",
             "passage": {
-              "audioText": "I must return the DVD by Sunday."
+              "audioText": "I must return the library book by Sunday."
             },
             "options": [
               "next month",
@@ -423,7 +423,7 @@
             "answer": 1
           },
           "options": [
-            "a towel",
+            "a cap",
             "a swimsuit",
             "a notebook"
           ],
