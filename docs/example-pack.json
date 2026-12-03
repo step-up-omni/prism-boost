@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "skill": "comprehension",
+  "title": { "en": "[Pack title]", "ar": "[عنوان المسار]" },
+  "curriculumRef": "[Curriculum reference: term · unit · lesson]",
+  "status": "draft",
+  "learn": [
+    { "en": "[Short strategy tip in English]", "ar": "[شرح مختصر بالعربية]" }
+  ],
+  "sets": [
+    {
+      "id": "set-1",
+      "level": 1,
+      "title": { "en": "[Set title]", "ar": "[عنوان المجموعة]" },
+      "passage": { "text": "[Reading passage]" },
+      "items": [
+        { "type": "mcq", "prompt": "[Question]", "options": ["[A]", "[B]", "[C]"], "answer": 0,
+          "feedback": { "correct": "[Why it is right]", "wrong": "[Hint]" }, "explain": "[Optional explanation]" },
+        { "type": "true_false", "prompt": "[Statement]", "answer": true },
+        { "type": "gap_fill", "prompt": "[Sentence with ___ ]", "options": ["[a]", "[b]"], "answer": 1 },
+        { "type": "order", "prompt": "[Put the words in order]", "answer": ["[w1]", "[w2]", "[w3]"] },
+        { "type": "match", "prompt": "[Match]", "pairs": [["[word 1]", "[meaning 1]"], ["[word 2]", "[meaning 2]"]] },
+        { "type": "speak", "prompt": "[Say the sentence]", "model": "[Model sentence]", "tips": ["[Tip]"] },
+        { "type": "write", "prompt": "[Writing task]", "minWords": 40, "checklist": ["[Criterion 1]", "[Criterion 2]"], "model": "[Model answer]" }
+      ]
+    }
+  ]
+}

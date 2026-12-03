@@ -1,0 +1,5 @@
+{
+  "schemaVersion": 1,
+  "note": "List each published pack as \"g<grade>/<skill>\": true. Packs not listed show as «قريبًا» on the home page; their links keep working once the pack is added.",
+  "packs": {}
+}
