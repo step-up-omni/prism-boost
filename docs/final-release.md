@@ -52,4 +52,23 @@ Every task that asks for personal details now requires made-up data: introducing
 All 18 packs: manifest `{ "status": "approved" }` + pack `"status": "reviewed"`. The validator still enforces that both must agree.
 
 ## 6. Tests after the corrections
-See section 7, filled in after the publish.
+| Check | Result | Evidence |
+|---|---|---|
+| Unit, content and quality gates (`npm test`) | 31/31 pass, including the 2 new gates (made-up data; no formal emails) | `tests/` |
+| Validator (`npm run validate`) | 18 packs, 0 errors, 18 approved | — |
+| Counts | 432 activities + 162 recovery = 594; 108 sessions; 18 paths | `docs/content-map.md` |
+| Local e2e in student mode (no preview), desktop + iPhone 13 | 108 + 108 sessions played; 18/18 links live; 5/5 invalid links show the notice | `evidence/e2e_release_*.log` |
+| **Published site** e2e, desktop + iPhone 13 | **all checks passed**: 18/18 direct links open the live path (6 sessions, **no «قريبًا»**, no draft banner); 216 sessions played (errors, hints and recovery included); card generated; storage holds statuses only; 0 external requests; 0 console errors; no horizontal scroll on phone | `evidence/e2e_live_site_*.log`, `evidence/live_*.jpg` |
+
+The first local release run flagged «قريبًا» on the home page. It was a false positive: the word appears inside «تقريبًا» ("about 3 to 5 minutes"). The check now matches the standalone word, and the rerun passed (`evidence/e2e_release_links_recheck_*.log`).
+
+## 7. Publishing
+- `main` was fast-forwarded to the approved commit (no merge conflicts; `main` held only the initial commit).
+- GitHub Pages is served from the `gh-pages` branch (same commit as `main`); the "pages build and deployment" workflow succeeded.
+- Links for Skill Prism are unchanged: `https://step-up-omni.github.io/prism-boost/?grade=<7|8|9>&skill=<listening|speaking|comprehension|vocabulary|grammar|writing-prompt>`
+
+## 8. Remaining limits
+- Tested in Chromium (desktop and iPhone 13 emulation), not on physical phones or Safari.
+- Speech recognition was simulated; the browser voices and the phone share menu vary by device.
+- Session length (3–5 min) is an estimate, not measured with students.
+- Future updates: change `main`, then update `gh-pages` to the same commit; GitHub republishes automatically.
