@@ -3,10 +3,10 @@
   "grade": 8,
   "skill": "writing-prompt",
   "title": {
-    "en": "Writing",
-    "ar": "الكتابة"
+    "en": "Writing Studio",
+    "ar": "استوديو الكتابة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,140 +14,559 @@
       "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
     },
     {
-      "en": "Check: a capital letter at the start, a full stop at the end, and correct spelling.",
-      "ar": "راجع: حرف كبير في البداية، ونقطة في النهاية، وإملاء صحيح."
+      "en": "Check: capital letters, full stops, linking words and spelling. Quality matters more than length.",
+      "ar": "راجع الحروف الكبيرة والنقاط وأدوات الربط والإملاء؛ الجودة أهم من الطول."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Writing about past events",
+        "ar": "الكتابة عن أحداث ماضية"
+      },
+      "lesson": {
+        "en": "Use the past simple and time words: Last Friday, yesterday, two days ago.",
+        "ar": "اكتب عن الأحداث الماضية بالماضي البسيط وعبارات الزمن.",
+        "example": "Last Friday, we visited our grandparents.",
+        "more": "Check irregular verbs: went, saw, had, made."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write a sentence about yesterday.",
-          "minWords": 6,
-          "model": "Yesterday, I helped my brother with homework.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "spot",
+          "prompt": "Tap the wrong verb.",
+          "tokens": [
+            "Yesterday,",
+            "I",
+            "go",
+            "to",
+            "the",
+            "souq",
+            "with",
+            "my",
+            "father."
           ],
-          "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+          "answer": 2,
+          "fix": "went",
+          "hint": "Yesterday تدل على الماضي.",
+          "explain": "Yesterday → past: I went to the souq.",
+          "id": "g8-writi-s1-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Last week, we ___ a delicious meal together.",
+          "hint": "have في الماضي فعل شاذ.",
+          "explain": "have → had. Another example: She had a great time.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Two days ago, my brother ___ a cake.",
+            "explain": "make → made (irregular).",
+            "options": [
+              "made",
+              "make",
+              "maked"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "haved",
+            "have",
+            "had"
+          ],
+          "answer": 2,
+          "id": "g8-writi-s1-2"
         },
         {
           "type": "write",
-          "prompt": "Write a sentence comparing two objects.",
-          "minWords": 6,
-          "model": "A school bus is larger than a car.",
+          "prompt": "Write two sentences about something you did yesterday.",
+          "model": "Yesterday, I helped my brother with his homework. Then we played chess.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I used past verbs.",
+            "I used a time word.",
+            "I used capital letters and full stops."
           ],
           "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+            "Yesterday, I …",
+            "Then we …"
+          ],
+          "id": "g8-writi-s1-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a paragraph (4–5 sentences) about a special day you remember.",
+          "model": "Last Eid, my family visited my grandparents. We wore new clothes and had a big lunch. My cousins and I played in the garden. In the evening, we watched fireworks. It was a wonderful day.",
+          "checklist": [
+            "I used the past simple correctly.",
+            "I used sequence or time words.",
+            "I ended with how I felt.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Last …, my family …",
+            "We …",
+            "In the evening, …",
+            "It was …"
+          ],
+          "id": "g8-writi-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Comparing two things in writing",
+        "ar": "المقارنة في الكتابة"
+      },
+      "lesson": {
+        "en": "…is -er than… / more… than… / both / but / however",
+        "ar": "قارن بين شيئين بصيغ المقارنة وأدوات الربط.",
+        "example": "A school bus is larger than a car, but a car is faster.",
+        "more": "However starts a new sentence: However, …"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "The metro is ___ than the bus.",
+          "hint": "صفة قصيرة + er.",
+          "explain": "Short adjectives → -er than: faster than.",
+          "options": [
+            "more fast",
+            "faster",
+            "fastest"
+          ],
+          "answer": 1,
+          "id": "g8-writi-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Both cities are beautiful. ___, Doha is bigger.",
+          "hint": "الجملة الثانية تقدّم فرقًا.",
+          "explain": "However shows a difference and begins a new sentence with a comma.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The library is quiet. ___, the playground is very noisy.",
+            "explain": "Different idea → However.",
+            "options": [
+              "However",
+              "Because",
+              "Similarly"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "Because",
+            "And so",
+            "However"
+          ],
+          "answer": 2,
+          "id": "g8-writi-s2-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write one sentence comparing two objects in your classroom.",
+          "model": "The whiteboard is bigger than the notice board.",
+          "checklist": [
+            "I used a comparative (-er / more … than).",
+            "My sentence is complete.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "The … is … than …"
+          ],
+          "id": "g8-writi-s2-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short paragraph comparing summer and winter in your country.",
+          "model": "Summer is hotter than winter. In summer, people stay indoors in the afternoon. However, winter is perfect for desert trips. Both seasons have special activities, but I prefer winter.",
+          "checklist": [
+            "I used at least two comparatives.",
+            "I used however / but / both.",
+            "I gave my preference.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Summer is … than …",
+            "However, …",
+            "Both …",
+            "I prefer …"
+          ],
+          "id": "g8-writi-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "so, because and but",
+        "ar": "so وbecause وbut"
+      },
+      "lesson": {
+        "en": "because = reason · so = result · but = contrast",
+        "ar": "because للسبب، وso للنتيجة، وbut للتعارض.",
+        "example": "It was raining, so we stayed in. We stayed in because it was raining.",
+        "more": "Choose the linker that shows the right relationship."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write two sentences about saving water.",
-          "minWords": 12,
-          "model": "We should turn off the tap. We can also use less water when washing.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "gap_fill",
+          "prompt": "I was hungry, ___ I made a sandwich.",
+          "hint": "الجزء الثاني نتيجة.",
+          "explain": "Result → so. Another example: The shop was closed, so we went home.",
+          "options": [
+            "so",
+            "because",
+            "but"
           ],
-          "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+          "answer": 0,
+          "optionHints": {
+            "because": "because تأتي قبل السبب لا النتيجة.",
+            "but": "but للتعارض."
+          },
+          "id": "g8-writi-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I studied hard, ___ I didn't get a high mark.",
+          "hint": "النتيجة غير متوقعة.",
+          "explain": "Unexpected result → but.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "He was tired, ___ he finished his homework.",
+            "explain": "Contrast → but.",
+            "options": [
+              "because",
+              "but",
+              "so"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "because",
+            "so",
+            "but"
+          ],
+          "answer": 2,
+          "id": "g8-writi-s3-2"
         },
         {
           "type": "write",
-          "prompt": "Write two sentences about a family visit.",
-          "minWords": 12,
-          "model": "Last Friday, we visited our grandparents. We talked together and helped prepare lunch.",
+          "prompt": "Write one sentence with 'so' about the weather.",
+          "model": "It was very windy, so we didn't go to the beach.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
+            "I used so to show a result.",
+            "My sentence is complete.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "It was …, so …"
+          ],
+          "id": "g8-writi-s3-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write three sentences about a problem you solved. Use because, so and but.",
+          "model": "My bicycle had a flat tyre, so I couldn't ride it. I asked my father for help because he knows how to fix it. It took an hour, but we repaired it together.",
+          "checklist": [
+            "I used because, so and but correctly.",
+            "My ideas are connected.",
             "I used capital letters and full stops.",
             "I checked my spelling."
           ],
           "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+            "…, so …",
+            "… because …",
+            "…, but …"
+          ],
+          "id": "g8-writi-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Topic sentence and support",
+        "ar": "الجملة المفتاحية والتفاصيل الداعمة"
+      },
+      "lesson": {
+        "en": "A paragraph = topic sentence + supporting sentences + concluding sentence.",
+        "ar": "الفقرة تتكوّن من جملة مفتاحية، ثم جمل داعمة، ثم جملة ختامية.",
+        "example": "Topic: Reading is my favourite hobby. Support: I read stories every night…",
+        "more": "Every sentence must support the topic."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the best topic sentence for a paragraph about keeping school clean?",
+          "hint": "الجملة المفتاحية عامة وتقدم الفكرة.",
+          "explain": "A topic sentence introduces the main idea of the whole paragraph.",
+          "options": [
+            "Everyone can help to keep our school clean.",
+            "Bins are green.",
+            "I like lunch."
+          ],
+          "answer": 0,
+          "id": "g8-writi-s4-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence does NOT belong in a paragraph about saving water?",
+          "hint": "الجملة غير المرتبطة بالموضوع.",
+          "explain": "Every supporting sentence must relate to the topic. Colour is off-topic.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which sentence supports 'Exercise is good for us'?",
+            "explain": "Supporting detail must relate to exercise.",
+            "options": [
+              "Cars are fast.",
+              "It makes our hearts stronger.",
+              "I have a cat."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Take shorter showers.",
+            "My favourite colour is blue.",
+            "Turn off the tap while brushing."
+          ],
+          "answer": 1,
+          "id": "g8-writi-s4-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a topic sentence for a paragraph about your favourite hobby.",
+          "model": "Reading is my favourite hobby because it takes me to new worlds.",
+          "checklist": [
+            "My sentence introduces one main idea.",
+            "It is general, not a small detail.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "My favourite hobby is …",
+            "… is my favourite hobby because …"
+          ],
+          "id": "g8-writi-s4-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a paragraph about keeping your school clean: topic sentence, two supporting ideas, conclusion.",
+          "model": "Our school should be clean and tidy. We can put rubbish in the bins. We can also recycle paper in every classroom. If everyone helps, our school will be a better place.",
+          "checklist": [
+            "I started with a topic sentence.",
+            "I gave two supporting ideas.",
+            "I wrote a concluding sentence.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Our school should …",
+            "We can …",
+            "We can also …",
+            "If everyone …"
+          ],
+          "id": "g8-writi-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Writing instructions",
+        "ar": "كتابة التعليمات"
+      },
+      "lesson": {
+        "en": "Instructions: imperative verbs + sequence words + safety tips.",
+        "ar": "التعليمات تستخدم فعل الأمر وكلمات التسلسل ونصائح السلامة.",
+        "example": "First, wash your hands. Then, cut the bread. Be careful with the knife.",
+        "more": "Start each step with a verb: Mix, Pour, Press, Wait."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write a short paragraph about keeping school clean.",
-          "minWords": 20,
-          "model": "Our school should be clean and tidy. We can put rubbish in bins and recycle paper. Everyone can help to protect our school.",
-          "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "mcq",
+          "prompt": "Which sentence is a clear instruction?",
+          "hint": "التعليمات تبدأ بفعل أمر.",
+          "explain": "Instructions start with an imperative verb: Pour, Add, Mix.",
+          "options": [
+            "Pour the water into the cup.",
+            "The water is in the cup.",
+            "I like water."
           ],
-          "tips": [
-            "In my opinion, …",
-            "For example, …",
-            "Finally, …"
-          ]
+          "answer": 0,
+          "id": "g8-writi-s5-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the instructions in order.",
+          "answer": [
+            "Wash your hands.",
+            "Cut the cucumber.",
+            "Mix it with yogurt.",
+            "Serve it cold."
+          ],
+          "hint": "فكّر في الترتيب المنطقي للتحضير.",
+          "explain": "Wash → cut → mix → serve.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which step comes first when planting a tree?",
+            "explain": "You dig a hole before planting.",
+            "options": [
+              "Watch it grow.",
+              "Dig a hole.",
+              "Water the tree."
+            ],
+            "answer": 1
+          },
+          "id": "g8-writi-s5-2"
         },
         {
           "type": "write",
-          "prompt": "Write a short paragraph about a useful hobby.",
-          "minWords": 20,
-          "model": "Reading is my favourite hobby. I read short stories in my free time. Reading helps me learn new words and understand new ideas.",
+          "prompt": "Write two instructions for using a library computer.",
+          "model": "First, log in with your library card number. Then, save your work before you leave.",
           "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I started each instruction with a verb.",
+            "I used sequence words.",
+            "I used capital letters and full stops."
           ],
           "tips": [
-            "In my opinion, …",
-            "For example, …",
+            "First, …",
+            "Then, …",
+            "Don't forget to …"
+          ],
+          "id": "g8-writi-s5-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write instructions (4 steps) for making a simple drink or snack.",
+          "model": "First, wash two bananas. Then, cut them into pieces. After that, blend them with milk. Finally, pour the drink into a glass and enjoy it.",
+          "checklist": [
+            "I used imperative verbs.",
+            "My steps are in order.",
+            "I included a safety or helpful tip.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "First, …",
+            "Then, …",
+            "After that, …",
             "Finally, …"
-          ]
+          ],
+          "id": "g8-writi-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "A short email",
+        "ar": "رسالة بريد إلكتروني قصيرة"
+      },
+      "lesson": {
+        "en": "Email: greeting · reason for writing · details · polite ending",
+        "ar": "البريد الإلكتروني: تحية، وسبب الكتابة، والتفاصيل، وخاتمة مهذبة.",
+        "example": "Dear Mr Saleh, I am writing to ask about the science club.",
+        "more": "Teachers → Dear Mr / Ms + surname; friends → Hi + name"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which opening suits an email to a teacher?",
+          "hint": "المعلمة تستحق أسلوبًا مهذبًا.",
+          "explain": "Teachers → Dear Ms / Mr + name. 'Hey' and 'Yo' are too informal.",
+          "options": [
+            "Dear Ms Huda,",
+            "Yo!",
+            "Hey Huda!"
+          ],
+          "answer": 0,
+          "id": "g8-writi-s6-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the email in order.",
+          "answer": [
+            "Dear Mr Khalid,",
+            "I am writing to ask about the trip.",
+            "What time does the bus leave?",
+            "Thank you, Rashid"
+          ],
+          "hint": "تحية ← سبب الكتابة ← سؤال ← خاتمة.",
+          "explain": "Greeting → purpose → question → polite ending.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which sentence states the reason for writing?",
+            "explain": "I am writing to… = the purpose.",
+            "options": [
+              "Thank you.",
+              "Dear Sir,",
+              "I am writing to ask about the exam."
+            ],
+            "answer": 2
+          },
+          "id": "g8-writi-s6-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write the first sentence of an email to your teacher asking for help.",
+          "model": "Dear Ms Noor, I am writing to ask for help with the maths homework.",
+          "checklist": [
+            "I used a polite greeting.",
+            "I stated my reason for writing.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "Dear Mr / Ms …,",
+            "I am writing to …"
+          ],
+          "id": "g8-writi-s6-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short email (4–5 sentences) to your teacher asking about a school trip.",
+          "model": "Dear Mr Saleh, I am writing to ask about the trip to the museum. What time will we leave school? Do we need to bring lunch? Thank you for your help. Best wishes, Ali",
+          "checklist": [
+            "I used a suitable greeting and ending.",
+            "I stated the purpose.",
+            "I asked clear questions.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Dear …,",
+            "I am writing to …",
+            "Could you tell me …?",
+            "Thank you …"
+          ],
+          "id": "g8-writi-s6-4"
         }
       ]
     }

@@ -1,0 +1,20 @@
+axe path map g7/grammar: 0 violations
+axe discover g7/grammar: 0 violations
+axe learn: 0 violations
+axe shine g7/grammar: 0 violations
+keyboard-only session g7/grammar start-1: إتقان مستقل · Independently demonstrated mastery
+axe path map g8/vocabulary: 0 violations
+axe discover g8/vocabulary: 0 violations
+axe play g8/vocabulary: 0 violations
+axe shine g8/vocabulary: 0 violations
+keyboard-only session g8/vocabulary start-1: إتقان مستقل · Independently demonstrated mastery
+axe path map g7/writing-prompt: 0 violations
+axe discover g7/writing-prompt: 0 violations
+axe shine g7/writing-prompt: 0 violations
+keyboard-only session g7/writing-prompt start-1: تدرّب ومراجعة ذاتية · Self-reviewed practice
+axe home: 0 violations
+no TTS + no mic: listening shows transcript & notice; speaking completes via self-check
+mic: hidden by default, consent required, decline respected, results labelled as word matching (not pronunciation)
+reduced motion + ?lite=1 → classes "calm lite", prism animation none
+
+FAILS:

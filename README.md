@@ -1,22 +1,28 @@
 # Prism Boost — Small steps. Brighter skills.
 
 Interactive English skill remediation for Grades 7–9. Powered by **Skill Prism**, by Step Up Omni.
-**Learn · Play · Shine** — one link, no sign-in, no app to install.
+**Discover · Learn · Play · Master · Shine** — short sessions of about 3–5 minutes, one link, no sign-in, no app to install.
 
 ## How it works
 - Static web app for **GitHub Pages** only — no Firebase, database, accounts, APIs or paid services.
 - 18 paths: grades `7 | 8 | 9` × skills `listening · speaking · comprehension · vocabulary · grammar · writing-prompt`.
 - Direct links used by Skill Prism: `https://<pages-url>/?grade=8&skill=comprehension`
-- Links carry no names, marks or personal data. Progress stars stay on the device only.
+- 432 activities: 18 paths × 3 levels (Start / Grow / Rise) × 2 sessions × 4 activities = 108 sessions.
+- Six experiences: Sound Explorer, Speak with Confidence, Reading Detective, Word Builder, Grammar Lab, Writing Studio.
+- Smart Error Recovery: hint linked to the error → second try → explanation with a new example → short remedial task.
+- Prism Power visual identity: inline-SVG glass prism, spectrum lights up with progress; light mode for low-power devices and Reduce Motion.
+- Links carry no names, marks or personal data. Only session statuses stay on the device.
+- Governance: all packs are **drafts**; students see «قريبًا» until a pack is approved (see `content/README.md`). Reviewers: add `&preview=1`.
 
 ## Structure
 | Path | Purpose |
 |---|---|
-| `index.html`, `assets/` | the engine (router, activity renderers, Learn → Play → Shine flow) |
+| `index.html`, `assets/` | the engine: router, activity renderers (`activities.js`), session logic (`boost-session.js`), Prism Power UI (`app.js`, `icons.js`, `app.css`) |
 | `content/` | the content bank — one JSON pack per path, plus `manifest.json` (see `content/README.md`) |
 | `docs/example-pack.json` | format illustration (placeholders only, not teaching content) |
 | `tools/validate-content.mjs` | validates every pack before publishing |
-| `tests/` | engine tests (`npm test`) |
+| `tests/` | engine, session-logic and content quality-gate tests (`npm test`) |
+| `docs/signature-review.md` | pedagogical, linguistic and cultural review, progression rules, test evidence |
 
 Content can be updated without touching the engine or the Skill Prism links. A path without a pack shows «قريبًا».
 

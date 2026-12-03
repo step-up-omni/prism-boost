@@ -3,10 +3,10 @@
   "grade": 8,
   "skill": "vocabulary",
   "title": {
-    "en": "Vocabulary",
-    "ar": "المفردات"
+    "en": "Word Builder",
+    "ar": "بنّاء الكلمات"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -20,54 +20,21 @@
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "items": [
-        {
-          "type": "match",
-          "prompt": "Match each word with its meaning.",
-          "pairs": [
-            [
-              "repair",
-              "fix"
-            ],
-            [
-              "protect",
-              "keep safe"
-            ],
-            [
-              "damage",
-              "harm"
-            ]
-          ]
-        },
-        {
-          "type": "mcq",
-          "prompt": "We should ___ trees from damage.",
-          "options": [
-            "protect",
-            "break",
-            "forget"
-          ],
-          "answer": 0,
-          "explain": "We should protect trees from damage. (protect = keep safe)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
-        }
-      ]
-    },
-    {
-      "id": "level-2",
-      "level": 2,
-      "title": {
-        "en": "Grow",
-        "ar": "تقدّم"
+      "session": {
+        "en": "Travel and transport",
+        "ar": "السفر والمواصلات"
+      },
+      "lesson": {
+        "en": "Words for journeys: depart, arrive, delay, platform, passenger.",
+        "ar": "كلمات الرحلات: المغادرة والوصول والتأخير والرصيف والراكب.",
+        "example": "The train departs at 8:10 and arrives at 9:00.",
+        "more": "A passenger travels; a driver or pilot controls the vehicle."
       },
       "items": [
         {
@@ -76,7 +43,7 @@
           "pairs": [
             [
               "journey",
-              "trip"
+              "a trip from one place to another"
             ],
             [
               "arrive",
@@ -86,31 +53,99 @@
               "depart",
               "leave a place"
             ]
-          ]
+          ],
+          "hint": "فكّر في بداية الرحلة ونهايتها.",
+          "explain": "depart = leave, arrive = reach, journey = the whole trip.",
+          "id": "g8-vocab-s1-1"
         },
         {
           "type": "mcq",
-          "prompt": "The bus will ___ at eight.",
+          "prompt": "The flight was ___ because of a sandstorm.",
+          "hint": "ماذا يحدث للرحلة عند العاصفة؟",
+          "explain": "delayed = later than planned. booked = reserved in advance.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Our bus was ___ by thirty minutes because of traffic.",
+            "explain": "Later than planned → delayed.",
+            "options": [
+              "landed",
+              "delayed",
+              "departed"
+            ],
+            "answer": 1
+          },
           "options": [
-            "repair",
-            "arrive",
-            "borrow"
+            "booked",
+            "delayed",
+            "arrived"
           ],
           "answer": 1,
-          "explain": "The bus will arrive at eight. (arrive = reach a place)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "optionHints": {
+            "arrived": "arrived تعني وصلت، ولا تناسب السبب.",
+            "booked": "booked تعني حُجزت مسبقًا."
+          },
+          "id": "g8-vocab-s1-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "A person who travels on a bus or plane is a ___.",
+          "hint": "ليس هو من يقود المركبة.",
+          "explain": "passenger = a traveller. pilot = flies the plane. porter = carries bags.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The ___ flies the aeroplane.",
+            "explain": "A pilot controls the aeroplane.",
+            "options": [
+              "tourist",
+              "pilot",
+              "passenger"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "pilot",
+            "passenger",
+            "porter"
+          ],
+          "answer": 1,
+          "id": "g8-vocab-s1-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which word means 'a ticket for one way only'?",
+          "hint": "التذكرة ذات الاتجاه الواحد.",
+          "explain": "single = one way. return = there and back.",
+          "options": [
+            "single",
+            "return",
+            "double"
+          ],
+          "answer": 0,
+          "icons": [
+            "➡️",
+            "🔁",
+            "✌️"
+          ],
+          "id": "g8-vocab-s1-4"
         }
       ]
     },
     {
-      "id": "level-3",
-      "level": 3,
+      "id": "start-2",
+      "level": 1,
       "title": {
-        "en": "Rise",
-        "ar": "ارتقِ"
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Protecting the environment",
+        "ar": "حماية البيئة"
+      },
+      "lesson": {
+        "en": "reduce = use less · reuse = use again · recycle = make into something new",
+        "ar": "قلّل الاستهلاك، وأعِد الاستخدام، وأعِد التدوير.",
+        "example": "We reduce waste by using fewer plastic bags.",
+        "more": "pollution = dirty air, water or land · litter = rubbish left in public places"
       },
       "items": [
         {
@@ -129,22 +164,538 @@
               "recycle",
               "make into something new"
             ]
-          ]
+          ],
+          "hint": "انظر إلى البادئة re- وفكّر في المعنى.",
+          "explain": "reduce → less, reuse → again, recycle → new product.",
+          "id": "g8-vocab-s2-1"
         },
         {
           "type": "mcq",
-          "prompt": "We can ___ waste by using fewer bags.",
+          "prompt": "Smoke from factories causes air ___.",
+          "hint": "ما الذي يجعل الهواء غير نظيف؟",
+          "explain": "pollution = dirty air, water or land. protection = keeping safe. population = number of people.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Plastic in the sea is a kind of ___.",
+            "explain": "Plastic in water makes it dirty → pollution.",
+            "options": [
+              "pollution",
+              "weather",
+              "population"
+            ],
+            "answer": 0
+          },
           "options": [
-            "increase",
-            "reduce",
-            "hide"
+            "population",
+            "pollution",
+            "protection"
           ],
           "answer": 1,
-          "explain": "We can reduce waste by using fewer bags. (reduce = make less)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "optionHints": {
+            "population": "population تعني عدد السكان، وهي تشبهها في الشكل فقط.",
+            "protection": "protection تعني الحماية، وهي عكس المعنى."
+          },
+          "id": "g8-vocab-s2-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Good or bad for the environment?",
+          "categories": [
+            "Helps the environment",
+            "Harms the environment"
+          ],
+          "items": [
+            [
+              "planting trees",
+              0
+            ],
+            [
+              "leaving litter on the beach",
+              1
+            ],
+            [
+              "using a refillable bottle",
+              0
+            ],
+            [
+              "wasting water",
+              1
+            ]
+          ],
+          "hint": "هل يجعل هذا الفعل المكان أنظف أم أسوأ؟",
+          "explain": "Planting trees and refillable bottles help. Litter and wasted water harm the environment.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which action reduces waste?",
+            "explain": "A cloth bag can be reused many times.",
+            "options": [
+              "throwing food away",
+              "buying more plastic bags",
+              "taking a cloth bag to the shop"
+            ],
+            "answer": 2
+          },
+          "id": "g8-vocab-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the best word: 'Turtles are ___ animals, so we must protect their beaches.'",
+          "hint": "انتبه: endangered ليست dangerous.",
+          "explain": "endangered = in danger of disappearing. dangerous = can hurt you. domestic = lives with people.",
+          "options": [
+            "endangered",
+            "domestic",
+            "dangerous"
+          ],
+          "answer": 0,
+          "id": "g8-vocab-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Feelings: -ed and -ing adjectives",
+        "ar": "المشاعر: الصفات المنتهية بـ ed وing"
+      },
+      "lesson": {
+        "en": "-ed = how a person feels · -ing = what causes the feeling",
+        "ar": "الصفة المنتهية بـ ed تصف شعور الشخص، والمنتهية بـ ing تصف الشيء المسبّب للشعور.",
+        "example": "The film was boring, so I was bored.",
+        "more": "The news was surprising. We were surprised."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "The documentary was very ___.",
+          "hint": "نصف الفيلم نفسه، لا شعور الشخص.",
+          "explain": "-ing describes the thing: an interesting documentary. -ed describes the person: I was interested.",
+          "options": [
+            "interesting",
+            "interested",
+            "interest"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "interested": "interested تصف شعور الشخص.",
+            "interest": "interest اسم أو فعل، والمطلوب صفة."
+          },
+          "id": "g8-vocab-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I was ___ after the long journey.",
+          "hint": "نصف شعور الشخص.",
+          "explain": "Person's feeling → -ed: I was tired. The thing → -ing: a tiring journey.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The students were ___ when they heard the good news.",
+            "explain": "People's feeling → excited.",
+            "options": [
+              "exciting",
+              "excited",
+              "excite"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "tire",
+            "tiring",
+            "tired"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "tiring": "tiring تصف الرحلة نفسها.",
+            "tire": "tire فعل وليست صفة."
+          },
+          "id": "g8-vocab-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "How does Reem feel? 'Reem's sister got the highest mark in the class.'",
+          "hint": "ما الشعور الإيجابي تجاه نجاح أختها؟",
+          "explain": "proud = happy about someone's success. We feel proud of our family when they work hard.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "You forgot your friend's name. You feel ___.",
+            "explain": "embarrassed = uncomfortable after a small mistake.",
+            "options": [
+              "embarrassed",
+              "proud",
+              "relaxed"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "jealous",
+            "proud",
+            "bored"
+          ],
+          "answer": 1,
+          "id": "g8-vocab-s3-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "The",
+            "trip",
+            "was",
+            "really",
+            "excited."
+          ],
+          "answer": 4,
+          "fix": "exciting",
+          "hint": "هل نصف الرحلة أم شعور شخص؟",
+          "explain": "We describe the trip (the cause) → exciting.",
+          "id": "g8-vocab-s3-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Word families",
+        "ar": "عائلات الكلمات"
+      },
+      "lesson": {
+        "en": "One root, different word types: help (verb/noun), helpful (adjective), helpfully (adverb).",
+        "ar": "للكلمة الواحدة أشكال: فعل واسم وصفة وظرف، ونختار حسب موقعها في الجملة.",
+        "example": "Thank you for your help. You are very helpful.",
+        "more": "decide (v) → decision (n) · success (n) → successful (adj)"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "Ali is a ___ footballer.",
+          "hint": "قبل الاسم footballer نحتاج صفة.",
+          "explain": "Before a noun → adjective: successful. success = noun; succeed = verb.",
+          "options": [
+            "succeed",
+            "success",
+            "successful"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "success": "success اسم.",
+            "succeed": "succeed فعل."
+          },
+          "id": "g8-vocab-s4-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "It was a difficult ___ to choose a new club.",
+          "hint": "بعد a difficult نحتاج اسمًا.",
+          "explain": "a + adjective + noun: a difficult decision. decide is the verb.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "We need more ___ about the trip.",
+            "explain": "We need a noun → information.",
+            "options": [
+              "inform",
+              "information",
+              "informative"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "decisive",
+            "decision",
+            "decide"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "decide": "decide فعل.",
+            "decisive": "decisive صفة."
+          },
+          "id": "g8-vocab-s4-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Noun or adjective?",
+          "categories": [
+            "Noun",
+            "Adjective"
+          ],
+          "items": [
+            [
+              "kindness",
+              0
+            ],
+            [
+              "careful",
+              1
+            ],
+            [
+              "happiness",
+              0
+            ],
+            [
+              "useful",
+              1
+            ]
+          ],
+          "hint": "-ness غالبًا لاسم، و-ful غالبًا لصفة.",
+          "explain": "-ness makes nouns (kindness, happiness). -ful makes adjectives (careful, useful).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which word is an adjective?",
+            "explain": "-ful → adjective: colourful.",
+            "options": [
+              "colours",
+              "colour",
+              "colourful"
+            ],
+            "answer": 2
+          },
+          "id": "g8-vocab-s4-3"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Please drive ___ near the school.",
+          "hint": "نصف كيف تكون القيادة (فعل).",
+          "explain": "To describe a verb we use an adverb (-ly): drive carefully, speak quietly.",
+          "options": [
+            "care",
+            "carefully",
+            "careful"
+          ],
+          "answer": 1,
+          "id": "g8-vocab-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Useful phrasal verbs",
+        "ar": "أفعال مركبة مفيدة"
+      },
+      "lesson": {
+        "en": "A verb + a small word can make a new meaning: look for, turn off, give up, find out.",
+        "ar": "الفعل مع حرف صغير قد يعطي معنى جديدًا، مثل look for = يبحث عن.",
+        "example": "I'm looking for my keys.",
+        "more": "find out = discover information · give up = stop trying"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "I can't find my phone. Can you help me ___ it?",
+          "hint": "تريد أن تبحث عن شيء مفقود.",
+          "explain": "look for = try to find. look after = take care of. look up = find in a dictionary.",
+          "options": [
+            "look after",
+            "look for",
+            "look up"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "look after": "look after تعني يعتني بـ.",
+            "look up": "look up تعني يبحث في قاموس."
+          },
+          "id": "g8-vocab-s5-1"
+        },
+        {
+          "type": "match",
+          "prompt": "Match each phrasal verb with its meaning.",
+          "pairs": [
+            [
+              "give up",
+              "stop trying"
+            ],
+            [
+              "find out",
+              "discover"
+            ],
+            [
+              "turn off",
+              "stop a machine"
+            ]
+          ],
+          "hint": "فكّر في الجملة التي تستخدم فيها كل فعل.",
+          "explain": "give up = stop trying, find out = discover, turn off = stop a machine.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Don't ___! You can solve the problem.",
+            "explain": "Encouragement → don't give up.",
+            "options": [
+              "find out",
+              "turn on",
+              "give up"
+            ],
+            "answer": 2
+          },
+          "id": "g8-vocab-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "My grandmother ___ my little brother when my parents are at work.",
+          "hint": "من يعتني بالطفل؟",
+          "explain": "look after = take care of. Families in our community look after each other.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Who ___ the plants when you travel?",
+            "explain": "look after = take care of.",
+            "options": [
+              "looks after",
+              "gives up",
+              "looks for"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "looks like",
+            "looks after",
+            "looks for"
+          ],
+          "answer": 1,
+          "id": "g8-vocab-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the best phrasal verb: 'Let's ___ what time the museum opens.'",
+          "hint": "نريد أن نعرف معلومة.",
+          "explain": "find out = discover information.",
+          "options": [
+            "give up",
+            "find out",
+            "turn off"
+          ],
+          "answer": 1,
+          "id": "g8-vocab-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Heritage and community",
+        "ar": "التراث والمجتمع"
+      },
+      "lesson": {
+        "en": "Words about traditions and community: heritage, tradition, generous, volunteer.",
+        "ar": "كلمات عن التقاليد والمجتمع: التراث والعادة والكرم والتطوع.",
+        "example": "Hospitality is an important tradition in the Gulf.",
+        "more": "A volunteer works without pay to help others."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "People who work without pay to help others are ___.",
+          "hint": "العمل بلا أجر لخدمة الآخرين.",
+          "explain": "volunteers = people who help for free. customers buy things; tourists visit places.",
+          "options": [
+            "customers",
+            "tourists",
+            "volunteers"
+          ],
+          "answer": 2,
+          "id": "g8-vocab-s6-1"
+        },
+        {
+          "type": "match",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "tradition",
+              "a custom passed down"
+            ],
+            [
+              "hospitality",
+              "welcoming guests"
+            ],
+            [
+              "craft",
+              "a skill of making things by hand"
+            ]
+          ],
+          "hint": "فكّر في العادات وفي الضيوف وفي الصناعات اليدوية.",
+          "explain": "tradition = custom, hospitality = welcoming guests, craft = handmade skill.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Serving coffee and dates to guests shows ___.",
+            "explain": "Welcoming guests = hospitality.",
+            "options": [
+              "pollution",
+              "transport",
+              "hospitality"
+            ],
+            "answer": 2
+          },
+          "id": "g8-vocab-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "In the past, pearl ___ was an important job in the Gulf.",
+          "hint": "عمل البحث عن اللؤلؤ تحت الماء.",
+          "explain": "pearl diving = swimming down to collect oysters with pearls.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Sadu is a traditional Bedouin ___ of weaving.",
+            "explain": "Sadu weaving is a handmade craft.",
+            "options": [
+              "craft",
+              "sport",
+              "meal"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "diving",
+            "driving",
+            "shopping"
+          ],
+          "answer": 0,
+          "id": "g8-vocab-s6-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Which words describe a good neighbour?",
+          "categories": [
+            "Good neighbour",
+            "Not a good neighbour"
+          ],
+          "items": [
+            [
+              "helpful",
+              0
+            ],
+            [
+              "selfish",
+              1
+            ],
+            [
+              "respectful",
+              0
+            ],
+            [
+              "noisy at night",
+              1
+            ]
+          ],
+          "hint": "تخيّل جارًا تحب أن تعيش بقربه.",
+          "explain": "A good neighbour is helpful and respectful, not selfish or noisy.",
+          "id": "g8-vocab-s6-4"
         }
       ]
     }

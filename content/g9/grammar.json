@@ -3,139 +3,702 @@
   "grade": 9,
   "skill": "grammar",
   "title": {
-    "en": "Grammar",
-    "ar": "القواعد"
+    "en": "Grammar Lab",
+    "ar": "مختبر القواعد"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
-      "en": "Present perfect: have / has + past participle (I have finished).",
-      "ar": "المضارع التام: have/has + التصريف الثالث للفعل."
+      "en": "Look at the subject and the time words before you choose.",
+      "ar": "انظر إلى الفاعل وكلمات الزمن قبل أن تختار."
     },
     {
-      "en": "Passive: is / are + past participle (The room is cleaned).",
-      "ar": "المبني للمجهول: is/are + التصريف الثالث للفعل."
+      "en": "Discover the rule from examples, then use it in a new sentence.",
+      "ar": "اكتشف القاعدة من الأمثلة، ثم استخدمها في جملة جديدة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Present perfect: have / has + past participle",
+        "ar": "المضارع التام"
+      },
+      "lesson": {
+        "en": "have / has + past participle for a past action connected to now",
+        "ar": "نستخدم المضارع التام لحدث في الماضي له صلة بالحاضر: have/has + التصريف الثالث.",
+        "example": "I have finished my homework (so now I am free). She has lost her key.",
+        "more": "Common past participles: done, seen, written, eaten, been, gone."
+      },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "I have ___ my homework.",
+          "hint": "بعد have نحتاج التصريف الثالث.",
+          "explain": "have + past participle: have finished. Another example: We have cleaned the classroom.",
           "options": [
-            "finish",
             "finished",
-            "finishing"
+            "finishing",
+            "finish"
           ],
-          "answer": 1,
-          "explain": "Present perfect: have + past participle (finished). → I have finished my homework.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 0,
+          "optionHints": {
+            "finish": "finish هي أصل الفعل.",
+            "finishing": "finishing صيغة ing وليست تصريفًا ثالثًا."
+          },
+          "id": "g9-gramm-s1-1"
         },
         {
           "type": "gap_fill",
           "prompt": "She has ___ this book before.",
+          "hint": "read تُكتب كما هي في التصريف الثالث لكنها تُنطق red.",
+          "explain": "has + past participle. read – read – read (pronounced 'red'). Another example: He has written two stories.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "They have ___ the new exhibition.",
+            "explain": "see – saw – seen: have seen.",
+            "options": [
+              "see",
+              "saw",
+              "seen"
+            ],
+            "answer": 2
+          },
           "options": [
-            "read",
             "reads",
+            "read",
             "reading"
           ],
-          "answer": 0,
-          "explain": "Present perfect: has + past participle. Read → read. → She has read this book before.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 1,
+          "optionHints": {
+            "reads": "reads للمضارع البسيط.",
+            "reading": "reading ليست تصريفًا ثالثًا."
+          },
+          "id": "g9-gramm-s1-2"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "My",
+            "cousin",
+            "have",
+            "visited",
+            "the",
+            "National",
+            "Museum."
+          ],
+          "answer": 2,
+          "fix": "has",
+          "hint": "My cousin = he أو she.",
+          "explain": "My cousin = he / she → has visited.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "explain": "has + won (win – won – won).",
+            "options": [
+              "Our team has winned three matches.",
+              "Our team has won three matches.",
+              "Our team have win three matches."
+            ],
+            "answer": 1
+          },
+          "id": "g9-gramm-s1-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Match each verb with its past participle.",
+          "pairs": [
+            [
+              "write",
+              "written"
+            ],
+            [
+              "eat",
+              "eaten"
+            ],
+            [
+              "go",
+              "gone"
+            ],
+            [
+              "do",
+              "done"
+            ]
+          ],
+          "hint": "التصريف الثالث لهذه الأفعال شاذ.",
+          "explain": "These past participles are irregular: written, eaten, gone, done.",
+          "id": "g9-gramm-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "For, since, and present perfect or past simple",
+        "ar": "for وsince والفرق بين المضارع التام والماضي البسيط"
+      },
+      "lesson": {
+        "en": "for + a period (for two years) · since + a starting point (since 2023) · past simple + finished time (yesterday)",
+        "ar": "for مع المدة، وsince مع نقطة البداية، والماضي البسيط مع وقت منتهٍ ومحدد.",
+        "example": "We have lived here for five years / since 2021. We moved here in 2021.",
+        "more": "Not: I have seen him yesterday → I saw him yesterday."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "I have known Rashed ___ three years.",
+          "hint": "three years مدة زمنية.",
+          "explain": "Period of time → for. Another example: She has studied French for six months.",
+          "options": [
+            "ago",
+            "since",
+            "for"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "since": "since تأتي مع نقطة بداية مثل 2022.",
+            "ago": "ago تأتي مع الماضي البسيط."
+          },
+          "id": "g9-gramm-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "They have worked at the hospital ___ 2019.",
+          "hint": "2019 نقطة بداية.",
+          "explain": "Starting point → since. Another example: I have been awake since six o'clock.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "He has been in the club ___ last September.",
+            "explain": "last September = a starting point → since.",
+            "options": [
+              "since",
+              "for",
+              "ago"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "since",
+            "for",
+            "in"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "for": "for للمدة مثل five years.",
+            "in": "in 2019 تأتي مع الماضي البسيط."
+          },
+          "id": "g9-gramm-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "hint": "last week وقت منتهٍ ومحدد.",
+          "explain": "Finished time (last week) → past simple: I saw.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "explain": "A finished date → past simple.",
+            "options": [
+              "We visited Oman in 2024.",
+              "We have visited Oman in 2024.",
+              "We have visit Oman in 2024."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "I have seen that film last week.",
+            "I have saw that film last week.",
+            "I saw that film last week."
+          ],
+          "answer": 2,
+          "id": "g9-gramm-s2-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "for or since?",
+          "categories": [
+            "for",
+            "since"
+          ],
+          "items": [
+            [
+              "ten minutes",
+              0
+            ],
+            [
+              "Monday",
+              1
+            ],
+            [
+              "a long time",
+              0
+            ],
+            [
+              "I was ten",
+              1
+            ],
+            [
+              "two weeks",
+              0
+            ],
+            [
+              "2020",
+              1
+            ]
+          ],
+          "hint": "هل التعبير مدة أم نقطة بداية؟",
+          "explain": "for + a period (ten minutes, a long time, two weeks). since + a starting point (Monday, 2020, I was ten).",
+          "id": "g9-gramm-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "The passive: present",
+        "ar": "المبني للمجهول في المضارع"
+      },
+      "lesson": {
+        "en": "am / is / are + past participle — when the action matters more than who does it",
+        "ar": "نستخدم المبني للمجهول حين يهمنا الحدث أكثر من فاعله: is/are + التصريف الثالث.",
+        "example": "The classroom is cleaned every day. Dates are grown in many Gulf countries.",
+        "more": "by + person if needed: The posters are made by Grade 9 students."
+      },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "The classroom ___ cleaned every day.",
+          "hint": "The classroom مفرد.",
+          "explain": "Singular subject → is + past participle. Another example: The gate is locked at night.",
           "options": [
-            "are",
             "is",
+            "are",
             "be"
           ],
-          "answer": 1,
-          "explain": "Passive, singular subject: is + past participle. → The classroom is cleaned every day.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 0,
+          "optionHints": {
+            "are": "are للجمع.",
+            "be": "be لا تأتي هنا بعد الفاعل مباشرة."
+          },
+          "id": "g9-gramm-s3-1"
         },
         {
           "type": "gap_fill",
           "prompt": "These books ___ written in English.",
+          "hint": "These books جمع.",
+          "explain": "Plural subject → are + past participle. Another example: The results are sent by email.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Arabic coffee ___ served with dates.",
+            "explain": "Arabic coffee (singular) → is served.",
+            "options": [
+              "am",
+              "are",
+              "is"
+            ],
+            "answer": 2
+          },
           "options": [
             "is",
-            "am",
-            "are"
+            "are",
+            "am"
           ],
-          "answer": 2,
-          "explain": "Passive, plural subject: are + past participle. → These books are written in English.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 1,
+          "optionHints": {
+            "is": "is للمفرد.",
+            "am": "am مع I فقط."
+          },
+          "id": "g9-gramm-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is in the passive?",
+          "hint": "ابحث عن is/are + التصريف الثالث.",
+          "explain": "are found = passive. The first and third sentences show who does the action (active).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which sentence is passive?",
+            "explain": "are checked = be + past participle.",
+            "options": [
+              "She is checking the letters.",
+              "The letters are checked carefully.",
+              "The teacher checks the letters."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Pearls are found inside oysters.",
+            "Divers are finding pearls.",
+            "Divers find pearls inside oysters."
+          ],
+          "answer": 0,
+          "id": "g9-gramm-s3-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Make a passive sentence.",
+          "answer": [
+            "Many",
+            "products",
+            "are",
+            "made",
+            "from",
+            "palm",
+            "trees."
+          ],
+          "hint": "الفاعل (الشيء) ثم are ثم التصريف الثالث.",
+          "explain": "Subject + are + past participle: Many products are made from palm trees.",
+          "id": "g9-gramm-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "The passive: past",
+        "ar": "المبني للمجهول في الماضي"
+      },
+      "lesson": {
+        "en": "was / were + past participle for finished actions",
+        "ar": "في الماضي نستخدم was للمفرد وwere للجمع مع التصريف الثالث.",
+        "example": "The fort was built many years ago. The prizes were given to the winners.",
+        "more": "Active: Engineers built the bridge. → Passive: The bridge was built by engineers."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "The old fort ___ built many years ago.",
+          "hint": "الحدث في الماضي، والفاعل مفرد.",
+          "explain": "Singular + past → was + past participle. Another example: The letter was sent yesterday.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "were": "were للجمع.",
+            "is": "is للمضارع، وmany years ago للماضي."
+          },
+          "id": "g9-gramm-s4-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "The prizes ___ given to the best teams.",
+          "hint": "The prizes جمع، والحدث انتهى.",
+          "explain": "Plural + past → were + past participle. Another example: The trees were planted last spring.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The windows ___ broken in the storm.",
+            "explain": "Plural + past → were broken.",
+            "options": [
+              "were",
+              "was",
+              "are"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "was",
+            "are",
+            "were"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "was": "was للمفرد.",
+            "are": "are للمضارع."
+          },
+          "id": "g9-gramm-s4-2"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "The",
+            "bridge",
+            "was",
+            "build",
+            "in",
+            "2010."
+          ],
+          "answer": 3,
+          "fix": "built",
+          "hint": "بعد was نحتاج التصريف الثالث.",
+          "explain": "was + past participle: The bridge was built in 2010.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The cake was ___ by my aunt.",
+            "explain": "was + past participle: was made.",
+            "options": [
+              "make",
+              "made",
+              "making"
+            ],
+            "answer": 1
+          },
+          "id": "g9-gramm-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the passive form of: 'Volunteers collected the rubbish.'",
+          "hint": "اجعل المفعول به فاعلًا، ثم استخدم was + التصريف الثالث.",
+          "explain": "Object → subject, was + past participle, by + doer: The rubbish was collected by volunteers.",
+          "options": [
+            "The rubbish collected volunteers.",
+            "The rubbish is collect by volunteers.",
+            "The rubbish was collected by volunteers."
+          ],
+          "answer": 2,
+          "id": "g9-gramm-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "First conditional",
+        "ar": "الجملة الشرطية الأولى"
+      },
+      "lesson": {
+        "en": "If + present simple, will + base verb — a real possibility in the future",
+        "ar": "الشرط الأول لاحتمال حقيقي في المستقبل: If + المضارع البسيط، ثم will + أصل الفعل.",
+        "example": "If we recycle more, we will reduce waste.",
+        "more": "Do not use will in the if-part: If it rains (not If it will rain)."
+      },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "If we recycle more, we ___ reduce waste.",
+          "hint": "النتيجة في المستقبل.",
+          "explain": "Result → will + base verb. Another example: If you practise, you will improve.",
           "options": [
             "will",
-            "were",
-            "did"
+            "did",
+            "were"
           ],
           "answer": 0,
-          "explain": "First conditional: If + present, will + verb. → If we recycle more, we will reduce waste.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "were": "were للماضي.",
+            "did": "did للماضي."
+          },
+          "id": "g9-gramm-s5-1"
         },
         {
           "type": "gap_fill",
-          "prompt": "Although he was tired, he ___ his work.",
+          "prompt": "If it ___ tomorrow, the trip will be cancelled.",
+          "hint": "جزء if يأتي في المضارع البسيط.",
+          "explain": "If-part → present simple, even for the future. Another example: If she calls, I will tell you.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "If you ___ early, you will get a good seat.",
+            "explain": "If + present simple: If you arrive.",
+            "options": [
+              "arrived",
+              "arrive",
+              "will arrive"
+            ],
+            "answer": 1
+          },
           "options": [
-            "finish",
-            "finished",
-            "finishing"
+            "rains",
+            "rained",
+            "will rain"
           ],
-          "answer": 1,
-          "explain": "The sentence is in the past (was), so we use finished. → Although he was tired, he finished his work.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 0,
+          "optionHints": {
+            "will rain": "لا نستخدم will في جملة if.",
+            "rained": "rained للماضي."
+          },
+          "id": "g9-gramm-s5-2"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the halves.",
+          "pairs": [
+            [
+              "If you water the plants,",
+              "they will grow."
+            ],
+            [
+              "If we leave now,",
+              "we will catch the bus."
+            ],
+            [
+              "If you ask politely,",
+              "people will help you."
+            ]
+          ],
+          "hint": "ابحث عن النتيجة المنطقية لكل شرط.",
+          "explain": "Each if-clause has a logical result with will + base verb.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "If I finish my work early, I ___ help you.",
+            "explain": "Result → will help.",
+            "options": [
+              "was",
+              "will",
+              "did"
+            ],
+            "answer": 1
+          },
+          "id": "g9-gramm-s5-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "If",
+            "you",
+            "will",
+            "study",
+            "hard,",
+            "you",
+            "will",
+            "pass."
+          ],
+          "answer": 2,
+          "fix": "remove will → If you study hard",
+          "hint": "انظر إلى جزء if: هل نستخدم فيه will؟",
+          "explain": "No will in the if-part: If you study hard, you will pass.",
+          "id": "g9-gramm-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Relative clauses: who, which, where",
+        "ar": "جمل الصلة: who وwhich وwhere"
+      },
+      "lesson": {
+        "en": "who for people · which for things · where for places",
+        "ar": "نستخدم who للأشخاص، وwhich للأشياء، وwhere للأماكن.",
+        "example": "A pharmacist is a person who sells medicine. A ruler is a tool which measures length. A library is a place where you borrow books.",
+        "more": "that can replace who / which in many sentences."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "A teacher is a person ___ helps students learn.",
+          "hint": "teacher إنسان.",
+          "explain": "People → who. Another example: A pilot is someone who flies planes.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "which": "which للأشياء.",
+            "where": "where للأماكن."
+          },
+          "id": "g9-gramm-s6-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "This is the museum ___ we saw the old boats.",
+          "hint": "الكلام عن مكان حدث فيه شيء.",
+          "explain": "Place where something happens → where. Another example: That is the café where we met.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The souq is a place ___ people buy spices.",
+            "explain": "A place where something happens → where.",
+            "options": [
+              "which",
+              "where",
+              "who"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "where",
+            "who",
+            "which"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "which": "which للشيء نفسه، لكن هنا نتكلم عمّا حدث في المكان.",
+            "who": "who للأشخاص."
+          },
+          "id": "g9-gramm-s6-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I lost the pen ___ my father gave me.",
+          "hint": "pen شيء.",
+          "explain": "Things → which (or that). Another example: The phone which I bought is fast.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "This is the laptop ___ I use for school.",
+            "explain": "Things → which.",
+            "options": [
+              "which",
+              "who",
+              "where"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "who": "who للأشخاص.",
+            "where": "where للأماكن."
+          },
+          "id": "g9-gramm-s6-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Join the ideas into one sentence.",
+          "answer": [
+            "The",
+            "girl",
+            "who",
+            "won",
+            "the",
+            "prize",
+            "is",
+            "my",
+            "cousin."
+          ],
+          "hint": "ضع جملة الصلة مباشرة بعد الاسم الذي تصفه.",
+          "explain": "The relative clause comes after the noun it describes: The girl who won the prize is my cousin.",
+          "id": "g9-gramm-s6-4"
         }
       ]
     }

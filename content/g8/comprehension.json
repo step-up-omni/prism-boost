@@ -3,10 +3,10 @@
   "grade": 8,
   "skill": "comprehension",
   "title": {
-    "en": "Reading Comprehension",
-    "ar": "الفهم القرائي"
+    "en": "Reading Detective",
+    "ar": "محقق القراءة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,139 +14,652 @@
       "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
     },
     {
-      "en": "Some answers use different words from the text. Think about the meaning.",
-      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+      "en": "A good detective shows evidence: which words in the text prove your answer?",
+      "ar": "المحقق الجيد يقدّم الدليل: ما الكلمات في النص التي تثبت إجابتك؟"
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "passage": {
-        "text": "Last Saturday, Salem visited his grandfather. They talked about traditional boats and life near the sea."
+      "session": {
+        "en": "Details in a notice",
+        "ar": "التفاصيل في الإعلان"
+      },
+      "lesson": {
+        "en": "Notices are short. Scan for dates, times, places and rules.",
+        "ar": "الإعلانات قصيرة؛ امسحها بعينك بحثًا عن التواريخ والأوقات والأماكن والقواعد.",
+        "example": "Swimming Club: Mondays, 3–4 p.m. Bring a swimming cap.",
+        "more": "Scan = look quickly for one piece of information."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Who did Salem visit?",
+          "prompt": "When does the photography club meet?",
+          "hint": "ابحث عن اسم اليوم.",
+          "explain": "The notice says: “Meets: Wednesdays, 2:30–3:30.”",
           "options": [
-            "His uncle",
-            "His grandfather",
-            "His teacher"
+            "on Mondays",
+            "on Wednesdays",
+            "every day"
           ],
           "answer": 1,
-          "explain": "The text says: “Last Saturday, Salem visited his grandfather.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Who did Salem visit?”"
-          }
+          "id": "g8-compr-s1-1"
         },
         {
           "type": "mcq",
-          "prompt": "What did they talk about?",
+          "prompt": "What must members bring?",
+          "hint": "ابحث عن Bring.",
+          "explain": "The notice says: “Bring: a phone or a camera.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where is the chess club?",
+            "explain": "Room 12 is in the notice.",
+            "passage": {
+              "text": "Chess Club — Room 12 — Sundays. Bring your own chess set if you have one."
+            },
+            "options": [
+              "Room 21",
+              "Room 12",
+              "the library"
+            ],
+            "answer": 1
+          },
           "options": [
-            "Traditional boats",
-            "New cars",
-            "School tests"
+            "a phone or camera",
+            "a laptop",
+            "paint"
           ],
           "answer": 0,
-          "explain": "The text says: “They talked about traditional boats and life near the sea.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What did they talk about?”"
-          }
+          "id": "g8-compr-s1-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Students need their parents' permission to join.",
+          "answer": true,
+          "hint": "ابحث عن permission.",
+          "explain": "The notice says: “Permission form needed from parents.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Do students need to sign up?",
+            "explain": "No sign-up needed.",
+            "passage": {
+              "text": "Football trials: Grade 8 only. No sign-up needed."
+            },
+            "options": [
+              "Only Grade 7",
+              "No",
+              "Yes"
+            ],
+            "answer": 1
+          },
+          "id": "g8-compr-s1-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the last day to sign up?",
+          "hint": "نص جديد.",
+          "explain": "The notice says: “Sign up by 15 October.”",
+          "passage": {
+            "text": "SCHOOL BASKETBALL TEAM — Training: Sundays and Tuesdays, 3:00 p.m. Sign up by 15 October with Mr Saleh. First match: 2 November."
+          },
+          "options": [
+            "the first match",
+            "15 October",
+            "5 October"
+          ],
+          "answer": 1,
+          "id": "g8-compr-s1-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "PHOTOGRAPHY CLUB — Meets: Wednesdays, 2:30–3:30, Art Room. Bring: a phone or a camera. Permission form needed from parents. Learn to take great photos of nature and heritage sites!"
+      }
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Main idea of a paragraph",
+        "ar": "الفكرة الرئيسة للفقرة"
+      },
+      "lesson": {
+        "en": "The topic sentence (often the first) gives the main idea.",
+        "ar": "الجملة المفتاحية (غالبًا الأولى) تحمل الفكرة الرئيسة للفقرة.",
+        "example": "Recycling helps our community in many ways. (topic sentence)",
+        "more": "The other sentences give examples or reasons."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What is the main idea of the paragraph?",
+          "hint": "ابحث عن الجملة العامة التي تجمع التفاصيل.",
+          "explain": "The first sentence gives the main idea; the rest are examples.",
+          "options": [
+            "Visiting grandparents keeps families close.",
+            "Grandparents tell stories.",
+            "Salem likes boats."
+          ],
+          "answer": 0,
+          "id": "g8-compr-s2-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What did Salem and his grandfather talk about?",
+          "hint": "ابحث عن talked about.",
+          "explain": "The text says: “They talked about traditional boats and life near the sea.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which is the topic sentence?",
+            "explain": "The first, general sentence is the topic sentence.",
+            "passage": {
+              "text": "Sports help young people. They keep the body fit, they teach teamwork and they reduce stress."
+            },
+            "options": [
+              "They reduce stress.",
+              "They keep the body fit.",
+              "Sports help young people."
+            ],
+            "answer": 2
+          },
+          "options": [
+            "traditional boats and life near the sea",
+            "school exams",
+            "football"
+          ],
+          "answer": 0,
+          "id": "g8-compr-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a supporting detail?",
+          "hint": "التفصيلة الداعمة مثال محدد.",
+          "explain": "Showing old photos is one specific example that supports the main idea.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which is a supporting detail?",
+            "explain": "A specific example supports the main idea.",
+            "passage": {
+              "text": "Water is important for good health. It keeps us cool and helps us think."
+            },
+            "options": [
+              "It keeps us cool.",
+              "Health is good.",
+              "Water is important for good health."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "Visiting grandparents keeps families close.",
+            "Family is important.",
+            "His grandfather showed him old photos."
+          ],
+          "answer": 2,
+          "id": "g8-compr-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the main idea?",
+          "hint": "نص جديد: الفكرة العامة.",
+          "explain": "The first sentence is the topic sentence; shade, cleaner air and homes for birds are supporting examples.",
+          "passage": {
+            "text": "Trees make our city better. They give shade on hot days and they clean the air. They are also homes for many birds."
+          },
+          "options": [
+            "Birds like trees.",
+            "Trees make our city better.",
+            "Trees are green."
+          ],
+          "answer": 1,
+          "id": "g8-compr-s2-4"
+        }
+      ],
+      "passage": {
+        "text": "Visiting grandparents keeps families close. Last Saturday, Salem visited his grandfather. They talked about traditional boats and life near the sea. His grandfather showed him old photos."
+      }
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
-      "passage": {
-        "text": "A class collected used paper for recycling. Each group brought a box. By the end of the week, they had filled six boxes."
+      "session": {
+        "en": "Causes and results",
+        "ar": "الأسباب والنتائج"
+      },
+      "lesson": {
+        "en": "Linking words show cause and result: because, as a result, so, due to.",
+        "ar": "كلمات الربط تبيّن السبب والنتيجة.",
+        "example": "The class collected paper. As a result, they filled six boxes.",
+        "more": "As a result = this is the effect."
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "Why did the class collect paper?",
+          "hint": "ابحث عن for.",
+          "explain": "The text says: “A class collected used paper for recycling.”",
           "options": [
-            "To sell books",
-            "To recycle it",
-            "To draw pictures"
+            "to sell it",
+            "for recycling",
+            "to make kites"
           ],
           "answer": 1,
-          "explain": "The text says: “A class collected used paper for recycling.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Why did the class collect paper?”"
-          }
+          "id": "g8-compr-s3-1"
         },
         {
           "type": "mcq",
           "prompt": "How many boxes were filled?",
-          "options": [
-            "Four",
-            "Five",
-            "Six"
-          ],
-          "answer": 2,
+          "hint": "ابحث عن filled.",
           "explain": "The text says: “By the end of the week, they had filled six boxes.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “How many boxes were filled?”"
-          }
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why was the match postponed?",
+            "explain": "Due to = because of.",
+            "passage": {
+              "text": "Due to heavy rain, the match was postponed."
+            },
+            "options": [
+              "the referee",
+              "a strong team",
+              "heavy rain"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "six",
+            "two",
+            "sixteen"
+          ],
+          "answer": 0,
+          "id": "g8-compr-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the result of the project?",
+          "hint": "ابحث عن As a result.",
+          "explain": "The text says: “As a result, the school used less new paper.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What was the result?",
+            "explain": "As a result → effect.",
+            "passage": {
+              "text": "The school planted fifty trees. As a result, the playground is cooler."
+            },
+            "options": [
+              "The playground is cooler.",
+              "They planted trees.",
+              "It is hotter."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "The school bought more paper.",
+            "The school used less new paper.",
+            "Students stopped writing."
+          ],
+          "answer": 1,
+          "id": "g8-compr-s3-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why did the café close early?",
+          "hint": "نص جديد.",
+          "explain": "The text says: “Due to a power cut, the café closed early.”",
+          "passage": {
+            "text": "Due to a power cut, the café closed early on Tuesday. As a result, customers went to the restaurant next door."
+          },
+          "options": [
+            "because it was Friday",
+            "because of a power cut",
+            "because it was empty"
+          ],
+          "answer": 1,
+          "id": "g8-compr-s3-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "A class collected used paper for recycling. By the end of the week, they had filled six boxes. As a result, the school used less new paper."
+      }
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Words in context",
+        "ar": "معنى الكلمة من السياق"
+      },
+      "lesson": {
+        "en": "Guess new words from the sentence around them.",
+        "ar": "خمّن معنى الكلمة الجديدة من الجملة التي حولها.",
+        "example": "The path was narrow, so only one person could walk on it. → narrow = not wide",
+        "more": "Look for examples, opposites and explanations near the word."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "In the text, 'exhausted' means…",
+          "hint": "ماذا فعل بعد أن كان exhausted؟",
+          "explain": "Clue: after a long hike he 'slept for ten hours', so exhausted = very tired.",
+          "options": [
+            "very happy",
+            "very tired",
+            "very hungry"
+          ],
+          "answer": 1,
+          "id": "g8-compr-s4-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does 'spectacular' mean in the text?",
+          "hint": "كيف وصف الغروب؟",
+          "explain": "Clue: 'everyone took photos' — people photograph impressive things.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does 'cramped' mean?",
+            "explain": "couldn't move → too small.",
+            "passage": {
+              "text": "The room was so cramped that we couldn't move our chairs."
+            },
+            "options": [
+              "very bright",
+              "very clean",
+              "too small"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "boring",
+            "dangerous",
+            "very beautiful and impressive"
+          ],
+          "answer": 2,
+          "id": "g8-compr-s4-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does 'reluctant' mean?",
+          "hint": "ابحث عن but… at first.",
+          "explain": "Clue: 'He was reluctant at first, but his friends encouraged him.' → he did not want to.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does 'murky' mean?",
+            "explain": "couldn't see → not clear.",
+            "passage": {
+              "text": "The water was so murky that we couldn't see the fish."
+            },
+            "options": [
+              "very deep",
+              "not clear",
+              "very cold"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "excited",
+            "not wanting to do something",
+            "fast"
+          ],
+          "answer": 1,
+          "id": "g8-compr-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does 'scarce' mean?",
+          "hint": "نص جديد.",
+          "explain": "Clue: 'people had to walk for hours to find it' → scarce = there is not much.",
+          "passage": {
+            "text": "In the past, fresh water was scarce in the desert. People had to walk for hours to find it."
+          },
+          "options": [
+            "fresh",
+            "hard to find",
+            "cheap"
+          ],
+          "answer": 1,
+          "id": "g8-compr-s4-4"
+        }
+      ],
+      "passage": {
+        "text": "Badr was reluctant at first, but his friends encouraged him to join the hike. After a long hike, he was exhausted and slept for ten hours. The sunset from the hill was spectacular, and everyone took photos."
+      }
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
-      "passage": {
-        "text": "Aisha wanted to finish her project quickly, but she noticed a mistake. She checked her work again and corrected it before handing it in."
+      "session": {
+        "en": "Understanding characters",
+        "ar": "فهم الشخصيات"
+      },
+      "lesson": {
+        "en": "Characters' actions show what kind of people they are.",
+        "ar": "تصرفات الشخصيات تكشف صفاتها.",
+        "example": "Aisha noticed a mistake and corrected it. → careful, responsible",
+        "more": "Ask: what did they do? what did they say?"
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "What did Aisha notice?",
+          "hint": "ابحث عن noticed.",
+          "explain": "The text says: “She noticed a mistake.”",
           "options": [
-            "A mistake",
-            "A missing bag",
-            "A new lesson"
+            "a mistake in her project",
+            "a broken pen",
+            "a new student"
           ],
           "answer": 0,
-          "explain": "The text says: “Aisha wanted to finish her project quickly, but she noticed a mistake.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What did Aisha notice?”"
-          }
+          "id": "g8-compr-s5-1"
         },
         {
           "type": "mcq",
-          "prompt": "Which quality did she show?",
+          "prompt": "Which quality did Aisha show?",
+          "hint": "ماذا فعلت بعد أن لاحظت الخطأ؟",
+          "explain": "She checked her work again and corrected it, even though she wanted to finish quickly.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which quality did Omar show?",
+            "explain": "Keeping a promise → reliable.",
+            "passage": {
+              "text": "Omar promised to help his neighbour on Friday, and he arrived on time."
+            },
+            "options": [
+              "rudeness",
+              "reliability",
+              "laziness"
+            ],
+            "answer": 1
+          },
           "options": [
-            "Carelessness",
-            "Patience and care",
-            "Anger"
+            "responsibility",
+            "laziness",
+            "impatience"
+          ],
+          "answer": 0,
+          "id": "g8-compr-s5-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Aisha handed in the project without checking it.",
+          "answer": false,
+          "hint": "هل راجعت عملها؟",
+          "explain": "The text says she checked her work again. So the statement is false.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Did Hamza check the form?",
+            "explain": "read it twice.",
+            "passage": {
+              "text": "Before he submitted the form, Hamza read it twice."
+            },
+            "options": [
+              "Only once.",
+              "No.",
+              "Yes, twice."
+            ],
+            "answer": 2
+          },
+          "id": "g8-compr-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What kind of person is Maryam?",
+          "hint": "نص جديد: ماذا فعلت بمصروفها؟",
+          "explain": "She used her pocket money to buy food for a family in need → generous.",
+          "passage": {
+            "text": "Maryam saved her pocket money for a month. During Ramadan, she used it to buy food boxes for a family in need."
+          },
+          "options": [
+            "selfish",
+            "generous",
+            "shy"
           ],
           "answer": 1,
-          "explain": "The text says: “She checked her work again and corrected it.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Which quality did she show?”"
-          }
+          "id": "g8-compr-s5-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Aisha wanted to finish her project quickly, but she noticed a mistake. She checked her work again and corrected it. Her teacher praised her careful work."
+      }
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Fact or opinion in texts",
+        "ar": "الحقيقة والرأي في النصوص"
+      },
+      "lesson": {
+        "en": "Facts can be proved. Opinions use words like best, beautiful, should, I think.",
+        "ar": "الحقائق يمكن إثباتها، والآراء تستخدم كلمات مثل best وshould وI think.",
+        "example": "Fact: The souq opens at 4 p.m. Opinion: It's the most exciting place in the city.",
+        "more": "Numbers and dates are usually facts."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a fact?",
+          "hint": "الحقيقة يمكن التحقق منها.",
+          "explain": "We can check that there are spice shops. 'Most exciting' and 'should' are opinions.",
+          "options": [
+            "Everyone should visit it.",
+            "It is the most exciting place in Doha.",
+            "Souq Waqif has many spice shops."
+          ],
+          "answer": 2,
+          "id": "g8-compr-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is an opinion?",
+          "hint": "ابحث عن كلمة رأي.",
+          "explain": "'delicious' shows the writer's taste; another person may disagree.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which part is an opinion?",
+            "explain": "'coolest' = opinion.",
+            "passage": {
+              "text": "The new mall has 200 shops. It's the coolest place to spend a weekend."
+            },
+            "options": [
+              "200 shops",
+              "a new mall",
+              "the coolest place to spend a weekend"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "The souq opens in the afternoon.",
+            "It is in the centre of Doha.",
+            "The food there is delicious."
+          ],
+          "answer": 2,
+          "id": "g8-compr-s6-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Fact or opinion?",
+          "categories": [
+            "Fact",
+            "Opinion"
+          ],
+          "items": [
+            [
+              "The souq opens in the afternoon.",
+              0
+            ],
+            [
+              "The souq is beautiful at night.",
+              1
+            ],
+            [
+              "You can buy spices and perfume there.",
+              0
+            ],
+            [
+              "It's the best place for photos.",
+              1
+            ]
+          ],
+          "hint": "هل يمكن إثباتها؟",
+          "explain": "Opening times and products are facts. 'beautiful' and 'best' are opinions.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Is this a fact or an opinion?",
+            "explain": "A distance can be measured.",
+            "passage": {
+              "text": "The marathon is 42 kilometres long."
+            },
+            "options": [
+              "a fact",
+              "a guess",
+              "an opinion"
+            ],
+            "answer": 0
+          },
+          "id": "g8-compr-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence from the review is a fact?",
+          "hint": "نص جديد.",
+          "explain": "Opening times can be checked; 'stunning' and 'the best' are opinions.",
+          "passage": {
+            "text": "The museum is closed on Fridays until 1:30 p.m. The building is stunning. It's the best museum I have visited."
+          },
+          "options": [
+            "The museum is closed on Fridays until 1:30 p.m.",
+            "The building is stunning.",
+            "It's the best museum I have visited."
+          ],
+          "answer": 0,
+          "id": "g8-compr-s6-4"
+        }
+      ],
+      "passage": {
+        "text": "Souq Waqif is in the centre of Doha. It opens in the afternoon and has many spice shops. In my opinion, it is the most exciting place in Doha. The food there is delicious, and everyone should visit it."
+      }
     }
   ]
 }

@@ -2,28 +2,31 @@
   "schemaVersion": 1,
   "grade": 8,
   "skill": "comprehension",
-  "title": { "en": "[Pack title]", "ar": "[عنوان المسار]" },
-  "curriculumRef": "[Curriculum reference: term · unit · lesson]",
+  "title": { "en": "[Experience name]", "ar": "[اسم التجربة]" },
+  "curriculumRef": "[Independent foundational remediation / reference]",
   "status": "draft",
   "learn": [
-    { "en": "[Short strategy tip in English]", "ar": "[شرح مختصر بالعربية]" }
+    { "en": "[Path strategy tip]", "ar": "[شرح مختصر بالعربية]" }
   ],
   "sets": [
     {
-      "id": "set-1",
+      "id": "start-1",
       "level": 1,
-      "title": { "en": "[Set title]", "ar": "[عنوان المجموعة]" },
-      "passage": { "text": "[Reading passage]" },
+      "title": { "en": "Start", "ar": "انطلق" },
+      "session": { "en": "[Session focus]", "ar": "[محور الجلسة]" },
+      "lesson": { "en": "[Mini-lesson rule]", "ar": "[الشرح بالعربية]", "example": "[Example sentence]", "more": "[Extra example shown when Discover was wrong]" },
+      "passage": { "text": "[Reading passage shared by the session; listening uses audioText]" },
       "items": [
-        { "type": "mcq", "prompt": "[Question]", "options": ["[A]", "[B]", "[C]"], "answer": 0,
-          "feedback": { "correct": "[Why it is right]", "wrong": "[Hint]" }, "explain": "[Optional explanation]" },
-        { "type": "true_false", "prompt": "[Statement]", "answer": true },
-        { "type": "gap_fill", "prompt": "[Sentence with ___ ]", "options": ["[a]", "[b]"], "answer": 1 },
-        { "type": "order", "prompt": "[Put the words in order]", "answer": ["[w1]", "[w2]", "[w3]"] },
-        { "type": "match", "prompt": "[Match]", "pairs": [["[word 1]", "[meaning 1]"], ["[word 2]", "[meaning 2]"]] },
-        { "type": "speak", "prompt": "[Say the sentence]", "model": "[Model sentence]", "tips": ["[Tip]"] },
-        { "type": "write", "prompt": "[Writing task]", "minWords": 40, "checklist": ["[Criterion 1]", "[Criterion 2]"], "model": "[Model answer]" }
+        { "id": "[unique id]", "type": "mcq", "prompt": "[Discover: quick diagnostic question]", "options": ["[A]", "[B]", "[C]"], "answer": 0,
+          "hint": "[تلميح مرتبط بنوع الخطأ]", "explain": "[Concept + a NEW example]", "icons": ["🚌", "🚲", "🚗"],
+          "optionHints": { "[B]": "[لماذا هذا الخيار خطأ]" } },
+        { "type": "gap_fill", "prompt": "[Play: sentence with ___ ]", "options": ["[a]", "[b]", "[c]"], "answer": 1, "hint": "[تلميح]", "explain": "[Rule + new example]",
+          "recovery": { "type": "mcq", "prompt": "[Separately authored remedial item on the same idea]", "options": ["[x]", "[y]"], "answer": 0, "explain": "[Why]" } },
+        { "type": "categorize", "prompt": "[Sort]", "categories": ["[A]", "[B]"], "items": [["[w1]", 0], ["[w2]", 1], ["[w3]", 0], ["[w4]", 1]], "hint": "[تلميح]", "explain": "[Why]" },
+        { "type": "spot", "prompt": "Tap the wrong word.", "tokens": ["[My]", "[sister]", "[are]", "[kind.]"], "answer": 2, "fix": "[is]", "hint": "[تلميح]", "explain": "[Master: new context]",
+          "passage": { "text": "[Optional new text for the Master item]" } }
       ]
     }
-  ]
+  ],
+  "_otherTypes": "true_false (answer: boolean) · order (answer: tokens; layout: \"lines\") · match (pairs: 3+) · speak (mode: repeat|swap|free, model, checklist, frame/choices for swap) · write (model, checklist, tips; minWords optional and never a quality gate)"
 }

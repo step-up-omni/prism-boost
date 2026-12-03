@@ -1,142 +1,289 @@
-import { GRADES, SKILLS, SKILL_IDS, packPath, CONTENT_ROOT } from "./config.js";
+import { GRADES, SKILLS, SKILL_IDS, SPECTRUM, packPath, CONTENT_ROOT } from "./config.js";
 import { parseRoute, pathLink } from "./router.js";
 import { validatePack } from "./validate.js";
-import { renderItem, speak, h, put } from "./activities.js";
+import { renderItem, speak, stopSpeech, hasTTS, h, put, en } from "./activities.js";
+import { planSession, evaluateSession, recommend, recordAttempt, STATUS, PRODUCTIVE } from "./boost-session.js";
+import { ICONS, icon } from "./icons.js";
 
 const app = document.getElementById("app");
+const params = new URLSearchParams(location.search);
+const PREVIEW = params.has("preview"); // reviewers only: shows draft packs with a clear banner
 const store = {
   get(k) { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* private mode: progress is optional */ } },
 };
-const starsFor = (pct) => (pct >= 0.85 ? 3 : pct >= 0.6 ? 2 : 1);
+
+// ---- Prism Power: light mode for reduced motion or low-power devices ----
+(function perf() {
+  const root = document.documentElement;
+  const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const nav = navigator || {};
+  const low = (nav.deviceMemory && nav.deviceMemory <= 2) || (nav.hardwareConcurrency && nav.hardwareConcurrency <= 2) || (nav.connection && nav.connection.saveData);
+  if (reduce) root.classList.add("calm");
+  if (low || params.has("lite")) root.classList.add("lite");
+  const gem = document.querySelector(".brand .gem"); if (gem) gem.innerHTML = ICONS.prism;
+})();
+
 const theme = (skill) => { const s = SKILLS[skill]; document.documentElement.style.setProperty("--skill", s.color); document.documentElement.style.setProperty("--tint", s.tint); };
+const focusHead = () => { const t = app.querySelector("[data-focus]"); if (t) t.focus({ preventScroll: false }); window.scrollTo({ top: 0 }); };
+const screen = (...kids) => { stopSpeech(); put(app, h("div", { class: "screen enter" }, kids.flat(Infinity))); focusHead(); };
 
 async function loadManifest() {
   try { const r = await fetch(`${CONTENT_ROOT}/manifest.json`, { cache: "no-store" }); return r.ok ? await r.json() : { packs: {} }; } catch { return { packs: {} }; }
 }
+// Governance: a pack is live for students only if the manifest marks it "approved" AND the pack itself says "reviewed".
+const entry = (m, g, s) => { const v = (m.packs || {})[`g${g}/${s}`]; return v && typeof v === "object" ? v : null; };
+const approvedIn = (m, g, s) => (entry(m, g, s) || {}).status === "approved";
 
+// ---------- Prism hero (inline SVG; spectrum bands light up with progress) ----------
+function prism(lit = 0, size = "lg") {
+  const bands = SPECTRUM.map((c, i) => `<path class="band${i < lit ? " on" : ""}" d="M108 ${62 + i * 3} L232 ${30 + i * 22} L232 ${48 + i * 22} L108 ${66 + i * 3}Z" fill="${c}"/>`).join("");
+  const el = h("div", { class: `prism ${size}`, role: "img", "aria-label": `تقدّم المنشور: ${lit} من 5` });
+  el.innerHTML = `<svg viewBox="0 0 240 150" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#F4E9EE" stop-opacity=".75"/><stop offset="1" stop-color="#D9C3CE" stop-opacity=".6"/></linearGradient>
+      <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#C9A9B8" stop-opacity=".45"/></linearGradient>
+      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
+    </defs>
+    <path d="M6 66 L82 62" stroke="url(#beam)" stroke-width="5" stroke-linecap="round"/>
+    <g class="bands">${bands}</g>
+    <g class="glass">
+      <path d="M70 128 L104 18 L142 128 Z" fill="url(#gl)" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+      <path d="M104 18 L142 128 L160 118 L122 12 Z" fill="url(#gr)" stroke="#fff" stroke-opacity=".8" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M70 128 L142 128 L160 118 L88 118" fill="#fff" fill-opacity=".35"/>
+      <path d="M92 52 L101 26" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+    </g></svg>`;
+  return el;
+}
+
+// ---------- Home ----------
 async function home(route) {
   document.documentElement.style.removeProperty("--skill");
   const manifest = await loadManifest();
-  const avail = (g, s) => (manifest.packs || {})[`g${g}/${s}`];
-  put(app, 
-    route.errors.length ? h("div", { class: "notice" }, "الرابط غير مكتمل أو غير صحيح. اختر مسارك من القائمة أدناه.") : null,
-    h("p", { class: "lead" }, "اختر الصف والمهارة لتبدأ مسارك: تعلّم · العب · تألّق"),
+  const live = (g, s) => approvedIn(manifest, g, s);
+  const anyLive = GRADES.some((g) => SKILL_IDS.some((s) => live(g, s)));
+  screen(
+    route.errors.length ? h("div", { class: "notice", role: "alert" }, "الرابط غير مكتمل أو غير صحيح. اختر مسارك من القائمة أدناه.") : null,
+    PREVIEW ? h("div", { class: "notice draft" }, "وضع المعاينة للمراجعين: المسارات المعروضة مسودات غير معتمدة للطلاب.") : null,
+    h("section", { class: "hero" }, prism(5, "lg"), h("div", {},
+      h("h1", { tabindex: "-1", "data-focus": "" }, "جلسات قصيرة تُضيء مهاراتك"),
+      h("p", { class: "lead" }, "اكتشف · تعلّم · العب · أتقِن · تألّق — كل جلسة 3 إلى 5 دقائق تقريبًا، دون تسجيل أو تحميل."),
+      !anyLive && !PREVIEW ? h("p", { class: "small" }, "المسارات قيد المراجعة التربوية، وستفتح هنا فور اعتمادها.") : null)),
     h("div", { class: "grid" }, SKILL_IDS.map((s) => h("section", { class: "skill", style: `--skill:${SKILLS[s].color};--tint:${SKILLS[s].tint}` },
-      h("h2", {}, h("span", { class: "ic" }, SKILLS[s].icon), h("span", { dir: "ltr" }, SKILLS[s].en), h("small", {}, SKILLS[s].ar)),
-      h("div", { class: "grades" }, GRADES.map((g) => h("a", { class: `grade ${avail(g, s) ? "" : "soon"}`, href: pathLink(g, s) }, `G${g}`, h("small", {}, avail(g, s) ? "ابدأ" : "قريبًا"))))))),
+      h("h2", {}, icon(s, "ico skill-ic"), h("span", { class: "names" }, h("span", { dir: "ltr", class: "exp" }, SKILLS[s].exp), h("small", {}, `${SKILLS[s].ar} · `, h("span", { dir: "ltr" }, SKILLS[s].en)))),
+      h("div", { class: "grades" }, GRADES.map((g) => {
+        const on = live(g, s), draft = !on && PREVIEW && entry(manifest, g, s);
+        return h("a", { class: `grade ${on || draft ? "" : "soon"}`, href: pathLink(g, s) + (PREVIEW ? "&preview=1" : "") }, `G${g}`, h("small", {}, on ? "ابدأ" : draft ? "مسودة" : "قريبًا"));
+      }))))),
   );
 }
 
+// ---------- Path ----------
 async function path(route) {
   const { grade, skill } = route; theme(skill);
   const S = SKILLS[skill];
   put(app, h("p", { class: "lead" }, "…جارٍ التحميل"));
-  let pack = null, problems = [];
   const manifest = await loadManifest();
-  const listed = Boolean((manifest.packs || {})[`g${grade}/${skill}`]);
+  const listed = Boolean(entry(manifest, grade, skill));
+  let pack = null, problems = [];
   try {
     const r = listed ? await fetch(packPath(grade, skill), { cache: "no-store" }) : { ok: false };
     if (r.ok) { pack = await r.json(); problems = validatePack(pack, { grade, skill }); }
   } catch { pack = null; }
-  const head = h("header", { class: "path-head" }, h("span", { class: "ic big" }, S.icon),
-    h("div", {}, h("h1", { dir: "ltr" }, `${S.en} · Grade ${grade}`), h("p", {}, `${S.ar} · الصف ${grade}`)));
-  if (!pack || problems.length) {
-    put(app, head, h("div", { class: "card soon-card" }, h("h2", {}, "✨ قريبًا"),
-      h("p", {}, "هذا المسار قيد الإعداد والمراجعة التربوية. احتفظ بالرابط، وسيعمل تلقائيًا عند إضافة التدريبات."),
-      problems.length && new URLSearchParams(location.search).has("debug") ? h("pre", { dir: "ltr" }, problems.join("\n")) : null,
+  const live = pack && !problems.length && approvedIn(manifest, grade, skill) && pack.status === "reviewed";
+  const reviewable = pack && !problems.length && PREVIEW;
+  const head = () => h("header", { class: "path-head" }, icon(skill, "ico big"),
+    h("div", {}, h("p", { class: "exp", dir: "ltr" }, S.exp), h("p", { class: "sub" }, `${S.ar} · الصف ${grade} · `, h("span", { dir: "ltr" }, `${S.en} · Grade ${grade}`))));
+  if (!live && !reviewable) {
+    screen(head(), h("div", { class: "card soon-card" }, h("h2", { tabindex: "-1", "data-focus": "" }, "✨ قريبًا"),
+      h("p", {}, "هذا المسار قيد الإعداد والمراجعة التربوية. احتفظ بالرابط، وسيعمل تلقائيًا عند اعتماده."),
+      problems.length && params.has("debug") ? h("pre", { dir: "ltr" }, problems.join("\n")) : null,
       h("a", { class: "ghost", href: "./" }, "كل المسارات")));
     return;
   }
-  // LEARN
-  let i = 0;
-  const learn = () => {
-    const card = pack.learn[i];
-    put(app, head, h("div", { class: "stage" }, h("span", { class: "step on" }, "Learn · تعلّم"), h("span", { class: "step" }, "Play · العب"), h("span", { class: "step" }, "Shine · تألّق")),
-      h("div", { class: "card learn" }, h("p", { class: "en big", dir: "ltr", lang: "en" }, card.en), h("p", {}, card.ar),
-        h("div", { class: "row" }, h("button", { class: "ghost", onclick: () => speak(card.en) }, "🔊 استمع"),
-          h("button", { class: "primary", onclick: () => { if (++i < pack.learn.length) learn(); else play(); } }, i + 1 < pack.learn.length ? "التالي" : "هيا نلعب ←"))));
-  };
-  // PLAY
-  const tts = "speechSynthesis" in window;
-  const queue = pack.sets.slice().sort((a, b) => a.level - b.level).flatMap((s) => s.items.map((it, k) => ({ set: s, it, first: k === 0 })));
-  let q = 0, points = 0, scored = 0, firstTry = 0;
-  const play = () => {
-    if (q >= queue.length) return shine();
-    const { set, it, first } = queue[q];
-    const next = h("button", { class: "primary", disabled: "", onclick: () => { if ("speechSynthesis" in window) speechSynthesis.cancel(); q++; play(); window.scrollTo({ top: 0 }); } }, q + 1 < queue.length ? "التالي ←" : "النتيجة ←");
-    const r = renderItem(it, ({ correct, score }) => {
-      if (r.auto) { scored++; points += score ?? (correct ? 1 : 0); if (correct) firstTry++; }
-      next.disabled = false; next.focus({ preventScroll: true }); if (transcript) transcript.hidden = false;
+  const banner = () => (!live ? h("div", { class: "notice draft" }, "معاينة للمراجعة — هذا المسار مسودة غير معتمدة للطلاب بعد.") : null);
+  const key = `pb2:g${grade}:${skill}`;
+  const progress = () => store.get(key) || {};
+
+  // ----- Path map -----
+  const map = () => {
+    const prog = progress(); const rec = recommend(pack, prog);
+    const done = pack.sets.filter((s) => ["mastered", "self"].includes((prog[s.id] || {}).best)).length;
+    const lit = Math.round((done / pack.sets.length) * 5);
+    const levels = [1, 2, 3].map((lv) => {
+      const sets = pack.sets.filter((s) => s.level === lv);
+      return h("section", { class: "level" }, h("h3", {}, `${"◆".repeat(lv)} ${sets[0].title.ar} · `, h("span", { dir: "ltr" }, sets[0].title.en)),
+        h("div", { class: "tiles" }, sets.map((s) => {
+          const p = prog[s.id] || {}; const st = p.best && STATUS[p.best]; const prod = s.items.some((i) => PRODUCTIVE.includes(i.type));
+          const isRec = rec.set && rec.set.id === s.id;
+          return h("button", { type: "button", class: `tile${isRec ? " rec" : ""}${p.best ? ` st-${p.best}` : ""}`, onclick: () => session(s) },
+            isRec ? h("span", { class: "badge" }, rec.reason === "practice" ? "تدرّب مرة أخرى" : "الجلسة المقترحة") : null,
+            h("span", { class: "t-en", dir: "ltr" }, s.session.en), h("span", { class: "t-ar" }, s.session.ar),
+            h("span", { class: "t-st" }, st ? (st.stars && !prod ? `${"★".repeat(st.stars)}${"☆".repeat(3 - st.stars)} · ${st.ar}` : `✓ ${st.ar}`) : "لم تبدأ بعد"));
+        })));
     });
-    const P = set.passage;
-    let passage = null, transcript = null;
-    if (P) {
-      const listenOnly = Boolean(P.audioText || P.audioSrc);
-      transcript = P.audioText ? h("details", { class: "transcript" }, h("summary", {}, "📄 اعرض النص المكتوب للمراجعة"), h("p", { class: "en", dir: "ltr", lang: "en" }, P.audioText)) : null;
-      passage = h("div", { class: "passage" },
-        P.text && !listenOnly ? h("p", { class: "en", dir: "ltr", lang: "en" }, P.text) : null,
+    const allDone = rec.reason === "complete";
+    screen(head(), banner(),
+      h("section", { class: "hero small-hero" }, prism(lit, "md"), h("div", {},
+        h("h2", { tabindex: "-1", "data-focus": "" }, allDone ? "أكملت المسار كله!" : "خريطة المسار"),
+        h("p", {}, `${done} من ${pack.sets.length} جلسات مكتملة · 3 مستويات · كل جلسة 4 أنشطة`),
+        rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, `ابدأ: ${rec.set.session.ar} ←`) : null,
+        allDone ? h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade, skill, kind: "path", done }) }, "🏆 بطاقة إتمام المسار") : null)),
+      h("details", { class: "how" }, h("summary", {}, "كيف أتعلّم في هذا المسار؟"),
+        pack.learn.map((c) => h("div", { class: "how-card" }, en(c.en), h("p", {}, c.ar))),
+        h("p", { class: "small" }, "اكتشف ← تعلّم ← العب ← أتقِن ← تألّق. الخطأ فرصة للتعلّم: ستحصل على تلميح ومحاولة ثانية ونشاط علاجي قصير.")),
+      levels, h("div", { class: "row center" }, h("a", { class: "ghost", href: "./" + (PREVIEW ? "?preview=1" : "") }, "كل المسارات")));
+  };
+
+  // ----- Session: Discover → Learn → Play → Master → Shine -----
+  const session = (set) => {
+    const plan = planSession(pack, set.level, pack.sets.filter((s) => s.level === set.level).indexOf(set));
+    const records = []; let discoverOk = null;
+    const productive = plan.items.some((p) => PRODUCTIVE.includes(p.item.type));
+    const rail = (phase) => {
+      const names = [["discover", "اكتشف"], ["learn", "تعلّم"], ["play", "العب"], ["master", "أتقِن"], ["shine", "تألّق"]];
+      const idx = names.findIndex((n) => n[0] === phase);
+      return h("ol", { class: "rail", "aria-label": "مراحل الجلسة" }, names.map(([id, ar], i) =>
+        h("li", { class: i < idx ? "done" : i === idx ? "on" : "", style: `--c:${SPECTRUM[i]}`, "aria-current": i === idx ? "step" : null }, h("span", { class: "dot" }), h("span", {}, ar))));
+    };
+    const top = (phase) => [head(), banner(), rail(phase),
+      h("p", { class: "set-title" }, h("span", { class: "lvl" }, `${set.title.ar} · `, h("span", { dir: "ltr" }, set.title.en)), " — ", h("span", {}, set.session.ar), " · ", h("bdi", { dir: "ltr" }, set.session.en))];
+
+    const passageEl = (P, revealLater) => {
+      if (!P) return { el: null, reveal: () => {} };
+      const audio = Boolean(P.audioText || P.audioSrc);
+      const tts = hasTTS();
+      let transcript = null;
+      if (P.audioText) {
+        transcript = h("details", { class: "transcript" }, h("summary", {}, "📄 النص المكتوب"), h("p", { class: "en", dir: "ltr", lang: "en" }, P.audioText));
+        if (tts && revealLater) transcript.hidden = true; else if (!tts) transcript.open = true;
+      }
+      const el = h("div", { class: `passage${audio ? " audio" : ""}` },
+        audio ? h("p", { class: "p-label" }, icon("ear", "ico tiny"), " استمع للمقطع") : h("p", { class: "p-label" }, "📖 اقرأ النص"),
+        P.text && !audio ? h("p", { class: "en", dir: "ltr", lang: "en" }, P.text) : null,
         P.audioSrc ? h("audio", { controls: "", src: `${CONTENT_ROOT}/${P.audioSrc}`, preload: "none" }) : null,
         P.audioText && tts ? h("div", { class: "row tight" },
-          h("button", { class: "ghost", onclick: () => speak(P.audioText) }, "🔊 استمع"),
-          h("button", { class: "ghost", onclick: () => speak(P.audioText, 0.7) }, "🐢 أبطأ")) : null,
-        P.audioText && !tts ? h("p", { class: "small" }, "الصوت غير متاح في هذا المتصفح، فاقرأ النص بدلًا من الاستماع:") : null,
+          h("button", { type: "button", class: "primary", onclick: () => speak(P.audioText) }, "🔊 استمع"),
+          h("button", { type: "button", class: "ghost", onclick: () => speak(P.audioText, 0.7) }, "🐢 أبطأ")) : null,
+        P.audioText && tts ? h("p", { class: "small" }, "الصوت مولَّد آليًا من متصفحك، وقد تختلف جودته ولهجته بين الأجهزة. يظهر النص المكتوب بعد إجابتك.") : null,
+        P.audioText && !tts ? h("p", { class: "small notice-inline" }, "الصوت غير متاح في هذا المتصفح، فاقرأ النص بدلًا من الاستماع.") : null,
         transcript);
-      if (transcript) { if (tts) transcript.hidden = true; else transcript.open = true; }
-    }
-    const newLevel = first && q > 0;
-    put(app, head, h("div", { class: "stage" }, h("span", { class: "step done" }, "Learn"), h("span", { class: "step on" }, "Play · العب"), h("span", { class: "step" }, "Shine")),
-      h("div", { class: "bar", role: "progressbar", "aria-valuemin": "0", "aria-valuemax": String(queue.length), "aria-valuenow": String(q) }, h("span", { style: `width:${Math.round((q / queue.length) * 100)}%` })),
-      h("p", { class: "small count-line" }, `النشاط ${q + 1} من ${queue.length}`),
-      newLevel ? h("div", { class: "level-up" }, `🎉 مستوى جديد: ${set.title.ar} · `, h("span", { dir: "ltr" }, set.title.en)) : null,
-      h("div", { class: "card" }, h("p", { class: "set-title" }, `${"⭐".repeat(set.level)}  ${set.title.ar} · `, h("span", { dir: "ltr" }, set.title.en)), passage, r.el, h("div", { class: "row end" }, next)));
-    if (first && P && P.audioText && skill === "listening") speak(P.audioText);
+      return { el, reveal: () => { if (transcript) transcript.hidden = false; } };
+    };
+
+    const itemScreen = (k, phase, after) => {
+      const { item } = plan.items[k];
+      const next = h("button", { type: "button", class: "primary", disabled: true, onclick: after }, phase === "master" ? "النتيجة ←" : phase === "discover" ? "تعلّم ←" : "التالي ←");
+      const recoveryZone = h("div", { class: "recovery-zone" });
+      const P = passageEl(item.passage || set.passage, true);
+      const label = { discover: ["🔎 اكتشف", "نشاط تشخيصي سريع — لا بأس إن أخطأت؛ سيساعدنا على اختيار الشرح المناسب."],
+        play: ["🎯 العب", "تدرّب: إن أخطأت ستحصل على تلميح ومحاولة ثانية."],
+        master: ["🏅 أتقِن", "طبّق وحدك في موقف جديد. إن احتجت تلميحًا سيظهر، لكنه يُحسب تدرّبًا بمساعدة."] }[phase];
+      const r = renderItem(item, (res) => {
+        P.reveal();
+        if (r.objective) {
+          records.push({ phase, type: item.type, firstCorrect: res.firstCorrect, correct: res.correct, supported: res.supported });
+          if (phase === "discover") discoverOk = res.firstCorrect;
+          if (phase === "play" && !res.firstCorrect && item.recovery) {
+            const RP = passageEl(item.recovery.passage, false);
+            const rr = renderItem(item.recovery, (rres) => {
+              records.push({ phase: "recovery", type: item.recovery.type, firstCorrect: rres.firstCorrect, correct: rres.correct, supported: true });
+              next.disabled = false; next.focus();
+            }, { mode: "recovery" });
+            put(recoveryZone, h("div", { class: "card recovery enter" }, h("h3", {}, "🔁 مهمة علاجية قصيرة"), h("p", { class: "small" }, "طبّق الفكرة نفسها في مثال جديد."), RP.el, rr.el));
+            return;
+          }
+        } else records.push({ phase, type: item.type, firstCorrect: null, reviewed: res.reviewed });
+        next.disabled = false; next.focus();
+      }, { mode: phase === "discover" ? "diagnostic" : "practice" });
+      screen(...top(phase),
+        h("div", { class: "card play" }, h("p", { class: "phase-tag", tabindex: "-1", "data-focus": "" }, label[0]), h("p", { class: "small" }, label[1]), P.el, r.el),
+        recoveryZone, h("div", { class: "row end" }, next));
+    };
+
+    const learn = () => {
+      const L = set.lesson; const needHelp = discoverOk === false;
+      screen(...top("learn"),
+        h("div", { class: "card learn" },
+          h("p", { class: "phase-tag", tabindex: "-1", "data-focus": "" }, "📘 تعلّم"),
+          discoverOk === true ? h("p", { class: "small good" }, "أحسنت في الاكتشاف! هذا تذكير سريع، ويمكنك الانتقال مباشرة.") : discoverOk === false ? h("p", { class: "small" }, "لنفهم الفكرة معًا بمثال واضح.") : null,
+          h("p", { class: "en big", dir: "ltr", lang: "en" }, L.en), h("p", { class: "ar-exp" }, L.ar),
+          h("div", { class: "example" }, h("span", { class: "ex-label" }, "مثال"), en(L.example), hasTTS() ? h("button", { type: "button", class: "ghost small-btn", onclick: () => speak(L.example) }, "🔊") : null),
+          L.more ? h("details", { class: "more", open: needHelp ? "" : null }, h("summary", {}, "مثال إضافي"), en(L.more)) : null,
+          h("div", { class: "row" }, h("button", { type: "button", class: "primary", onclick: () => itemScreen(1, "play", () => itemScreen(2, "play", () => itemScreen(3, "master", shine))) }, "هيا نلعب ←"))));
+    };
+
+    const shine = () => {
+      const ev = evaluateSession(records); const st = STATUS[ev.status];
+      const prog = recordAttempt(progress(), set.id, ev.status); store.set(key, prog);
+      const rec = recommend(pack, prog);
+      const eligible = ev.status === "mastered" || ev.status === "self";
+      const firstObj = records.filter((r) => r.phase !== "recovery" && typeof r.firstCorrect === "boolean");
+      const msg = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
+      const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
+      screen(...top("shine"),
+        h("div", { class: "card shine" }, prism(5, "md"),
+          h("h2", { tabindex: "-1", "data-focus": "" }, msg),
+          st.stars && !productive ? h("div", { class: "stars", "aria-label": `${st.stars} من 3 نجوم` }, "★".repeat(st.stars) + "☆".repeat(3 - st.stars)) : h("div", { class: "self-badge" }, "✓"),
+          h("p", { class: "status" }, h("strong", {}, st.ar), " · ", h("span", { dir: "ltr" }, st.en)),
+          firstObj.length ? h("p", { class: "small" }, `صحيح من المحاولة الأولى: ${firstObj.filter((r) => r.firstCorrect).length} من ${firstObj.length}`) : null,
+          productive ? h("p", { class: "small" }, "التحدث والكتابة يعتمدان على مراجعتك الذاتية أو مراجعة معلمك؛ لذلك لا تُمنح نجوم إتقان آلية فيهما.") : null,
+          h("p", { class: "small", dir: "ltr" }, "Small steps. Brighter skills."),
+          h("div", { class: "row center" },
+            rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, rec.set.id === set.id ? "أعد الجلسة ←" : `الجلسة التالية: ${rec.set.session.ar} ←`) : null,
+            eligible ? h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade, skill, kind: "session", status: ev.status, set }, shareBox) }, "📤 بطاقة الإنجاز") : null,
+            h("button", { type: "button", class: "ghost", onclick: map }, "خريطة المسار")),
+          !eligible ? h("p", { class: "small" }, ev.status === "supported" || ev.status === "completed" ? "بطاقة الإنجاز تظهر عند الإتقان المستقل أو المراجعة الذاتية الكاملة." : null) : null,
+          eligible ? h("p", { class: "small" }, "البطاقة لا تحتوي على اسمك أو أي بيانات شخصية.") : null, shareBox));
+    };
+    itemScreen(0, "discover", learn);
   };
-  // SHINE
-  const shine = () => {
-    const pct = scored ? points / scored : 1; const stars = starsFor(pct);
-    const key = `pb:g${grade}:${skill}`; const best = Math.max(stars, (store.get(key) || {}).best || 0); store.set(key, { best });
-    const msg = stars === 3 ? "رائع! مهارتك تتألق" : stars === 2 ? "أحسنت! خطوة أخرى نحو التألق" : "بداية جميلة! كل خطوة صغيرة تصنع فرقًا";
-    const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
-    const card = { grade, skill, stars, done: queue.length };
-    const shareBtn = h("button", { class: "primary", onclick: () => shareCard(card, shareBox) }, "📤 شارك بطاقة الإنجاز");
-    put(app, head, h("div", { class: "stage" }, h("span", { class: "step done" }, "Learn"), h("span", { class: "step done" }, "Play"), h("span", { class: "step on" }, "Shine · تألّق")),
-      h("div", { class: "card shine" }, h("div", { class: "stars", "aria-label": `${stars} من 3 نجوم` }, "★".repeat(stars) + "☆".repeat(3 - stars)),
-        h("h2", {}, msg),
-        scored ? h("p", {}, `من المحاولة الأولى: ${firstTry} من ${scored} · أنهيت ${queue.length} نشاطًا`) : h("p", {}, `أنهيت ${queue.length} نشاطًا تدريبيًا`),
-        stars < 3 ? h("p", { class: "small" }, "أعد المسار لتجمع نجومًا أكثر — التدرّب المتكرر يصنع الفرق.") : null,
-        h("p", { class: "small", dir: "ltr" }, "Small steps. Brighter skills."),
-        h("div", { class: "row center" }, shareBtn, h("button", { class: "ghost", onclick: () => location.reload() }, "أعد المحاولة"), h("a", { class: "ghost", href: "./" }, "كل المسارات")),
-        h("p", { class: "small" }, "البطاقة لا تحتوي على اسمك أو أي بيانات شخصية."), shareBox));
-  };
-  learn();
+  map();
 }
 
-// Achievement card: drawn locally on a canvas; contains only grade, skill and stars.
-function drawCard({ grade, skill, stars, done }) {
-  const S = SKILLS[skill]; const c = document.createElement("canvas"); c.width = 1080; c.height = 1080;
-  const x = c.getContext("2d");
-  const g = x.createLinearGradient(0, 0, 1080, 1080); g.addColorStop(0, "#8E1E4A"); g.addColorStop(1, "#4A0A20");
-  x.fillStyle = g; x.fillRect(0, 0, 1080, 1080);
-  x.save(); x.beginPath(); x.roundRect(80, 200, 920, 700, 48); x.clip();
-  x.fillStyle = "#ffffff"; x.fillRect(80, 200, 920, 700); x.fillStyle = S.color; x.fillRect(80, 200, 920, 18); x.restore();
-  const fit = (t, px, weight, max) => { let s = px; do { x.font = `${weight} ${s}px 'Segoe UI', Arial, sans-serif`; s -= 2; } while (x.measureText(t).width > max && s > 20); };
-  x.textAlign = "center"; x.direction = "ltr";
-  x.fillStyle = "#F3D9B0"; x.font = "700 64px 'Segoe UI', Arial, sans-serif"; x.fillText("Prism Boost", 540, 120);
-  x.font = "500 34px 'Segoe UI', Arial, sans-serif"; x.fillText("Learn · Play · Shine", 540, 170);
-  x.font = "120px 'Segoe UI Emoji', 'Apple Color Emoji', 'Noto Color Emoji', sans-serif"; x.fillStyle = "#000"; x.fillText(S.icon, 540, 360);
-  x.fillStyle = S.color; fit(`${S.en} · Grade ${grade}`, 64, 800, 840); x.fillText(`${S.en} · Grade ${grade}`, 540, 470);
-  x.direction = "rtl"; x.fillStyle = "#3E3036"; x.font = "700 48px Tahoma, Arial, sans-serif"; x.fillText(`${S.ar} · الصف ${grade}`, 540, 545);
-  x.direction = "ltr"; x.fillStyle = "#E0A21B"; x.font = "140px Arial, sans-serif"; x.fillText("★".repeat(stars) + "☆".repeat(3 - stars), 540, 710);
-  x.direction = "rtl"; x.fillStyle = "#3E3036"; x.font = "600 40px Tahoma, Arial, sans-serif"; x.fillText(`أكملت المسار · ${done} نشاطًا`, 540, 800);
-  x.direction = "ltr"; x.fillStyle = "#6B0F2F"; x.font = "italic 600 36px 'Segoe UI', Arial, sans-serif"; x.fillText("Small steps. Brighter skills.", 540, 860);
-  x.fillStyle = "#F3D9B0"; x.font = "500 30px 'Segoe UI', Arial, sans-serif"; x.fillText("Powered by Skill Prism · Step Up Omni", 540, 990);
-  return c;
+// ---------- Achievement card (drawn locally; grade, skill, session and status only) ----------
+function drawCard(c) {
+  const S = SKILLS[c.skill]; const cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1350;
+  const x = cv.getContext("2d");
+  const bg = x.createLinearGradient(0, 0, 1080, 1350); bg.addColorStop(0, "#5A0C29"); bg.addColorStop(.55, "#3A0719"); bg.addColorStop(1, "#1C0A14");
+  x.fillStyle = bg; x.fillRect(0, 0, 1080, 1350);
+  // spectrum beam
+  SPECTRUM.forEach((col, i) => { x.fillStyle = col; x.globalAlpha = .9; x.beginPath(); x.moveTo(560, 330 + i * 6); x.lineTo(1080, 170 + i * 70); x.lineTo(1080, 230 + i * 70); x.lineTo(560, 342 + i * 6); x.closePath(); x.fill(); });
+  x.globalAlpha = 1;
+  // white beam in
+  const wb = x.createLinearGradient(0, 0, 420, 0); wb.addColorStop(0, "rgba(255,255,255,0)"); wb.addColorStop(1, "rgba(255,255,255,.95)");
+  x.strokeStyle = wb; x.lineWidth = 12; x.lineCap = "round"; x.beginPath(); x.moveTo(20, 350); x.lineTo(430, 336); x.stroke();
+  // glass prism
+  const gg = x.createLinearGradient(380, 120, 640, 520); gg.addColorStop(0, "rgba(255,255,255,.95)"); gg.addColorStop(1, "rgba(220,190,205,.55)");
+  x.fillStyle = gg; x.strokeStyle = "#fff"; x.lineWidth = 6; x.lineJoin = "round";
+  x.beginPath(); x.moveTo(500, 110); x.lineTo(650, 540); x.lineTo(350, 540); x.closePath(); x.fill(); x.stroke();
+  x.fillStyle = "rgba(255,255,255,.35)"; x.beginPath(); x.moveTo(500, 110); x.lineTo(650, 540); x.lineTo(700, 505); x.lineTo(560, 95); x.closePath(); x.fill();
+  x.strokeStyle = "rgba(255,255,255,.9)"; x.lineWidth = 8; x.beginPath(); x.moveTo(455, 300); x.lineTo(490, 190); x.stroke();
+  const fit = (t, px, weight, max, fam = "'Segoe UI', Arial, sans-serif") => { let s = px; do { x.font = `${weight} ${s}px ${fam}`; s -= 2; } while (x.measureText(t).width > max && s > 18); };
+  x.textAlign = "center";
+  x.direction = "ltr"; x.fillStyle = "#F3D9B0"; fit("Prism Boost", 76, 800, 900); x.fillText("Prism Boost", 540, 650);
+  x.font = "500 34px 'Segoe UI', Arial, sans-serif"; x.fillStyle = "#F7EADF"; x.fillText("Learn · Play · Shine", 540, 700);
+  // panel
+  x.fillStyle = "rgba(255,255,255,.96)"; x.beginPath(); x.roundRect(90, 750, 900, 470, 44); x.fill();
+  x.fillStyle = S.color; x.beginPath(); x.roundRect(90, 750, 900, 16, [44, 44, 0, 0]); x.fill();
+  x.fillStyle = S.color; fit(`${S.exp} · Grade ${c.grade}`, 60, 800, 820); x.fillText(`${S.exp} · Grade ${c.grade}`, 540, 840);
+  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(`${S.ar} · الصف ${c.grade}`, 44, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(`${S.ar} · الصف ${c.grade}`, 540, 905);
+  let line1, line2, stars = 0;
+  if (c.kind === "path") { line1 = "Path complete · 6 sessions"; line2 = "أكملت المسار كاملًا"; }
+  else { const st = STATUS[c.status]; stars = c.status === "self" ? 0 : st.stars; line1 = `${c.set.title.en} · ${c.set.session.en}`; line2 = st.ar; }
+  x.direction = "ltr"; x.fillStyle = "#2B1B22"; fit(line1, 40, 700, 820); x.fillText(line1, 540, 975);
+  if (stars) { x.fillStyle = "#E0A21B"; x.font = "110px Arial, sans-serif"; x.fillText("★".repeat(stars) + "☆".repeat(3 - stars), 540, 1100); }
+  else { x.fillStyle = "#0B6B4A"; x.font = "800 92px Arial, sans-serif"; x.fillText("✓", 540, 1090); }
+  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(line2, 40, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(line2, 540, 1170);
+  x.direction = "ltr"; x.fillStyle = "#F3D9B0"; x.font = "italic 600 40px 'Segoe UI', Arial, sans-serif"; x.fillText("Small steps. Brighter skills.", 540, 1280);
+  x.font = "500 28px 'Segoe UI', Arial, sans-serif"; x.fillStyle = "#E9CFC0"; x.fillText("Powered by Skill Prism · Step Up Omni", 540, 1325);
+  return cv;
 }
 async function shareCard(card, box) {
+  box = box || (() => { const b = h("div", { class: "feedback", "aria-live": "polite" }); app.querySelector(".screen").append(b); return b; })();
   const canvas = drawCard(card);
   const blob = await new Promise((res) => canvas.toBlob(res, "image/png"));
-  const name = `prism-boost-g${card.grade}-${card.skill}.png`;
+  const name = `prism-boost-g${card.grade}-${card.skill}${card.set ? `-${card.set.id}` : "-path"}.png`;
   box.className = "feedback info";
   try {
     const file = new File([blob], name, { type: "image/png" });
@@ -146,9 +293,9 @@ async function shareCard(card, box) {
     }
   } catch (e) { if (e && e.name === "AbortError") { box.className = "feedback"; put(box); return; } }
   const url = URL.createObjectURL(blob);
-  put(box, h("strong", {}, "بطاقتك جاهزة"), h("img", { src: url, alt: "بطاقة الإنجاز", class: "card-img" }),
+  put(box, h("strong", {}, "بطاقتك جاهزة"), h("img", { src: url, alt: "بطاقة إنجاز Prism Boost", class: "card-img" }),
     h("div", { class: "row center" }, h("a", { class: "primary", href: url, download: name }, "حفظ الصورة")),
-    h("p", { class: "small" }, "على الهاتف يمكنك أيضًا الضغط مطولًا على الصورة لحفظها أو مشاركتها."));
+    h("p", { class: "small" }, "تُنشأ الصورة على جهازك فقط ولا تُرسل إلى أي خادم. على الهاتف يمكنك الضغط مطولًا عليها لحفظها."));
 }
 
 const route = parseRoute(location.search);

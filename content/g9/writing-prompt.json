@@ -3,10 +3,10 @@
   "grade": 9,
   "skill": "writing-prompt",
   "title": {
-    "en": "Writing",
-    "ar": "الكتابة"
+    "en": "Writing Studio",
+    "ar": "استوديو الكتابة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,140 +14,573 @@
       "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
     },
     {
-      "en": "Check: a capital letter at the start, a full stop at the end, and correct spelling.",
-      "ar": "راجع: حرف كبير في البداية، ونقطة في النهاية، وإملاء صحيح."
+      "en": "Check: capital letters, full stops, linking words and spelling. Quality matters more than length.",
+      "ar": "راجع الحروف الكبيرة والنقاط وأدوات الربط والإملاء؛ الجودة أهم من الطول."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Opinion and reasons",
+        "ar": "الرأي والأسباب"
+      },
+      "lesson": {
+        "en": "Opinion + reason + example: In my opinion… because… For example…",
+        "ar": "اكتب رأيك، ثم سببًا، ثم مثالًا يدعمه.",
+        "example": "In my opinion, school sport is important because it builds teamwork. For example, …",
+        "more": "Firstly, … Secondly, … to organise reasons"
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write a sentence giving a reason for studying English.",
-          "minWords": 8,
-          "model": "I study English because it helps me communicate with others.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "mcq",
+          "prompt": "Which sentence gives an opinion?",
+          "hint": "الرأي يبدأ بعبارة مثل In my opinion.",
+          "explain": "'In my opinion' introduces a view; the others are facts.",
+          "options": [
+            "In my opinion, reading clubs are useful.",
+            "The club meets on Monday.",
+            "There are twenty members."
           ],
-          "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+          "answer": 0,
+          "id": "g9-writi-s1-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Order the paragraph.",
+          "answer": [
+            "In my opinion, students should learn to cook.",
+            "Firstly, it teaches them to be independent.",
+            "Secondly, they can help their families.",
+            "For these reasons, cooking classes are a great idea."
+          ],
+          "hint": "رأي ← سبب أول ← سبب ثانٍ ← خاتمة.",
+          "explain": "Opinion → Firstly → Secondly → conclusion.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which word introduces a second reason?",
+            "explain": "Second reason → Secondly.",
+            "options": [
+              "Secondly",
+              "Finally",
+              "However"
+            ],
+            "answer": 0
+          },
+          "id": "g9-writi-s1-2"
         },
         {
           "type": "write",
-          "prompt": "Write a sentence suggesting a way to reduce waste.",
-          "minWords": 8,
-          "model": "We should reuse shopping bags to reduce plastic waste.",
+          "prompt": "Write one sentence giving a reason for studying English.",
+          "model": "I study English because it helps me communicate with people around the world.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I gave a clear reason.",
+            "My sentence is complete.",
+            "I used capital letters and full stops."
           ],
           "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+            "I study English because …"
+          ],
+          "id": "g9-writi-s1-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write an opinion paragraph: Should students have less homework? Give two reasons.",
+          "model": "In my opinion, students should have less homework. Firstly, they need time to rest and spend time with family. Secondly, too much homework can cause stress. For these reasons, teachers should give shorter tasks.",
+          "checklist": [
+            "I stated my opinion clearly.",
+            "I gave two reasons with Firstly / Secondly.",
+            "I wrote a conclusion.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "In my opinion, …",
+            "Firstly, …",
+            "Secondly, …",
+            "For these reasons, …"
+          ],
+          "id": "g9-writi-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Contrast: however and although",
+        "ar": "التعارض: however وalthough"
+      },
+      "lesson": {
+        "en": "Although + clause, main clause · Sentence. However, sentence.",
+        "ar": "although تربط فكرتين في جملة واحدة، وhowever تبدأ جملة جديدة وبعدها فاصلة.",
+        "example": "Although it was hot, we played outside. · It was hot. However, we played outside.",
+        "more": "Not: Although it was hot, but we played. (no but)"
+      },
+      "items": [
+        {
+          "type": "spot",
+          "prompt": "Tap the extra word.",
+          "tokens": [
+            "Although",
+            "he",
+            "was",
+            "tired,",
+            "but",
+            "he",
+            "finished",
+            "his",
+            "work."
+          ],
+          "answer": 4,
+          "fix": "remove but",
+          "hint": "although لا تحتاج but معها.",
+          "explain": "Although already shows contrast, so we don't add but: Although he was tired, he finished his work.",
+          "id": "g9-writi-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "The test was difficult. ___, most students passed.",
+          "hint": "تبدأ جملة جديدة بعدها فاصلة.",
+          "explain": "New sentence + comma → However.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "___ it was late, the shop was still open.",
+            "explain": "Two clauses in one sentence → Although.",
+            "options": [
+              "Although",
+              "However",
+              "So"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "However",
+            "Although",
+            "Because"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "Although": "Although تحتاج جملتين في جملة واحدة دون نقطة بينهما.",
+            "Because": "Because للسبب."
+          },
+          "id": "g9-writi-s2-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Join these with 'although': It was raining. We went to the mosque.",
+          "model": "Although it was raining, we went to the mosque.",
+          "checklist": [
+            "I used although correctly.",
+            "I did not add but.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "Although …, …"
+          ],
+          "id": "g9-writi-s2-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a paragraph about a challenge you faced. Use however and although.",
+          "model": "Learning to swim was a challenge for me. Although I was afraid of deep water, I practised every week. At first, I could only float. However, after two months, I could swim across the pool.",
+          "checklist": [
+            "I used however and although correctly.",
+            "My paragraph has a clear beginning and end.",
+            "I described how I overcame the challenge.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "… was a challenge for me.",
+            "Although …, …",
+            "However, …"
+          ],
+          "id": "g9-writi-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Problem and solution",
+        "ar": "المشكلة والحل"
+      },
+      "lesson": {
+        "en": "Problem → causes → solution → result",
+        "ar": "صف المشكلة وأسبابها، ثم اقترح حلًّا وبيّن نتيجته.",
+        "example": "Many students waste food. One reason is large portions. A solution is to take smaller portions.",
+        "more": "This would… / As a result…"
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write two or three sentences about managing time.",
-          "minWords": 15,
-          "model": "I make a list of my tasks each morning. I finish important work first and take short breaks.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "mcq",
+          "prompt": "Which sentence describes a SOLUTION?",
+          "hint": "الحل فعل مقترح.",
+          "explain": "'could add more fountains' suggests an action. The others describe the problem.",
+          "options": [
+            "The school could add more water fountains.",
+            "It is very hot in summer.",
+            "Students are often thirsty."
           ],
-          "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+          "answer": 0,
+          "id": "g9-writi-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Many students use plastic bottles. ___, the school will give everyone a refillable bottle.",
+          "hint": "العبارة تقدّم حلًّا.",
+          "explain": "'To solve this' introduces a solution.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "___, the problem became smaller.",
+            "explain": "Result → As a result.",
+            "options": [
+              "Although",
+              "As a result",
+              "Because"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Because of",
+            "However",
+            "To solve this"
+          ],
+          "answer": 2,
+          "id": "g9-writi-s3-2"
         },
         {
           "type": "write",
-          "prompt": "Write two or three sentences about teamwork.",
-          "minWords": 15,
-          "model": "Teamwork helps us solve problems together. We listen to each other and share tasks fairly.",
+          "prompt": "Write one sentence suggesting a way to reduce waste.",
+          "model": "We should reuse shopping bags to reduce plastic waste.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I suggested a clear action.",
+            "I said why it helps.",
+            "I used capital letters and full stops."
           ],
           "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+            "We should … to …",
+            "One solution is …"
+          ],
+          "id": "g9-writi-s3-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a problem–solution paragraph about traffic near your school.",
+          "model": "There is heavy traffic near our school every morning. This happens because many parents drive their children. One solution is a school bus service. As a result, there would be fewer cars and the air would be cleaner.",
+          "checklist": [
+            "I described the problem and a cause.",
+            "I suggested a solution.",
+            "I explained the result.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "There is …",
+            "This happens because …",
+            "One solution is …",
+            "As a result, …"
+          ],
+          "id": "g9-writi-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "A formal request",
+        "ar": "طلب رسمي"
+      },
+      "lesson": {
+        "en": "Formal: Dear… / I am writing to… / I would be grateful if… / Yours sincerely,",
+        "ar": "اكتب الطلب الرسمي بلغة مهذبة وواضحة، وتجنب الاختصارات.",
+        "example": "I would be grateful if you could extend the library hours.",
+        "more": "Avoid: wanna, gonna, thx."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is suitable for a formal request?",
+          "hint": "الطلب الرسمي مهذب وبلا اختصارات.",
+          "explain": "'I would be grateful if you could…' is polite and formal.",
+          "options": [
+            "Send me the timetable now.",
+            "Can u send the timetable?",
+            "I would be grateful if you could send me the timetable."
+          ],
+          "answer": 2,
+          "id": "g9-writi-s4-1"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Formal or informal?",
+          "categories": [
+            "Formal",
+            "Informal"
+          ],
+          "items": [
+            [
+              "I look forward to your reply.",
+              0
+            ],
+            [
+              "Cheers!",
+              1
+            ],
+            [
+              "Yours sincerely,",
+              0
+            ],
+            [
+              "Gotta go!",
+              1
+            ]
+          ],
+          "hint": "فكّر: هل تكتبها لمدير المدرسة؟",
+          "explain": "Formal: look forward to your reply, Yours sincerely. Informal: Cheers, Gotta go.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which ending suits a formal email?",
+            "explain": "Formal → Yours sincerely.",
+            "options": [
+              "Yours sincerely,",
+              "See ya,",
+              "Love,"
+            ],
+            "answer": 0
+          },
+          "id": "g9-writi-s4-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write ONE formal sentence asking the principal for permission to start a club.",
+          "model": "I would be grateful if you could allow us to start a science club.",
+          "checklist": [
+            "My request is polite and clear.",
+            "I avoided informal words.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "I would be grateful if you could …",
+            "I am writing to request …"
+          ],
+          "id": "g9-writi-s4-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a formal email (5 sentences) to the principal requesting a new activity.",
+          "model": "Dear Mr Al-Ansari, I am writing to request a new chess club at our school. Many students are interested in chess. The club could meet once a week in the library. I would be grateful if you could consider this idea. Yours sincerely, Grade 9 Student Council",
+          "checklist": [
+            "I used a formal greeting and ending.",
+            "I stated the purpose in the first sentence.",
+            "I gave a reason.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Dear …,",
+            "I am writing to …",
+            "I would be grateful if …",
+            "Yours sincerely,"
+          ],
+          "id": "g9-writi-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Writing a summary sentence",
+        "ar": "كتابة جملة تلخيصية"
+      },
+      "lesson": {
+        "en": "A summary = main idea in your own words, no small details.",
+        "ar": "الملخص يذكر الفكرة الرئيسة بأسلوبك، دون التفاصيل الصغيرة.",
+        "example": "Text: volunteers planted trees, cleaned the beach and collected bottles → Summary: Volunteers worked to protect the environment.",
+        "more": "Keep it to one or two sentences."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write a short paragraph about protecting the environment.",
-          "minWords": 25,
-          "model": "We can protect the environment through simple daily actions. We should save water, reuse bags and recycle paper. If everyone helps, our community will become cleaner and healthier.",
-          "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "mcq",
+          "prompt": "Which is the best summary of 'Rashid made a timetable, finished tasks earlier and had more time to rest'?",
+          "hint": "اختر الجملة التي تجمع الفكرة الرئيسة.",
+          "explain": "This summary combines the action and the result in one sentence.",
+          "options": [
+            "Planning helped Rashid manage his time better.",
+            "Rest is good.",
+            "Rashid has a timetable."
           ],
-          "tips": [
-            "In my opinion, …",
-            "For example, …",
-            "Finally, …"
-          ]
+          "answer": 0,
+          "id": "g9-writi-s5-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which detail should NOT be in a summary?",
+          "hint": "التفاصيل الصغيرة لا تدخل في الملخص.",
+          "explain": "The colour of T-shirts is a small detail; it doesn't help understand the main idea.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which is the best one-sentence summary of a story about a boy who practised daily and won a race?",
+            "explain": "Main idea: practice → success.",
+            "options": [
+              "The race was on Sunday.",
+              "A boy ran.",
+              "Daily practice helped a boy win a race."
+            ],
+            "answer": 2
+          },
+          "options": [
+            "They wanted to reduce waste.",
+            "The volunteers wore blue T-shirts.",
+            "Volunteers collected bottles."
+          ],
+          "answer": 1,
+          "id": "g9-writi-s5-2"
         },
         {
           "type": "write",
-          "prompt": "Write a short paragraph about improving your English.",
-          "minWords": 25,
-          "model": "I want to improve my English step by step. I will read short texts, listen carefully and practise new words. I will also ask my teacher for help when I need it.",
+          "prompt": "Summarise in ONE sentence: 'Families gathered at the park. They planted trees, painted benches and collected litter. The park looks beautiful now.'",
+          "model": "Families worked together to make the park beautiful.",
           "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+            "I wrote the main idea only.",
+            "I used my own words.",
+            "I used capital letters and full stops."
           ],
           "tips": [
-            "In my opinion, …",
-            "For example, …",
-            "Finally, …"
-          ]
+            "… worked together to …",
+            "The main idea is that …"
+          ],
+          "id": "g9-writi-s5-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Read the idea: 'Reading daily builds vocabulary, focus and imagination.' Write a short paragraph explaining it, then a one-sentence summary.",
+          "model": "Reading every day has many benefits. It teaches us new words and helps us concentrate. It also develops our imagination. In short, daily reading makes us better learners.",
+          "checklist": [
+            "I explained the idea with examples.",
+            "I ended with a clear one-sentence summary.",
+            "I used my own words.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Reading every day …",
+            "It also …",
+            "In short, …"
+          ],
+          "id": "g9-writi-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "A persuasive paragraph",
+        "ar": "فقرة إقناعية"
+      },
+      "lesson": {
+        "en": "Hook + reasons + call to action: Imagine… / We should… / Let's…",
+        "ar": "ابدأ بجملة جاذبة، ثم قدّم أسبابًا، واختم بدعوة إلى العمل.",
+        "example": "Imagine a school full of trees! Trees give shade and clean the air. Let's plant one tree in every class.",
+        "more": "Use strong words: important, essential, simple, together."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the strongest opening (hook)?",
+          "hint": "الافتتاحية الجيدة تثير اهتمام القارئ.",
+          "explain": "'Imagine…' invites the reader to picture the idea; it grabs attention.",
+          "options": [
+            "Imagine a city where everyone recycles!",
+            "This paragraph is about recycling.",
+            "Recycling."
+          ],
+          "answer": 0,
+          "id": "g9-writi-s6-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Order the persuasive paragraph.",
+          "answer": [
+            "Imagine a school with no litter!",
+            "Litter harms animals and looks ugly.",
+            "Bins are easy to use.",
+            "Let's keep our school clean together!"
+          ],
+          "hint": "جملة جاذبة ← سبب ← سبب ← دعوة.",
+          "explain": "Hook → reason → reason → call to action.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which sentence is a call to action?",
+            "explain": "Call to action → Let's …",
+            "options": [
+              "Clubs exist.",
+              "Let's start a recycling club today!",
+              "Recycling is a word."
+            ],
+            "answer": 1
+          },
+          "id": "g9-writi-s6-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a call to action asking students to save energy.",
+          "model": "Let's switch off the lights and fans when we leave the classroom!",
+          "checklist": [
+            "My sentence asks readers to act.",
+            "It is short and clear.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "Let's …!",
+            "Together, we can …"
+          ],
+          "id": "g9-writi-s6-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a persuasive paragraph encouraging people to protect the environment.",
+          "model": "Imagine a world with clean air and clear water. We can protect the environment through simple daily actions. We should save water, reuse bags and recycle paper. If everyone helps, our community will become cleaner and healthier. Let's start today!",
+          "checklist": [
+            "I started with a hook.",
+            "I gave at least two reasons or actions.",
+            "I ended with a call to action.",
+            "I checked spelling and punctuation."
+          ],
+          "tips": [
+            "Imagine …",
+            "We should …",
+            "If everyone …",
+            "Let's …!"
+          ],
+          "id": "g9-writi-s6-4"
         }
       ]
     }

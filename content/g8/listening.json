@@ -3,10 +3,10 @@
   "grade": 8,
   "skill": "listening",
   "title": {
-    "en": "Listening",
-    "ar": "الاستماع"
+    "en": "Sound Explorer",
+    "ar": "مستكشف الأصوات"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,139 +14,654 @@
       "ar": "اقرأ السؤال أولًا لتعرف ما الذي تبحث عنه أثناء الاستماع."
     },
     {
-      "en": "Listen for key words such as names, times and places. You can listen again.",
-      "ar": "انتبه للكلمات المفتاحية مثل الأسماء والأوقات والأماكن، ويمكنك إعادة الاستماع."
+      "en": "Listen for key words: names, numbers, times and places. You can listen again or more slowly.",
+      "ar": "انتبه للكلمات المفتاحية: الأسماء والأرقام والأوقات والأماكن، ويمكنك إعادة الاستماع أو الاستماع ببطء."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "passage": {
-        "audioText": "Fahad visited the library yesterday. He borrowed a book about the sea."
+      "session": {
+        "en": "Past events: a weekend story",
+        "ar": "أحداث ماضية: قصة نهاية الأسبوع"
+      },
+      "lesson": {
+        "en": "Listen for past verbs and time phrases: visited, went, last Friday.",
+        "ar": "انتبه إلى الأفعال الماضية وعبارات الزمن.",
+        "example": "Last Friday, Fahad visited the library.",
+        "more": "borrowed = took something to return later"
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "Where did Fahad go?",
+          "hint": "ابحث عن visited.",
+          "explain": "The speaker says: “Fahad visited the library yesterday.”",
           "options": [
-            "A library",
-            "A beach",
-            "A shop"
+            "to the library",
+            "to the beach",
+            "to a shop"
           ],
           "answer": 0,
-          "explain": "The recording says: “Fahad visited the library yesterday.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “Where did Fahad go?”"
-          }
+          "icons": [
+            "📚",
+            "🏖️",
+            "🛒"
+          ],
+          "id": "g8-liste-s1-1"
         },
         {
           "type": "mcq",
           "prompt": "What was the book about?",
+          "hint": "انتبه إلى about.",
+          "explain": "The speaker says: “He borrowed a book about the sea.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What was the magazine about?",
+            "explain": "about cooking.",
+            "passage": {
+              "audioText": "Aisha bought a magazine about cooking."
+            },
+            "options": [
+              "travel",
+              "sport",
+              "cooking"
+            ],
+            "answer": 2
+          },
           "options": [
-            "Space",
-            "The sea",
-            "Food"
+            "space",
+            "the sea",
+            "football"
           ],
           "answer": 1,
-          "explain": "The recording says: “He borrowed a book about the sea.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “What was the book about?”"
-          }
+          "id": "g8-liste-s1-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Fahad returned the book on the same day.",
+          "answer": false,
+          "hint": "متى سيعيد الكتاب؟",
+          "explain": "The speaker says: “He must return it next week.” So he did not return it the same day.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "When must the DVD go back?",
+            "explain": "by Sunday = no later than Sunday.",
+            "passage": {
+              "audioText": "I must return the DVD by Sunday."
+            },
+            "options": [
+              "next month",
+              "by Sunday",
+              "today"
+            ],
+            "answer": 1
+          },
+          "id": "g8-liste-s1-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put Huda's day in order.",
+          "answer": [
+            "went to the souq",
+            "bought spices",
+            "had lunch with her aunt",
+            "visited the museum"
+          ],
+          "hint": "نص جديد: تابع الأفعال الماضية بالترتيب.",
+          "explain": "She went to the souq, bought spices, had lunch with her aunt, then visited the museum.",
+          "layout": "lines",
+          "passage": {
+            "audioText": "On Saturday, Huda went to the souq with her mother and bought some spices. Then they had lunch with her aunt. In the afternoon, they visited the museum."
+          },
+          "id": "g8-liste-s1-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "Fahad visited the library yesterday. He borrowed a book about the sea. He must return it next week."
+      }
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Following instructions",
+        "ar": "اتباع التعليمات"
+      },
+      "lesson": {
+        "en": "Instructions use imperatives and sequence: First, wash… Then, cut…",
+        "ar": "التعليمات تستخدم فعل الأمر وكلمات الترتيب.",
+        "example": "First, wash the fruit. Then, cut it into small pieces.",
+        "more": "Listen for warnings: Be careful… Don't…"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What is the speaker making?",
+          "hint": "ما الطبق الذي يتكوّن من الفاكهة المقطعة؟",
+          "explain": "The speaker says: “Today we're making a fruit salad.”",
+          "options": [
+            "a sandwich",
+            "a cake",
+            "a fruit salad"
+          ],
+          "answer": 2,
+          "icons": [
+            "🥪",
+            "🎂",
+            "🥗"
+          ],
+          "id": "g8-liste-s2-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps in order.",
+          "answer": [
+            "wash the fruit",
+            "cut it into pieces",
+            "add some orange juice",
+            "put it in the fridge"
+          ],
+          "hint": "استمع لكلمات first وthen وafter that وfinally.",
+          "explain": "Wash → cut → add juice → fridge.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What do you do second?",
+            "explain": "Then = second step.",
+            "passage": {
+              "audioText": "First, boil the water. Then, add the tea."
+            },
+            "options": [
+              "drink it",
+              "add the tea",
+              "boil the water"
+            ],
+            "answer": 1
+          },
+          "id": "g8-liste-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What warning does the speaker give?",
+          "hint": "انتبه إلى Be careful.",
+          "explain": "The speaker says: “Be careful with the knife.” Instructions often include safety warnings.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why should you be careful?",
+            "explain": "The pan is very hot.",
+            "passage": {
+              "audioText": "Be careful! The pan is very hot."
+            },
+            "options": [
+              "The pan is heavy.",
+              "The pan is hot.",
+              "The pan is dirty."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Be careful with the knife.",
+            "Don't wash the fruit.",
+            "Don't use oranges."
+          ],
+          "answer": 0,
+          "id": "g8-liste-s2-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the steps for planting a seed in order.",
+          "answer": [
+            "fill the pot with soil",
+            "make a small hole",
+            "put the seed in",
+            "water it every day"
+          ],
+          "hint": "نص جديد: تعليمات الزراعة.",
+          "explain": "Fill the pot, make a hole, put the seed in, then water it every day.",
+          "layout": "lines",
+          "passage": {
+            "audioText": "To plant a seed, first fill the pot with soil. Next, make a small hole with your finger. Then put the seed in and cover it. Finally, water it every day."
+          },
+          "id": "g8-liste-s2-4"
+        }
+      ],
+      "passage": {
+        "audioText": "Today we're making a fruit salad. First, wash the fruit. Then, cut it into small pieces. Be careful with the knife. After that, add some orange juice. Finally, put it in the fridge."
+      }
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
-      "passage": {
-        "audioText": "Noura is preparing for a school project. She needs paper and coloured pencils. Her sister offers to help."
+      "session": {
+        "en": "Prices and quantities",
+        "ar": "الأسعار والكميات"
+      },
+      "lesson": {
+        "en": "Listen for prices (riyals), quantities (a kilo of, a dozen) and totals.",
+        "ar": "انتبه للأسعار والكميات والمجموع.",
+        "example": "A kilo of dates costs thirty riyals.",
+        "more": "a dozen = 12 · half a kilo = 500 grams"
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "What is Noura preparing?",
+          "prompt": "How much is a kilo of dates?",
+          "hint": "ميّز بين thirty وthirteen.",
+          "explain": "The seller says: “A kilo of dates is thirty riyals.” THIRty (30) — stress at the start.",
           "options": [
-            "A meal",
-            "A school project",
-            "A trip"
+            "13 riyals",
+            "30 riyals",
+            "40 riyals"
           ],
           "answer": 1,
-          "explain": "The recording says: “Noura is preparing for a school project.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “What is Noura preparing?”"
-          }
+          "id": "g8-liste-s3-1"
         },
         {
           "type": "mcq",
-          "prompt": "Who offers to help?",
+          "prompt": "How many eggs does the customer buy?",
+          "hint": "a dozen تعني عددًا معينًا.",
+          "explain": "The customer says: “A dozen eggs, please.” A dozen = twelve.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How many grams of tomatoes?",
+            "explain": "half a kilo = 500 grams.",
+            "passage": {
+              "audioText": "I'd like half a kilo of tomatoes, please."
+            },
+            "options": [
+              "250",
+              "1000",
+              "500"
+            ],
+            "answer": 2
+          },
           "options": [
-            "Her teacher",
-            "Her friend",
-            "Her sister"
+            "twenty",
+            "twelve",
+            "six"
           ],
-          "answer": 2,
-          "explain": "The recording says: “Her sister offers to help.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “Who offers to help?”"
-          }
+          "answer": 1,
+          "id": "g8-liste-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "How much does the customer pay in total?",
+          "hint": "استمع للجملة الأخيرة عن المجموع.",
+          "explain": "The seller says: “That's forty-five riyals altogether.” altogether = total.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What is the total?",
+            "explain": "altogether = the total.",
+            "passage": {
+              "audioText": "The juice is five riyals and the bread is three. That's eight riyals altogether."
+            },
+            "options": [
+              "8 riyals",
+              "5 riyals",
+              "3 riyals"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "45 riyals",
+            "15 riyals",
+            "30 riyals"
+          ],
+          "answer": 0,
+          "id": "g8-liste-s3-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which size does the customer choose?",
+          "hint": "نص جديد: ماذا اختار في النهاية؟",
+          "explain": "The customer first asks about the large one, but then says: “I'll take the medium one.” Listen to the final decision.",
+          "passage": {
+            "audioText": "How much is the large water bottle? — Ten riyals. — Hmm, that's a lot. I'll take the medium one, please."
+          },
+          "options": [
+            "the large one",
+            "the medium one",
+            "the small one"
+          ],
+          "answer": 1,
+          "id": "g8-liste-s3-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "A kilo of dates is thirty riyals. — I'll have one kilo, please, and a dozen eggs. — The eggs are fifteen riyals. That's forty-five riyals altogether."
+      }
     },
     {
-      "id": "level-3",
-      "level": 3,
+      "id": "grow-2",
+      "level": 2,
       "title": {
-        "en": "Rise",
-        "ar": "ارتقِ"
+        "en": "Grow",
+        "ar": "تقدّم"
       },
-      "passage": {
-        "audioText": "The school trip was planned for Tuesday, but the weather was windy. The teacher moved it to Thursday."
+      "session": {
+        "en": "A change of plan",
+        "ar": "تغيير في الخطة"
+      },
+      "lesson": {
+        "en": "Messages often change plans: but, instead, not… but… Listen for the NEW information.",
+        "ar": "الرسائل قد تغيّر الخطط؛ استمع جيدًا للمعلومة الجديدة بعد but وinstead.",
+        "example": "The trip was on Tuesday, but now it is on Thursday.",
+        "more": "instead = in place of the first plan"
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "Why was the trip moved?",
+          "hint": "ابحث عن السبب.",
+          "explain": "The speaker says: “The weather was windy, so the teacher moved the trip.”",
           "options": [
-            "It was windy",
-            "The bus was full",
-            "It was late"
+            "because the bus was late",
+            "because of exams",
+            "because of windy weather"
           ],
-          "answer": 0,
-          "explain": "The recording says: “The school trip was planned for Tuesday, but the weather was windy.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “Why was the trip moved?”"
-          }
+          "answer": 2,
+          "id": "g8-liste-s4-1"
         },
         {
           "type": "mcq",
           "prompt": "When is the new trip?",
+          "hint": "انتبه للمعلومة الجديدة، لا القديمة.",
+          "explain": "Tuesday was the old plan. The speaker says: “The teacher moved it to Thursday.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "When does the match start now?",
+            "explain": "but now = the new time.",
+            "passage": {
+              "audioText": "The match was at four, but now it starts at five."
+            },
+            "options": [
+              "at four",
+              "at three",
+              "at five"
+            ],
+            "answer": 2
+          },
           "options": [
-            "Monday",
-            "Thursday",
-            "Tuesday"
+            "Wednesday",
+            "Tuesday",
+            "Thursday"
+          ],
+          "answer": 2,
+          "id": "g8-liste-s4-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What should students bring instead of a towel?",
+          "hint": "انتبه إلى instead.",
+          "explain": "The trip changed from the beach to the aquarium, so students should bring a notebook instead of a towel.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where will they meet?",
+            "explain": "instead of the hall → the library.",
+            "passage": {
+              "audioText": "We will meet in the library instead of the hall."
+            },
+            "options": [
+              "the hall",
+              "the library",
+              "the canteen"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "a towel",
+            "a swimsuit",
+            "a notebook"
+          ],
+          "answer": 2,
+          "id": "g8-liste-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where will Khalid meet his friend now?",
+          "hint": "نص جديد: ما المكان الجديد؟",
+          "explain": "The message says: “Let's not meet at the mall. Meet me at the bus stop instead.”",
+          "passage": {
+            "audioText": "Hi Khalid, it's Saeed. Let's not meet at the mall. It's too crowded. Meet me at the bus stop instead, at six."
+          },
+          "options": [
+            "at the mall",
+            "at the bus stop",
+            "at school"
           ],
           "answer": 1,
-          "explain": "The recording says: “The teacher moved it to Thursday.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “When is the new trip?”"
-          }
+          "id": "g8-liste-s4-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "The school trip was planned for Tuesday at the beach, but the weather was windy, so the teacher moved it to Thursday. We'll visit the aquarium instead, so bring a notebook, not a towel."
+      }
+    },
+    {
+      "id": "rise-1",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Feelings and opinions",
+        "ar": "المشاعر والآراء"
+      },
+      "lesson": {
+        "en": "Tone and words show feelings: I'm thrilled (very happy), I'm worried, I'm disappointed.",
+        "ar": "الكلمات ونبرة الصوت تكشف مشاعر المتحدث ورأيه.",
+        "example": "I'm a bit worried about the exam.",
+        "more": "I think… / In my opinion… show an opinion."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "How does Noura feel about the project?",
+          "hint": "ابحث عن كلمة تدل على الشعور.",
+          "explain": "Noura says: “I'm a bit worried because the project is due tomorrow.”",
+          "options": [
+            "angry",
+            "worried",
+            "bored"
+          ],
+          "answer": 1,
+          "id": "g8-liste-s5-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Who offers to help?",
+          "hint": "من قال: I can help you؟",
+          "explain": "The speaker says: “Her sister offers to help.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Who will help?",
+            "explain": "Dad will drive you.",
+            "passage": {
+              "audioText": "Don't worry, Dad will drive you to the match."
+            },
+            "options": [
+              "Mum",
+              "Dad",
+              "the coach"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "her friend",
+            "her sister",
+            "her teacher"
+          ],
+          "answer": 1,
+          "id": "g8-liste-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "How does Noura feel at the end?",
+          "hint": "الشعور بعد زوال القلق.",
+          "explain": "Noura says: “Thanks! I feel much better now.” Feeling better after worry = relieved.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How does the speaker feel?",
+            "explain": "What a relief = the worry has gone.",
+            "passage": {
+              "audioText": "I passed the test! What a relief!"
+            },
+            "options": [
+              "worried",
+              "bored",
+              "relieved"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "nervous",
+            "relieved",
+            "disappointed"
+          ],
+          "answer": 1,
+          "id": "g8-liste-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is Ali's opinion of the new park?",
+          "hint": "نص جديد: ابحث عن I think أو I love.",
+          "explain": "Ali says: “I love the shady trees. It's perfect in the afternoon.”",
+          "passage": {
+            "audioText": "Have you been to the new park? I love the shady trees. It's perfect in the afternoon, but the car park is a bit small."
+          },
+          "options": [
+            "He likes the shady trees.",
+            "He thinks it is too small.",
+            "He doesn't like the trees."
+          ],
+          "answer": 0,
+          "id": "g8-liste-s5-4"
+        }
+      ],
+      "passage": {
+        "audioText": "Noura is preparing for a school project. She says, “I'm a bit worried because it's due tomorrow.” Her sister offers to help. Later, Noura says, “Thanks! I feel much better now.”"
+      }
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "At the heritage museum",
+        "ar": "في متحف التراث"
+      },
+      "lesson": {
+        "en": "Guides give facts, numbers and rules. Listen for each one.",
+        "ar": "يقدّم المرشد في المتحف حقائق وأرقامًا وتعليمات.",
+        "example": "The boat is over one hundred years old.",
+        "more": "Rules: Please don't touch… Photos are allowed…"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What can visitors see in the first room?",
+          "hint": "ابحث عن first room.",
+          "explain": "The guide says: “In the first room, you can see old fishing boats.”",
+          "options": [
+            "old fishing boats",
+            "traditional clothes",
+            "old coins"
+          ],
+          "answer": 0,
+          "icons": [
+            "⛵",
+            "👘",
+            "🪙"
+          ],
+          "id": "g8-liste-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "How old is the biggest boat?",
+          "hint": "انتبه للرقم مع years.",
+          "explain": "The guide says: “The biggest boat is over a hundred years old.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How old is the sword?",
+            "explain": "two hundred = 200.",
+            "passage": {
+              "audioText": "This sword is about two hundred years old."
+            },
+            "options": [
+              "20 years",
+              "about 200 years",
+              "about 2,000 years"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "ten years",
+            "over a hundred years",
+            "about fifty years"
+          ],
+          "answer": 1,
+          "id": "g8-liste-s6-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Visitors can take photos without flash.",
+          "answer": true,
+          "hint": "استمع إلى جملة photos.",
+          "explain": "The guide says: “You can take photos, but please don't use the flash.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Can you eat inside the gallery?",
+            "explain": "not allowed = you can't.",
+            "passage": {
+              "audioText": "Food and drinks are not allowed inside the gallery."
+            },
+            "options": [
+              "No, you can't.",
+              "Only drinks.",
+              "Yes, you can."
+            ],
+            "answer": 0
+          },
+          "id": "g8-liste-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What did pearl divers use to protect their noses?",
+          "hint": "نص جديد: معلومة عن الغوص.",
+          "explain": "The guide says: “Divers wore a small nose clip called a fattam.” It stopped water entering the nose.",
+          "passage": {
+            "audioText": "In the past, pearl divers held their breath for about a minute. They wore a small nose clip called a fattam. A rope helped them return to the boat."
+          },
+          "options": [
+            "a nose clip",
+            "a mask",
+            "a towel"
+          ],
+          "answer": 0,
+          "id": "g8-liste-s6-4"
+        }
+      ],
+      "passage": {
+        "audioText": "Welcome to the heritage museum. In the first room, you can see old fishing boats. The biggest boat is over a hundred years old. You can take photos, but please don't use the flash."
+      }
     }
   ]
 }

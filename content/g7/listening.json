@@ -3,10 +3,10 @@
   "grade": 7,
   "skill": "listening",
   "title": {
-    "en": "Listening",
-    "ar": "الاستماع"
+    "en": "Sound Explorer",
+    "ar": "مستكشف الأصوات"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,139 +14,633 @@
       "ar": "اقرأ السؤال أولًا لتعرف ما الذي تبحث عنه أثناء الاستماع."
     },
     {
-      "en": "Listen for key words such as names, times and places. You can listen again.",
-      "ar": "انتبه للكلمات المفتاحية مثل الأسماء والأوقات والأماكن، ويمكنك إعادة الاستماع."
+      "en": "Listen for key words: names, numbers, times and places. You can listen again or more slowly.",
+      "ar": "انتبه للكلمات المفتاحية: الأسماء والأرقام والأوقات والأماكن، ويمكنك إعادة الاستماع أو الاستماع ببطء."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "passage": {
-        "audioText": "Ali goes to school by bus. His bag is blue."
+      "session": {
+        "en": "Catching numbers and times",
+        "ar": "التقاط الأرقام والأوقات"
+      },
+      "lesson": {
+        "en": "Listen for numbers and times: seven thirty = 7:30, quarter past eight = 8:15.",
+        "ar": "انتبه للأرقام والأوقات، فهي غالبًا الإجابة عن أسئلة When وHow many.",
+        "example": "School starts at seven fifteen.",
+        "more": "thirteen (13) and thirty (30) sound similar — listen to the stress: thirTEEN, THIRty."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "How does Ali go to school?",
+          "prompt": "What time does the first lesson start?",
+          "hint": "استمع إلى الجملة الأولى؛ الدقائق fifteen.",
+          "explain": "The speaker says: “The first lesson starts at seven fifteen.” Fifteen (15) is not fifty (50).",
           "options": [
-            "By car",
-            "By bus",
-            "On foot"
+            "6:15",
+            "7:15",
+            "7:50"
           ],
           "answer": 1,
-          "explain": "The recording says: “Ali goes to school by bus.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “How does Ali go to school?”"
-          }
+          "id": "g7-liste-s1-1"
         },
         {
           "type": "mcq",
-          "prompt": "What colour is his bag?",
+          "prompt": "How many students are in Bader's class?",
+          "hint": "ركّز على الرقم بعد There are.",
+          "explain": "The speaker says: “There are twenty-six students in my class.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How old is the brother?",
+            "explain": "fourTEEN (14) has the stress at the end; FORty (40) at the start.",
+            "passage": {
+              "audioText": "My brother is fourteen years old."
+            },
+            "options": [
+              "4",
+              "40",
+              "14"
+            ],
+            "answer": 2
+          },
           "options": [
-            "Blue",
-            "Green",
-            "Red"
+            "twenty-six",
+            "twenty-two",
+            "thirty-six"
           ],
           "answer": 0,
-          "explain": "The recording says: “His bag is blue.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “What colour is his bag?”"
-          }
+          "id": "g7-liste-s1-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Break time is at ten o'clock.",
+          "answer": false,
+          "hint": "استمع جيدًا لوقت الاستراحة: هل هو عشرة أم تسعة ونصف؟",
+          "explain": "The speaker says: “Break time is at half past nine,” which is 9:30, not 10:00.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "When does the bus leave?",
+            "explain": "half past two = 2:30.",
+            "passage": {
+              "audioText": "The bus leaves at half past two."
+            },
+            "options": [
+              "3:30",
+              "2:00",
+              "2:30"
+            ],
+            "answer": 2
+          },
+          "id": "g7-liste-s1-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What time does the club finish?",
+          "hint": "النص جديد: ابحث عن finishes.",
+          "explain": "The speaker says: “The art club finishes at half past four.” Half past four = 4:30.",
+          "passage": {
+            "audioText": "The art club meets on Tuesdays. It starts at a quarter to three and finishes at half past four."
+          },
+          "options": [
+            "3:30",
+            "4:30",
+            "4:13"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s1-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "Hello, I'm Bader. The first lesson starts at seven fifteen. There are twenty-six students in my class. Break time is at half past nine."
+      }
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Where is it?",
+        "ar": "أين هو؟"
+      },
+      "lesson": {
+        "en": "Places and positions: next to, opposite, behind, between, on the left.",
+        "ar": "انتبه لحروف المكان مثل next to (بجانب) وopposite (مقابل) وbetween (بين).",
+        "example": "The library is next to the canteen.",
+        "more": "between A and B · opposite = facing"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Where is the library?",
+          "hint": "ابحث عن كلمة library ثم استمع لما بعدها.",
+          "explain": "The speaker says: “The library is next to the canteen.” Next to means beside.",
+          "options": [
+            "opposite the gate",
+            "next to the canteen",
+            "behind the canteen"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s2-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is opposite the main gate?",
+          "hint": "انتظر كلمة opposite.",
+          "explain": "The speaker says: “The mosque is opposite the main gate.” Opposite means facing it.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What is opposite the bank?",
+            "explain": "Opposite the bank → the bakery.",
+            "passage": {
+              "audioText": "The bakery is opposite the bank."
+            },
+            "options": [
+              "the pharmacy",
+              "the bus stop",
+              "the bakery"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "the mosque",
+            "the car park",
+            "the gym"
+          ],
+          "answer": 0,
+          "id": "g7-liste-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where is the gym?",
+          "hint": "استمع إلى كلمة between.",
+          "explain": "The speaker says: “The gym is between the science lab and the art room.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where is the desk?",
+            "explain": "between A and B.",
+            "passage": {
+              "audioText": "My desk is between Ali's desk and the window."
+            },
+            "options": [
+              "behind Ali's desk",
+              "between Ali's desk and the window",
+              "under the window"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "behind the art room",
+            "between the science lab and the art room",
+            "next to the gate"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where are the keys?",
+          "hint": "نص جديد: استمع لنهاية الجملة الثانية.",
+          "explain": "The speaker says: “They aren't in the drawer. They're under the newspaper on the table.”",
+          "passage": {
+            "audioText": "Mum, where are the car keys? — They aren't in the drawer. They're under the newspaper on the table."
+          },
+          "options": [
+            "in the drawer",
+            "on the sofa",
+            "under the newspaper"
+          ],
+          "answer": 2,
+          "id": "g7-liste-s2-4"
+        }
+      ],
+      "passage": {
+        "audioText": "Welcome to our school. The library is next to the canteen. The mosque is opposite the main gate. The gym is between the science lab and the art room."
+      }
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
-      "passage": {
-        "audioText": "Mariam helps her family after school. She puts the books on a shelf."
+      "session": {
+        "en": "Following a daily routine",
+        "ar": "تتبّع الروتين اليومي"
+      },
+      "lesson": {
+        "en": "Sequence words help you order events: first, then, after that, finally.",
+        "ar": "كلمات الترتيب تساعدك على معرفة تسلسل الأحداث.",
+        "example": "First, I pray Fajr. Then, I have breakfast.",
+        "more": "after that = next · finally = last"
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "When does Mariam help?",
+          "prompt": "What does Mariam do first?",
+          "hint": "ابحث عن كلمة First.",
+          "explain": "The speaker says: “First, I pray Fajr with my family.” First tells us the first action.",
           "options": [
-            "Before school",
-            "At night",
-            "After school"
+            "She has breakfast.",
+            "She walks to school.",
+            "She prays Fajr."
           ],
           "answer": 2,
-          "explain": "The recording says: “Mariam helps her family after school.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “When does Mariam help?”"
-          }
+          "id": "g7-liste-s3-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put Mariam's morning in order.",
+          "answer": [
+            "prays Fajr",
+            "has breakfast",
+            "helps her little brother",
+            "walks to school"
+          ],
+          "hint": "استخدم first وthen وafter that وfinally.",
+          "explain": "First she prays, then she has breakfast, after that she helps her brother, finally she walks to school.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What happens second?",
+            "explain": "Then = the next action.",
+            "passage": {
+              "audioText": "First, I wash my hands. Then I eat lunch."
+            },
+            "options": [
+              "going home",
+              "eating lunch",
+              "washing hands"
+            ],
+            "answer": 1
+          },
+          "id": "g7-liste-s3-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Mariam goes to school by car.",
+          "answer": false,
+          "hint": "استمع للجملة الأخيرة عن طريقة الذهاب.",
+          "explain": "The speaker says: “Finally, I walk to school with my friend.” She walks; she doesn't go by car.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How does the speaker go to school?",
+            "explain": "by bus → on a bus.",
+            "passage": {
+              "audioText": "I usually go to school by bus."
+            },
+            "options": [
+              "by bus",
+              "on foot",
+              "by car"
+            ],
+            "answer": 0
+          },
+          "id": "g7-liste-s3-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put Hamad's evening in order.",
+          "answer": [
+            "does his homework",
+            "plays football",
+            "has dinner",
+            "reads a story"
+          ],
+          "hint": "نص جديد: انتبه إلى كلمات الترتيب.",
+          "explain": "First homework, then football, after that dinner, finally a story.",
+          "layout": "lines",
+          "passage": {
+            "audioText": "In the evening, Hamad does his homework first. Then he plays football with his cousins. After that, he has dinner. Finally, he reads a story before bed."
+          },
+          "id": "g7-liste-s3-4"
+        }
+      ],
+      "passage": {
+        "audioText": "Hi, I'm Mariam. First, I pray Fajr with my family. Then I have breakfast. After that, I help my little brother get ready. Finally, I walk to school with my friend."
+      }
+    },
+    {
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Describing people and things",
+        "ar": "وصف الأشخاص والأشياء"
+      },
+      "lesson": {
+        "en": "Listen for adjectives: colours, sizes and other details.",
+        "ar": "انتبه للصفات: الألوان والأحجام والتفاصيل.",
+        "example": "She has a long black abaya and a small red bag.",
+        "more": "Order: size before colour → a small red bag."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which bag is Salma's?",
+          "hint": "ركّز على الحجم واللون معًا.",
+          "explain": "The speaker says: “My bag is small and red.” Both size and colour matter.",
+          "options": [
+            "a small blue bag",
+            "a small red bag",
+            "a big red bag"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s4-1"
         },
         {
           "type": "mcq",
-          "prompt": "Where does she put the books?",
+          "prompt": "What does Salma's brother look like?",
+          "hint": "استمع إلى جملة brother.",
+          "explain": "The speaker says: “My brother is tall and he wears glasses.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does the uncle look like?",
+            "explain": "short + grey beard.",
+            "passage": {
+              "audioText": "My uncle is short and he has a grey beard."
+            },
+            "options": [
+              "tall with glasses",
+              "short with a grey beard",
+              "short with black hair"
+            ],
+            "answer": 1
+          },
           "options": [
-            "On a shelf",
-            "In a bag",
-            "On the floor"
+            "He is short and wears a cap.",
+            "He is tall and wears glasses.",
+            "He is tall and has a beard."
           ],
-          "answer": 0,
-          "explain": "The recording says: “She puts the books on a shelf.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “Where does she put the books?”"
-          }
+          "answer": 1,
+          "id": "g7-liste-s4-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "Salma's grandmother is kind and patient.",
+          "answer": true,
+          "hint": "استمع إلى الصفات بعد grandmother.",
+          "explain": "The speaker says: “My grandmother is very kind and patient.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Is the neighbour friendly?",
+            "explain": "The speaker says he is friendly.",
+            "passage": {
+              "audioText": "Our neighbour is friendly but very busy."
+            },
+            "options": [
+              "We don't know.",
+              "Yes, he is.",
+              "No, he isn't."
+            ],
+            "answer": 1
+          },
+          "id": "g7-liste-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which falcon is Rashid's?",
+          "hint": "نص جديد: انتبه لترتيب الألوان.",
+          "explain": "The speaker says: “Mine is the brown one with white spots.” Colour of the bird = brown; spots = white.",
+          "passage": {
+            "audioText": "There are three falcons at the show. Mine is the brown one with white spots. The white one belongs to my uncle."
+          },
+          "options": [
+            "the white one with brown spots",
+            "the black one",
+            "the brown one with white spots"
+          ],
+          "answer": 2,
+          "id": "g7-liste-s4-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "Hi, I'm Salma. My bag is small and red. My brother is tall and he wears glasses. My grandmother is very kind and patient."
+      }
     },
     {
-      "id": "level-3",
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
-      "passage": {
-        "audioText": "Omar wants to play football. It is very hot outside, so he waits until the evening."
+      "session": {
+        "en": "Plans and reasons",
+        "ar": "الخطط والأسباب"
+      },
+      "lesson": {
+        "en": "because gives a reason; so gives a result.",
+        "ar": "because تأتي قبل السبب، وso تأتي قبل النتيجة.",
+        "example": "It is very hot, so Omar plays in the evening.",
+        "more": "Omar waits because it is hot."
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "Why does Omar wait?",
+          "hint": "ابحث عن السبب بعد so أو because.",
+          "explain": "The speaker says: “It is very hot outside, so he waits.” The heat is the reason.",
           "options": [
-            "He is tired",
-            "It is hot",
-            "He has no ball"
+            "because his ball is lost",
+            "because he is tired",
+            "because it is very hot"
           ],
-          "answer": 1,
-          "explain": "The recording says: “It is very hot outside, so he waits until the evening.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “Why does Omar wait?”"
-          }
+          "answer": 2,
+          "id": "g7-liste-s5-1"
         },
         {
           "type": "mcq",
           "prompt": "When will he play?",
+          "hint": "متى يلعب؟ استمع للكلمة بعد until.",
+          "explain": "The speaker says: “He waits until the evening.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "When will they go?",
+            "explain": "after Maghrib = the time they plan.",
+            "passage": {
+              "audioText": "The shop is closed now, so we will go after Maghrib."
+            },
+            "options": [
+              "after Maghrib",
+              "in the morning",
+              "now"
+            ],
+            "answer": 0
+          },
           "options": [
-            "In the evening",
-            "At noon",
-            "In the morning"
+            "at lunchtime",
+            "in the evening",
+            "in the morning"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does Omar take with him?",
+          "hint": "استمع لنهاية النص.",
+          "explain": "The speaker says: “He takes a bottle of water with him.” Water is important in hot weather.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why does Noora take her coat?",
+            "explain": "because it is cold.",
+            "passage": {
+              "audioText": "Noora takes her coat because it is cold in the mountains."
+            },
+            "options": [
+              "It is new.",
+              "It is cold.",
+              "It is raining."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "a sandwich",
+            "a bottle of water",
+            "an umbrella"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why is the trip changed?",
+          "hint": "نص جديد: ابحث عن because.",
+          "explain": "The speaker says: “We can't go to the beach because it is too windy.”",
+          "passage": {
+            "audioText": "We can't go to the beach today because it is too windy. Let's visit the museum instead."
+          },
+          "options": [
+            "because it is a holiday",
+            "because the bus is broken",
+            "because the beach is too windy"
+          ],
+          "answer": 2,
+          "id": "g7-liste-s5-4"
+        }
+      ],
+      "passage": {
+        "audioText": "It is very hot outside, so Omar waits until the evening to play football. He takes a bottle of water with him."
+      }
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "School announcements",
+        "ar": "إعلانات المدرسة"
+      },
+      "lesson": {
+        "en": "Announcements give key facts: what, when, where and what to bring.",
+        "ar": "الإعلانات تعطي معلومات أساسية: ماذا ومتى وأين وماذا تحضر.",
+        "example": "The book fair is on Wednesday in the hall.",
+        "more": "Listen for: please bring…, don't forget…"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What is the announcement about?",
+          "hint": "ما الحدث الذي يتحدث عنه الإعلان؟",
+          "explain": "The speaker says: “Our sports day is next Thursday.” This is the main topic.",
+          "options": [
+            "a school trip",
+            "a book fair",
+            "a sports day"
+          ],
+          "answer": 2,
+          "id": "g7-liste-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where will it happen?",
+          "hint": "استمع إلى كلمة where أو on/in.",
+          "explain": "The speaker says: “It will be on the school field.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where is the exhibition?",
+            "explain": "in the main hall.",
+            "passage": {
+              "audioText": "The exhibition will be in the main hall."
+            },
+            "options": [
+              "on the field",
+              "in the main hall",
+              "in the library"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "in the hall",
+            "at the stadium",
+            "on the school field"
+          ],
+          "answer": 2,
+          "id": "g7-liste-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What must students bring?",
+          "hint": "انتبه إلى please bring.",
+          "explain": "The speaker says: “Please bring a cap and a water bottle.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What should students bring?",
+            "explain": "please bring = the things you need.",
+            "passage": {
+              "audioText": "Please bring a pencil and your library card."
+            },
+            "options": [
+              "a pencil and a library card",
+              "a ruler",
+              "a lunch box"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "a cap and a water bottle",
+            "a camera",
+            "a pen and a notebook"
           ],
           "answer": 0,
-          "explain": "The recording says: “He waits until the evening.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Listen again and find the words that answer: “When will he play?”"
-          }
+          "id": "g7-liste-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What time should parents arrive?",
+          "hint": "نص جديد: ركّز على الوقت.",
+          "explain": "The speaker says: “Parents are welcome from nine o'clock.”",
+          "passage": {
+            "audioText": "Dear parents, the Grade 7 science exhibition is on Monday. Parents are welcome from nine o'clock. Students will show their projects until half past ten."
+          },
+          "options": [
+            "at 8:00",
+            "at 9:00",
+            "at 9:30"
+          ],
+          "answer": 1,
+          "id": "g7-liste-s6-4"
         }
-      ]
+      ],
+      "passage": {
+        "audioText": "Good morning, everyone. Our sports day is next Thursday. It will be on the school field. Please bring a cap and a water bottle."
+      }
     }
   ]
 }

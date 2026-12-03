@@ -3,139 +3,707 @@
   "grade": 8,
   "skill": "grammar",
   "title": {
-    "en": "Grammar",
-    "ar": "القواعد"
+    "en": "Grammar Lab",
+    "ar": "مختبر القواعد"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
-      "en": "Past simple: regular verbs add -ed (visit → visited). Some verbs are irregular (go → went).",
-      "ar": "الماضي البسيط: نضيف ed للأفعال المنتظمة، وبعض الأفعال شاذة."
+      "en": "Look at the subject and the time words before you choose.",
+      "ar": "انظر إلى الفاعل وكلمات الزمن قبل أن تختار."
     },
     {
-      "en": "Comparatives: short adjectives add -er (large → larger); long ones use more (more interesting).",
-      "ar": "المقارنة: er للصفات القصيرة، و more للصفات الطويلة."
+      "en": "Discover the rule from examples, then use it in a new sentence.",
+      "ar": "اكتشف القاعدة من الأمثلة، ثم استخدمها في جملة جديدة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Past simple: regular verbs",
+        "ar": "الماضي البسيط: الأفعال المنتظمة"
+      },
+      "lesson": {
+        "en": "Regular past = verb + -ed: visit → visited, study → studied, stop → stopped",
+        "ar": "نضيف ed للفعل المنتظم في الماضي، وتتغير الكتابة أحيانًا (y تصبح ied، ونضاعف الحرف الأخير في بعض الأفعال).",
+        "example": "Yesterday, I visited my uncle. Last night, we watched a documentary.",
+        "more": "Time words for the past: yesterday, last week, two days ago."
+      },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "Yesterday, I ___ my uncle.",
+          "hint": "كلمة Yesterday تدل على الماضي.",
+          "explain": "Past time → verb + -ed: visited. Another example: Last week, we cleaned the garden.",
           "options": [
-            "visit",
             "visited",
-            "visits"
+            "visits",
+            "visit"
           ],
-          "answer": 1,
-          "explain": "Yesterday tells us the past: visit → visited. → Yesterday, I visited my uncle.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 0,
+          "optionHints": {
+            "visit": "visit للمضارع.",
+            "visits": "visits للمضارع مع he/she."
+          },
+          "id": "g8-gramm-s1-1"
         },
         {
           "type": "gap_fill",
-          "prompt": "They ___ to the park last week.",
+          "prompt": "Huda ___ hard for the test last week.",
+          "hint": "إذا انتهى الفعل بحرف ساكن ثم y، تتحول y إلى ied.",
+          "explain": "Consonant + y → -ied: study → studied, carry → carried.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "He ___ the heavy box to the car.",
+            "explain": "carry → carried (y becomes ied).",
+            "options": [
+              "carried",
+              "carryed",
+              "carries"
+            ],
+            "answer": 0
+          },
           "options": [
-            "went",
-            "go",
-            "goes"
+            "studied",
+            "studies",
+            "studyed"
           ],
           "answer": 0,
-          "explain": "Last week = past. Go is irregular: go → went. → They went to the park last week.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "studyed": "تهجئة خاطئة: study تصبح studied.",
+            "studies": "studies للمضارع، وlast week للماضي."
+          },
+          "id": "g8-gramm-s1-2"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "Last",
+            "Friday",
+            "we",
+            "play",
+            "football",
+            "in",
+            "the",
+            "park."
+          ],
+          "answer": 3,
+          "fix": "played",
+          "hint": "Last Friday تدل على الماضي، فما صيغة الفعل؟",
+          "explain": "Last Friday = past: Last Friday we played football in the park.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Two days ago, the team ___ the match.",
+            "explain": "Two days ago = past → watched.",
+            "options": [
+              "watched",
+              "watches",
+              "watch"
+            ],
+            "answer": 0
+          },
+          "id": "g8-gramm-s1-3"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "The bus ___ suddenly, so we were late.",
+          "hint": "فعل قصير ينتهي بحرف متحرك ثم ساكن: نضاعف الحرف الأخير.",
+          "explain": "Short verb (consonant–vowel–consonant) → double the last letter: stop → stopped, plan → planned.",
+          "options": [
+            "stopped",
+            "stops",
+            "stoped"
+          ],
+          "answer": 0,
+          "id": "g8-gramm-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Past simple: irregular verbs and questions",
+        "ar": "الماضي البسيط: الأفعال الشاذة والأسئلة"
+      },
+      "lesson": {
+        "en": "Irregular: go → went, see → saw, buy → bought · Questions: Did you…? + base verb",
+        "ar": "بعض الأفعال تتغير في الماضي دون ed، وفي السؤال نستخدم did ويعود الفعل إلى أصله.",
+        "example": "We went to the museum. Did you see the old boats?",
+        "more": "Negative: I didn't go (not didn't went)."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "They ___ to the park last week.",
+          "hint": "go فعل شاذ في الماضي.",
+          "explain": "Go is irregular: go → went. Another example: I saw my friend yesterday (see → saw).",
+          "options": [
+            "went",
+            "goed",
+            "go"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "goed": "go لا تأخذ ed؛ ماضيها went.",
+            "go": "last week تدل على الماضي."
+          },
+          "id": "g8-gramm-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "___ you finish your project yesterday?",
+          "hint": "السؤال عن الماضي بفعل عادي يبدأ بـ Did.",
+          "explain": "Past question: Did + subject + base verb. Another example: Did she call you?",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "___ your family travel last summer?",
+            "explain": "Past question → Did + base verb.",
+            "options": [
+              "Does",
+              "Did",
+              "Was"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Do",
+            "Did",
+            "Were"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "Do": "Do للمضارع.",
+            "Were": "Were لا تأتي مع الفعل finish هنا."
+          },
+          "id": "g8-gramm-s2-2"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "Did",
+            "you",
+            "bought",
+            "a",
+            "new",
+            "bag?"
+          ],
+          "answer": 2,
+          "fix": "buy",
+          "hint": "بعد did يعود الفعل إلى أصله.",
+          "explain": "After did, use the base verb: Did you buy a new bag?",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the correct sentence.",
+            "explain": "didn't + base verb: didn't see.",
+            "options": [
+              "I didn't saw the sign.",
+              "I not saw the sign.",
+              "I didn't see the sign."
+            ],
+            "answer": 2
+          },
+          "id": "g8-gramm-s2-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Match each verb with its past form.",
+          "pairs": [
+            [
+              "buy",
+              "bought"
+            ],
+            [
+              "write",
+              "wrote"
+            ],
+            [
+              "take",
+              "took"
+            ],
+            [
+              "make",
+              "made"
+            ]
+          ],
+          "hint": "هذه أفعال شاذة؛ تذكّر صيغها في الماضي.",
+          "explain": "Irregular past forms must be learnt: buy → bought, write → wrote, take → took, make → made.",
+          "id": "g8-gramm-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Comparatives and superlatives",
+        "ar": "صيغ المقارنة والتفضيل"
+      },
+      "lesson": {
+        "en": "Short adjectives: tall → taller → the tallest · Long adjectives: more / the most interesting",
+        "ar": "للصفات القصيرة نضيف er وest، وللطويلة نستخدم more وthe most.",
+        "example": "A bus is bigger than a car. Doha Tower is one of the tallest buildings here.",
+        "more": "Irregular: good → better → the best; bad → worse → the worst."
+      },
       "items": [
         {
           "type": "gap_fill",
-          "prompt": "This book is ___ than that one.",
-          "options": [
-            "interesting",
-            "more interesting",
-            "most interesting"
-          ],
-          "answer": 1,
-          "explain": "Long adjectives use more + adjective + than. → This book is more interesting than that one.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
-        },
-        {
-          "type": "gap_fill",
           "prompt": "A bus is ___ than a bicycle.",
+          "hint": "large صفة قصيرة، وthan تدل على المقارنة بين شيئين.",
+          "explain": "Short adjective + -er + than: larger than. Another example: My bag is lighter than yours.",
           "options": [
-            "large",
+            "more large",
             "largest",
             "larger"
           ],
           "answer": 2,
-          "explain": "Short adjectives add -er + than: larger than. → A bus is larger than a bicycle.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "more large": "large قصيرة، فنضيف er ولا نستخدم more.",
+            "largest": "largest للتفضيل بين أكثر من اثنين مع the."
+          },
+          "id": "g8-gramm-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "This book is ___ than that one.",
+          "hint": "interesting صفة طويلة.",
+          "explain": "Long adjectives use more + adjective + than. Another example: Science is more difficult than art for me.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The new road is ___ than the old one.",
+            "explain": "Long adjective → more dangerous than.",
+            "options": [
+              "more dangerous",
+              "most dangerous",
+              "dangerouser"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "most interesting",
+            "interestinger",
+            "more interesting"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "interestinger": "الصفات الطويلة لا تأخذ er.",
+            "most interesting": "most مع the للتفضيل، وthan هنا للمقارنة."
+          },
+          "id": "g8-gramm-s3-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Ali is the ___ player in our team.",
+          "hint": "the + أعلى درجة، وgood صفة شاذة.",
+          "explain": "good → better → the best. Another example: This is the worst traffic of the week (bad → worse → the worst).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Summer is the ___ season in Qatar.",
+            "explain": "the + hot → the hottest (double t).",
+            "options": [
+              "most hot",
+              "hottest",
+              "hotter"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "best",
+            "goodest",
+            "better"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "goodest": "good شاذة؛ التفضيل منها the best.",
+            "better": "better للمقارنة بين اثنين."
+          },
+          "id": "g8-gramm-s3-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "hint": "مقارنة بين اثنين بصفة قصيرة.",
+          "explain": "fast is short → faster than.",
+          "options": [
+            "A plane is fastest than a train.",
+            "A plane is faster than a train.",
+            "A plane is more fast than a train."
+          ],
+          "answer": 1,
+          "id": "g8-gramm-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Countable and uncountable: much, many, some, any",
+        "ar": "المعدود وغير المعدود"
+      },
+      "lesson": {
+        "en": "many + countable (many books) · much + uncountable (much water) · some in positive, any in questions and negatives",
+        "ar": "نستخدم many مع ما يُعدّ، وmuch مع ما لا يُعدّ، وsome في الإثبات، وany في السؤال والنفي.",
+        "example": "How many dates? How much milk? We have some rice. We don't have any bread.",
+        "more": "Uncountable: water, rice, sugar, information, advice, homework."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "How ___ students are in your class?",
+          "hint": "students يمكن عدّها.",
+          "explain": "Countable plural → many. Another example: How many brothers do you have?",
+          "options": [
+            "many",
+            "any",
+            "much"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "much": "much مع ما لا يُعدّ مثل water.",
+            "any": "How any ليست تركيبًا صحيحًا."
+          },
+          "id": "g8-gramm-s4-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "We don't have ___ milk at home.",
+          "hint": "الجملة منفية.",
+          "explain": "Negatives and questions → any. Another example: Is there any juice?",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Do you have ___ questions?",
+            "explain": "Question → any.",
+            "options": [
+              "some",
+              "any",
+              "much"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "some",
+            "any",
+            "many"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "some": "some تُستخدم غالبًا في الإثبات.",
+            "many": "milk لا يُعدّ."
+          },
+          "id": "g8-gramm-s4-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Countable or uncountable?",
+          "categories": [
+            "Countable",
+            "Uncountable"
+          ],
+          "items": [
+            [
+              "apple",
+              0
+            ],
+            [
+              "water",
+              1
+            ],
+            [
+              "chair",
+              0
+            ],
+            [
+              "rice",
+              1
+            ],
+            [
+              "information",
+              1
+            ],
+            [
+              "coin",
+              0
+            ]
+          ],
+          "hint": "اسأل نفسك: هل أستطيع أن أقول one, two, three قبلها؟",
+          "explain": "We can count apples, chairs and coins. We cannot count water, rice or information (we say a glass of water, a piece of information).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How ___ sugar do you want?",
+            "explain": "Sugar is uncountable → much.",
+            "options": [
+              "much",
+              "many",
+              "a"
+            ],
+            "answer": 0
+          },
+          "id": "g8-gramm-s4-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "My",
+            "teacher",
+            "gave",
+            "me",
+            "many",
+            "advice."
+          ],
+          "answer": 4,
+          "fix": "some / a lot of",
+          "hint": "advice في الإنجليزية لا تُعدّ.",
+          "explain": "Advice is uncountable: My teacher gave me some advice (or a piece of advice).",
+          "id": "g8-gramm-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Future: will and going to",
+        "ar": "المستقبل: will وgoing to"
+      },
+      "lesson": {
+        "en": "going to = a plan · will = a quick decision or a prediction",
+        "ar": "نستخدم going to للخطة المقررة مسبقًا، وwill للقرار المفاجئ أو التوقع.",
+        "example": "I'm going to visit my grandparents on Friday. — It's hot. I'll open the window.",
+        "more": "After will, use the base verb: will help (not will helps)."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "If it rains, we ___ stay indoors.",
+          "hint": "النتيجة في المستقبل.",
+          "explain": "Future result → will + base verb. Another example: If you hurry, you will catch the bus.",
+          "options": [
+            "will",
+            "were",
+            "did"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "did": "did للماضي.",
+            "were": "were للماضي."
+          },
+          "id": "g8-gramm-s5-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Look at those dark clouds! It ___ rain.",
+          "hint": "عندنا دليل نراه الآن (الغيوم).",
+          "explain": "Evidence now → is going to. Another example: Be careful! You are going to fall.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "We bought the tickets. We ___ travel to Muscat next month.",
+            "explain": "A fixed plan → are going to.",
+            "options": [
+              "will to",
+              "are going to",
+              "going"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "going to",
+            "is going to",
+            "goes to"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "going to": "ينقصها is.",
+            "goes to": "goes to تعني يذهب إلى."
+          },
+          "id": "g8-gramm-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Your friend's bag looks heavy. What do you say?",
+          "hint": "هذا قرار تتخذه في اللحظة نفسها.",
+          "explain": "A quick decision at the moment of speaking → I'll (I will).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The phone is ringing. What do you say?",
+            "explain": "Quick decision → I'll answer it.",
+            "options": [
+              "I'll answer it.",
+              "I answered it tomorrow.",
+              "I'm answer it."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "I'll help you.",
+            "I'm going to help you next year.",
+            "I help you yesterday."
+          ],
+          "answer": 0,
+          "id": "g8-gramm-s5-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "Next",
+            "week",
+            "my",
+            "class",
+            "will",
+            "visits",
+            "the",
+            "museum."
+          ],
+          "answer": 5,
+          "fix": "visit",
+          "hint": "بعد will يأتي الفعل في أصله.",
+          "explain": "will + base verb: Next week my class will visit the museum.",
+          "id": "g8-gramm-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Must, mustn't and should",
+        "ar": "must وmustn't وshould"
+      },
+      "lesson": {
+        "en": "must = it is necessary · mustn't = it is not allowed · should = it is a good idea",
+        "ar": "must للضرورة، وmustn't للمنع، وshould للنصيحة.",
+        "example": "You must wear a seat belt. You mustn't use your phone while crossing the road. You should drink more water.",
+        "more": "After must / should, use the base verb: must wear (not must to wear)."
+      },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "You ___ wear a seat belt in a car.",
+          "hint": "حزام الأمان ضروري وفق القانون.",
+          "explain": "Necessary → must. Another example: Students must arrive by 7:00.",
           "options": [
+            "mustn't",
             "must",
-            "must not",
-            "are"
+            "shouldn't"
           ],
-          "answer": 0,
-          "explain": "Must = it is necessary. Seat belts keep us safe. → You must wear a seat belt in a car.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "answer": 1,
+          "optionHints": {
+            "mustn't": "mustn't تعني ممنوع، وحزام الأمان مطلوب.",
+            "shouldn't": "shouldn't تعني لا يُنصح، وهذا لا يناسب."
+          },
+          "id": "g8-gramm-s6-1"
         },
         {
           "type": "gap_fill",
-          "prompt": "If it rains, we ___ stay indoors.",
+          "prompt": "You ___ run near the swimming pool. It's dangerous.",
+          "hint": "الجملة الثانية تقول إنه خطر.",
+          "explain": "Not allowed → mustn't. Another example: You mustn't touch the exhibits in the museum.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "You ___ talk during the exam.",
+            "explain": "Not allowed → mustn't.",
+            "options": [
+              "should",
+              "must",
+              "mustn't"
+            ],
+            "answer": 2
+          },
           "options": [
-            "was",
-            "will",
-            "did"
+            "must",
+            "mustn't",
+            "should"
           ],
           "answer": 1,
-          "explain": "First conditional: If + present, will + verb. → If it rains, we will stay indoors.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "must": "must تعني يجب، وهذا عكس المعنى.",
+            "should": "should نصيحة بالفعل وليست منعًا."
+          },
+          "id": "g8-gramm-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Your friend is always tired in the morning. Which advice is best?",
+          "hint": "النصيحة تكون بـ should + أصل الفعل.",
+          "explain": "Advice → should + base verb: You should sleep earlier.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Your brother has a headache. Choose the advice.",
+            "explain": "should + base verb: should rest.",
+            "options": [
+              "You mustn't rest.",
+              "You should rest.",
+              "You should to rest."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "You must to sleep earlier.",
+            "You should sleep earlier.",
+            "You mustn't sleep."
+          ],
+          "answer": 1,
+          "id": "g8-gramm-s6-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Rule or advice?",
+          "categories": [
+            "must / mustn't (rule)",
+            "should (advice)"
+          ],
+          "items": [
+            [
+              "Stop at a red light.",
+              0
+            ],
+            [
+              "Eat more vegetables.",
+              1
+            ],
+            [
+              "Don't park in front of the fire exit.",
+              0
+            ],
+            [
+              "Read for twenty minutes a day.",
+              1
+            ]
+          ],
+          "hint": "هل هو قانون يُطبَّق على الجميع أم مجرد فكرة جيدة؟",
+          "explain": "Laws and school rules → must / mustn't. Good ideas → should.",
+          "id": "g8-gramm-s6-4"
         }
       ]
     }

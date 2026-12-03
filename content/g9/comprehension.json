@@ -3,10 +3,10 @@
   "grade": 9,
   "skill": "comprehension",
   "title": {
-    "en": "Reading Comprehension",
-    "ar": "الفهم القرائي"
+    "en": "Reading Detective",
+    "ar": "محقق القراءة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,139 +14,646 @@
       "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
     },
     {
-      "en": "Some answers use different words from the text. Think about the meaning.",
-      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+      "en": "A good detective shows evidence: which words in the text prove your answer?",
+      "ar": "المحقق الجيد يقدّم الدليل: ما الكلمات في النص التي تثبت إجابتك؟"
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "passage": {
-        "text": "A school started a reading club to help students enjoy books. Members meet once a week and share their favourite stories."
+      "session": {
+        "en": "Skimming for the gist",
+        "ar": "القراءة السريعة لفهم الفكرة العامة"
+      },
+      "lesson": {
+        "en": "Skim: read the title, first sentence and last sentence to get the gist (general idea).",
+        "ar": "القراءة السريعة: اقرأ العنوان والجملة الأولى والأخيرة لتلتقط الفكرة العامة.",
+        "example": "Title: Why sleep matters → gist: sleep is important for health and learning.",
+        "more": "Don't stop at every new word when you skim."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Why was the club started?",
+          "prompt": "What is the gist of the article?",
+          "hint": "ركّز على الجملة الأولى والأخيرة.",
+          "explain": "The first and last sentences talk about the club and students enjoying books.",
           "options": [
-            "To sell books",
-            "To encourage reading",
-            "To organise sport"
+            "Students must read ten books.",
+            "The library opened a café.",
+            "A reading club helped students enjoy books."
           ],
-          "answer": 1,
+          "answer": 2,
+          "id": "g9-compr-s1-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why was the club started?",
+          "hint": "ابحث عن to help.",
           "explain": "The text says: “A school started a reading club to help students enjoy books.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Why was the club started?”"
-          }
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why were the lanes built?",
+            "explain": "to + purpose.",
+            "passage": {
+              "text": "The council built new cycle lanes to make the roads safer for cyclists."
+            },
+            "options": [
+              "to make the roads safer",
+              "to save money",
+              "to stop cars"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "to raise money",
+            "to prepare for exams",
+            "to help students enjoy books"
+          ],
+          "answer": 2,
+          "id": "g9-compr-s1-2"
         },
         {
           "type": "mcq",
           "prompt": "How often do members meet?",
+          "hint": "ابحث عن عبارة تكرار.",
+          "explain": "The text says: “Members meet once a week.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How often does it meet?",
+            "explain": "every other = every second one.",
+            "passage": {
+              "text": "The committee meets every other Sunday."
+            },
+            "options": [
+              "every two weeks",
+              "every Sunday",
+              "every day"
+            ],
+            "answer": 0
+          },
           "options": [
-            "Every day",
-            "Once a month",
-            "Once a week"
+            "every day",
+            "twice a month",
+            "once a week"
           ],
           "answer": 2,
-          "explain": "The text says: “Members meet once a week and share their favourite stories.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “How often do members meet?”"
-          }
+          "id": "g9-compr-s1-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the gist of this text?",
+          "hint": "نص جديد: الفكرة العامة.",
+          "explain": "The first and last sentences both talk about benefits for the community and for the volunteer.",
+          "passage": {
+            "text": "Volunteering helps the community in many ways. Volunteers support the elderly, clean public places and help at events. At the same time, volunteers gain confidence and new skills."
+          },
+          "options": [
+            "Volunteers are paid well.",
+            "Volunteering benefits both the community and the volunteer.",
+            "Hospitals need doctors."
+          ],
+          "answer": 1,
+          "id": "g9-compr-s1-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "A school started a reading club to help students enjoy books. Members meet once a week and share their favourite stories. After one term, many students said they now read for fun at home."
+      }
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Scanning a timetable",
+        "ar": "البحث السريع في جدول"
+      },
+      "lesson": {
+        "en": "Scan tables and schedules for one fact at a time: a time, a place, a price.",
+        "ar": "ابحث بعينك في الجدول عن معلومة واحدة كل مرة.",
+        "example": "Science fair — Hall B — 10:00–12:00",
+        "more": "Read the column titles first."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Where is the robotics workshop?",
+          "hint": "ابحث عن Robotics في الجدول.",
+          "explain": "The schedule says: “Robotics workshop — Lab 2 — 9:00–10:30.”",
+          "options": [
+            "Hall A",
+            "the library",
+            "Lab 2"
+          ],
+          "answer": 2,
+          "id": "g9-compr-s2-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which event starts at 11:00?",
+          "hint": "ابحث عن الوقت 11:00.",
+          "explain": "The schedule says: “Debate final — Hall A — 11:00–12:00.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which bus leaves at 07:25?",
+            "explain": "Scan the times: 07:25 → Bus 7.",
+            "passage": {
+              "text": "Bus 5: 07:10 · Bus 7: 07:25 · Bus 9: 07:40"
+            },
+            "options": [
+              "Bus 7",
+              "Bus 5",
+              "Bus 9"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "the debate final",
+            "the robotics workshop",
+            "lunch"
+          ],
+          "answer": 0,
+          "id": "g9-compr-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "How long is the robotics workshop?",
+          "hint": "احسب من 9:00 إلى 10:30.",
+          "explain": "9:00 to 10:30 = 90 minutes = one and a half hours.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How long is the exam?",
+            "explain": "08:00 → 09:45 = 1 h 45 min.",
+            "passage": {
+              "text": "Exam: 08:00–09:45"
+            },
+            "options": [
+              "1 hour 45 minutes",
+              "2 hours",
+              "45 minutes"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "two hours",
+            "one and a half hours",
+            "one hour"
+          ],
+          "answer": 1,
+          "id": "g9-compr-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does a student ticket cost?",
+          "hint": "نص جديد: ابحث عن Student.",
+          "explain": "The price list says: “Student: QR 10.”",
+          "passage": {
+            "text": "SCIENCE CENTRE PRICES — Adult: QR 25 · Student: QR 10 · Children under 6: free. Open daily 9:00–18:00."
+          },
+          "options": [
+            "25 riyals",
+            "10 riyals",
+            "free"
+          ],
+          "answer": 1,
+          "id": "g9-compr-s2-4"
+        }
+      ],
+      "passage": {
+        "text": "SKILLS DAY — Robotics workshop: Lab 2, 9:00–10:30 · Debate final: Hall A, 11:00–12:00 · Lunch: Canteen, 12:00–12:45 · Awards: Hall A, 13:00."
+      }
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
-      "passage": {
-        "text": "Rashid used to leave his homework until late at night. He made a simple timetable and began completing tasks earlier. Now he has more time to rest."
+      "session": {
+        "en": "The writer's purpose",
+        "ar": "هدف الكاتب"
+      },
+      "lesson": {
+        "en": "Writers write to inform, to persuade, to advise or to entertain.",
+        "ar": "يكتب الكاتب ليُخبر أو ليُقنع أو لينصح أو ليُمتع.",
+        "example": "“Join us and make a difference!” → to persuade",
+        "more": "Instructions and tips → to advise · Facts and numbers → to inform"
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "What did Rashid change?",
+          "prompt": "What is the writer's main purpose?",
+          "hint": "ابحث عن عبارات مثل Join us.",
+          "explain": "“Join us… Together we can make a difference!” → the writer wants to persuade.",
           "options": [
-            "His school",
-            "His study routine",
-            "His subjects"
+            "to persuade students to join the clean-up",
+            "to describe the history of the beach",
+            "to tell a funny story"
           ],
-          "answer": 1,
-          "explain": "The text says: “He made a simple timetable and began completing tasks earlier.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What did Rashid change?”"
-          }
+          "answer": 0,
+          "id": "g9-compr-s3-1"
         },
         {
           "type": "mcq",
-          "prompt": "What was the result?",
+          "prompt": "Which sentence shows the writer is trying to persuade?",
+          "hint": "اختر الجملة التي تحثّ القارئ.",
+          "explain": "This sentence encourages the reader to act.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What is the purpose?",
+            "explain": "Tips → advice.",
+            "passage": {
+              "text": "Always check the weather before you go hiking, and carry enough water."
+            },
+            "options": [
+              "to advise",
+              "to entertain",
+              "to complain"
+            ],
+            "answer": 0
+          },
           "options": [
-            "More time to rest",
-            "Less sleep",
-            "More homework"
+            "The event starts at 7 a.m.",
+            "Together we can make a difference!",
+            "The beach is 2 km long."
+          ],
+          "answer": 1,
+          "id": "g9-compr-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Who is the text written for?",
+          "hint": "لمن يوجّه الكاتب كلامه؟",
+          "explain": "The text says: “Students, join us…” — it is written for students.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Who is the reader?",
+            "explain": "Dear parents → the readers.",
+            "passage": {
+              "text": "Dear parents, please remember to sign the trip form."
+            },
+            "options": [
+              "students",
+              "parents",
+              "teachers"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "students",
+            "fishermen",
+            "tourists"
           ],
           "answer": 0,
-          "explain": "The text says: “Now he has more time to rest.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What was the result?”"
-          }
+          "id": "g9-compr-s3-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the writer's purpose?",
+          "hint": "نص جديد: حقائق وأرقام فقط.",
+          "explain": "The text gives facts (dates, numbers) without trying to persuade → to inform.",
+          "passage": {
+            "text": "The Arabian oryx is the national animal of Qatar. It can live without drinking water for weeks. By 1972 it had disappeared from the wild, but it was later saved."
+          },
+          "options": [
+            "to entertain",
+            "to inform",
+            "to persuade"
+          ],
+          "answer": 1,
+          "id": "g9-compr-s3-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Students, join us for the beach clean-up on Saturday morning! Plastic harms turtles and fish. Bring gloves and a hat. Together we can make a difference!"
+      }
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "What does 'it' refer to?",
+        "ar": "إلامَ تعود الضمائر؟"
+      },
+      "lesson": {
+        "en": "Pronouns (it, they, this, them) refer back to a noun you read earlier.",
+        "ar": "الضمائر مثل it وthey وthis تعود إلى اسم ذُكر قبلها.",
+        "example": "Rashid made a timetable. It helped him finish tasks early. → It = the timetable",
+        "more": "Read the sentence before the pronoun."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "In the text, what does 'It' in sentence 3 refer to?",
+          "hint": "اقرأ الجملة التي قبلها.",
+          "explain": "Sentence 2 mentions the timetable; 'It helped him…' refers back to it.",
+          "options": [
+            "his phone",
+            "the timetable",
+            "the homework"
+          ],
+          "answer": 1,
+          "id": "g9-compr-s4-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does 'they' refer to?",
+          "hint": "من هم الأشخاص المذكورون قبل they؟",
+          "explain": "'His friends noticed the change, and they asked for his tips.' → they = his friends.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does 'them' refer to?",
+            "explain": "sorted them → the bottles.",
+            "passage": {
+              "text": "The volunteers collected bottles. They sorted them for recycling."
+            },
+            "options": [
+              "the volunteers",
+              "the bottles",
+              "the bins"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "the tasks",
+            "his teachers",
+            "his friends"
+          ],
+          "answer": 2,
+          "id": "g9-compr-s4-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the result of Rashid's change?",
+          "hint": "ابحث عن Now.",
+          "explain": "The text says: “Now he has more time to rest.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does 'This' refer to?",
+            "explain": "This = the action before it.",
+            "passage": {
+              "text": "Fatima practised her speech every day. This made her confident."
+            },
+            "options": [
+              "practising every day",
+              "being confident",
+              "her speech"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "He has more time to rest.",
+            "He sleeps less.",
+            "He has more homework."
+          ],
+          "answer": 0,
+          "id": "g9-compr-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does 'they' refer to in the last sentence?",
+          "hint": "نص جديد.",
+          "explain": "The falcons are the ones that fly fast; 'they can fly' refers to the falcons.",
+          "passage": {
+            "text": "Falcon owners train their birds for many months. The judges watch carefully during the race. The falcons are amazing because they can fly at more than 80 kilometres per hour."
+          },
+          "options": [
+            "the falcons",
+            "the judges",
+            "the owners"
+          ],
+          "answer": 0,
+          "id": "g9-compr-s4-4"
+        }
+      ],
+      "passage": {
+        "text": "Rashid often finished his homework late at night. He made a simple timetable and began completing tasks earlier. It helped him organise his week. His friends noticed the change, and they asked for his tips. Now he has more time to rest."
+      }
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
-      "passage": {
-        "text": "A coastal clean-up brought families together. Volunteers collected plastic bottles and sorted them for recycling. The organisers hoped the event would encourage people to reduce waste every day."
+      "session": {
+        "en": "Comparing two short texts",
+        "ar": "المقارنة بين نصين قصيرين"
+      },
+      "lesson": {
+        "en": "Compare: What do both texts say? Where do they differ?",
+        "ar": "قارن: ما المشترك بين النصين؟ وأين يختلفان؟",
+        "example": "Text A: buses are cheap. Text B: the metro is faster. → They compare cost and speed.",
+        "more": "both = similar · however / but = different"
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "What did volunteers collect?",
+          "prompt": "What do BOTH texts agree on?",
+          "hint": "ابحث عن الفكرة الموجودة في النصين.",
+          "explain": "Text A and Text B both say public transport reduces traffic.",
           "options": [
-            "Plastic bottles",
-            "Sea shells",
-            "Books"
+            "Buses are faster than the metro.",
+            "Public transport reduces traffic.",
+            "Cars are cheaper."
           ],
-          "answer": 0,
-          "explain": "The text says: “Volunteers collected plastic bottles and sorted them for recycling.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What did volunteers collect?”"
-          }
+          "answer": 1,
+          "id": "g9-compr-s5-1"
         },
         {
           "type": "mcq",
-          "prompt": "What was the wider aim?",
+          "prompt": "How are the texts different?",
+          "hint": "ما الذي يركّز عليه كل نص؟",
+          "explain": "Text A talks about cheap tickets; Text B talks about fast journeys.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What do both texts agree on?",
+            "explain": "Both = shared idea.",
+            "passage": {
+              "text": "A: Paper books are easy on the eyes. B: E-books are light to carry. Both help us read more."
+            },
+            "options": [
+              "Both help us read more.",
+              "E-books are heavy.",
+              "Paper books are light."
+            ],
+            "answer": 0
+          },
           "options": [
-            "To build houses",
-            "To encourage daily waste reduction",
-            "To sell food"
+            "Both talk only about cars.",
+            "Text A focuses on cost; Text B focuses on speed.",
+            "Text B says the metro is expensive."
           ],
           "answer": 1,
-          "explain": "The text says: “The organisers hoped the event would encourage people to reduce waste every day.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What was the wider aim?”"
-          }
+          "id": "g9-compr-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which text would help someone who wants to save money?",
+          "hint": "أي نص يتحدث عن التكلفة؟",
+          "explain": "Text A talks about cheap monthly passes, which helps someone save money.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which class suits someone who likes activities?",
+            "explain": "Text B mentions activities.",
+            "passage": {
+              "text": "A: The morning class is quieter. B: The evening class has more activities."
+            },
+            "options": [
+              "the morning class",
+              "both",
+              "the evening class"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "Text A",
+            "neither",
+            "Text B"
+          ],
+          "answer": 0,
+          "id": "g9-compr-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What do both texts say about the fish market?",
+          "hint": "نص جديد: ابحث عن الفكرة المشتركة.",
+          "explain": "Both writers mention fresh fish; only Text B mentions prices.",
+          "passage": {
+            "text": "Text A: The fish market is crowded early in the morning, and the fish is very fresh. Text B: Prices at the fish market change daily, but the fish is always fresh."
+          },
+          "options": [
+            "It is very cheap.",
+            "It opens at night.",
+            "The fish is fresh."
+          ],
+          "answer": 2,
+          "id": "g9-compr-s5-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Text A: Buses help families save money because monthly passes are cheap. They also reduce traffic. Text B: The metro is the fastest way to cross the city. Like buses, it reduces traffic on busy roads."
+      }
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Choosing the best summary",
+        "ar": "اختيار أفضل ملخص"
+      },
+      "lesson": {
+        "en": "A good summary is short, includes the main points and leaves out small details.",
+        "ar": "الملخص الجيد قصير، ويذكر النقاط الرئيسة، ويترك التفاصيل الصغيرة.",
+        "example": "Text about a recycling event → Summary: Volunteers sorted bottles to encourage people to reduce waste.",
+        "more": "Too narrow = only one detail. Too wide = says more than the text."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the best summary?",
+          "hint": "اختر الجملة التي تشمل الفكرة الرئيسة.",
+          "explain": "This sentence includes the main action and the aim; the others are a small detail or not in the text.",
+          "options": [
+            "Plastic is made from oil.",
+            "Volunteers wore blue T-shirts.",
+            "Volunteers collected and sorted bottles to encourage less waste."
+          ],
+          "answer": 2,
+          "id": "g9-compr-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What did volunteers collect?",
+          "hint": "ابحث عن collected.",
+          "explain": "The text says: “Volunteers collected plastic bottles.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Best summary?",
+            "explain": "Main points: training → win.",
+            "passage": {
+              "text": "The team trained for months, won the regional final and celebrated with the school."
+            },
+            "options": [
+              "The team's hard training led to a win.",
+              "The school is big.",
+              "The team wore red."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "plastic bottles",
+            "books",
+            "old clothes"
+          ],
+          "answer": 0,
+          "id": "g9-compr-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the wider aim of the event?",
+          "hint": "ابحث عن hoped.",
+          "explain": "The text says: “The organisers hoped the event would encourage people to reduce waste every day.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What was the aim?",
+            "explain": "aimed to = the goal.",
+            "passage": {
+              "text": "The campaign aimed to help families eat healthier meals."
+            },
+            "options": [
+              "healthier family meals",
+              "cheaper food",
+              "more restaurants"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "to encourage people to reduce waste every day",
+            "to win a prize",
+            "to sell bottles"
+          ],
+          "answer": 0,
+          "id": "g9-compr-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the best summary of this text?",
+          "hint": "نص جديد.",
+          "explain": "The summary includes both main points: protecting the coast and helping sea life.",
+          "passage": {
+            "text": "Volunteers planted hundreds of mangrove trees along the coast. The trees protect the land from waves and give young fish a safe place to grow."
+          },
+          "options": [
+            "Planting mangroves protects the coast and sea life.",
+            "Fish swim in the sea.",
+            "Mangroves are green."
+          ],
+          "answer": 0,
+          "id": "g9-compr-s6-4"
+        }
+      ],
+      "passage": {
+        "text": "Volunteers collected plastic bottles from the park and sorted them for recycling. They wore blue T-shirts. The organisers hoped the event would encourage people to reduce waste every day."
+      }
     }
   ]
 }

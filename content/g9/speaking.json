@@ -3,10 +3,10 @@
   "grade": 9,
   "skill": "speaking",
   "title": {
-    "en": "Speaking",
-    "ar": "التحدث"
+    "en": "Speak with Confidence",
+    "ar": "تحدّث بثقة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,98 +14,470 @@
       "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
     },
     {
-      "en": "You can change the words to talk about yourself. There is no single right answer.",
-      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+      "en": "Change the words to talk about yourself. There is no single right answer.",
+      "ar": "غيّر الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Giving an opinion with reasons",
+        "ar": "إبداء الرأي مع التعليل"
+      },
+      "lesson": {
+        "en": "In my opinion… / I believe… because… / For example…",
+        "ar": "عبّر عن رأيك وادعمه بسبب ومثال.",
+        "example": "In my opinion, sport is important because it keeps us healthy.",
+        "more": "Firstly… Secondly… for two reasons."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Describe a useful habit and give a reason.",
-          "model": "I plan my homework because it helps me save time.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Which answer gives an opinion AND a reason?",
+          "hint": "الرأي + because.",
+          "explain": "An opinion becomes convincing when you add a reason.",
+          "options": [
+            "We have homework every day.",
+            "Homework.",
+            "I believe homework is useful because it helps us practise."
+          ],
+          "answer": 2,
+          "id": "g9-speak-s1-1"
         },
         {
           "type": "speak",
-          "prompt": "Express an opinion about reading.",
-          "model": "I think reading is useful because it improves vocabulary.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "In my opinion, reading is useful because it improves vocabulary.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s1-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your opinion, then say it.",
+          "model": "I believe teamwork is important because it builds trust.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "I believe ___ is important because it builds trust.",
+          "choices": [
+            "teamwork",
+            "honesty",
+            "respect",
+            "communication"
+          ],
+          "id": "g9-speak-s1-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Should students use phones at school? Give your opinion with two reasons.",
+          "model": "In my opinion, students shouldn't use phones in lessons. Firstly, they can be distracting. Secondly, it is better to talk to friends face to face.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Agreeing and disagreeing politely",
+        "ar": "الموافقة والاعتراض بأدب"
+      },
+      "lesson": {
+        "en": "I agree because… / I see your point, but… / I'm not sure I agree…",
+        "ar": "عبّر عن موافقتك أو اعتراضك باحترام، فالاختلاف لا يُفسد الود.",
+        "example": "I see your point, but I think…",
+        "more": "Avoid: You're wrong!"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is a polite way to disagree?",
+          "hint": "الاعتراض المهذب يحترم رأي الآخر.",
+          "explain": "'I see your point, but…' respects the other person before giving your view.",
+          "options": [
+            "I see your point, but I think differently.",
+            "That's a silly idea.",
+            "You're wrong!"
+          ],
+          "answer": 0,
+          "id": "g9-speak-s2-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "That's a good point, but I'm not sure I agree.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s2-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your reply, then say it.",
+          "model": "I agree with you because it saves time.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "I agree with you because it ___.",
+          "choices": [
+            "saves time",
+            "helps everyone",
+            "is fair",
+            "is safer"
+          ],
+          "id": "g9-speak-s2-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Your friend says: 'Online classes are better than school.' Respond politely with your view.",
+          "model": "I see your point, because online classes are flexible. However, I think school is better because we learn teamwork and meet our teachers.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Describing a problem and a solution",
+        "ar": "وصف مشكلة واقتراح حل"
+      },
+      "lesson": {
+        "en": "The problem is that… / One solution is to… / This would…",
+        "ar": "صف المشكلة بوضوح، ثم اقترح حلًّا ووضّح فائدته.",
+        "example": "The problem is that the canteen is crowded. One solution is to have two break times.",
+        "more": "This would help because…"
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Explain a simple problem and solution.",
-          "model": "Our classroom has too much rubbish, so we should use recycling bins.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Which sentence presents a solution?",
+          "hint": "الحل يبدأ بـ One solution.",
+          "explain": "The other two sentences describe the problem, not a solution.",
+          "options": [
+            "Many cars are on the road.",
+            "Traffic is terrible.",
+            "One solution is to share rides to school."
+          ],
+          "answer": 2,
+          "id": "g9-speak-s3-1"
         },
         {
           "type": "speak",
-          "prompt": "Make a polite suggestion.",
-          "model": "Why don't we organise a school clean-up?",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Our classroom has too much rubbish, so we should use recycling bins.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s3-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your solution, then say it.",
+          "model": "One solution is to turn off lights when we leave.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "One solution is to ___.",
+          "choices": [
+            "turn off lights when we leave",
+            "use both sides of the paper",
+            "walk short distances",
+            "bring reusable bottles"
+          ],
+          "id": "g9-speak-s3-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Describe a problem at school or in your area and suggest a solution.",
+          "model": "The problem is that students waste a lot of food. One solution is to take smaller portions. This would reduce waste and save money.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Presenting a plan",
+        "ar": "عرض خطة"
+      },
+      "lesson": {
+        "en": "I'm going to… / First, I will… / By the end of…",
+        "ar": "استخدم going to للخطة وwill للخطوات، وحدد الوقت.",
+        "example": "I'm going to improve my English. First, I will read every day.",
+        "more": "By the end of the term, I will…"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a plan?",
+          "hint": "الخطة بـ going to.",
+          "explain": "'going to' shows a plan you have already decided.",
+          "options": [
+            "I'm going to join the robotics club next term.",
+            "I joined the club last year.",
+            "I join clubs."
+          ],
+          "answer": 0,
+          "id": "g9-speak-s4-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "I want to improve my English. I will practise speaking every day.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s4-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your plan, then say it.",
+          "model": "This term, I'm going to read one book a month.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "This term, I'm going to ___.",
+          "choices": [
+            "read one book a month",
+            "learn ten new words a week",
+            "help a younger student",
+            "join a club"
+          ],
+          "id": "g9-speak-s4-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Present a personal goal for this term and explain the steps you will take.",
+          "model": "My goal is to improve my writing. First, I will write a short paragraph every week. Then I will ask my teacher for feedback. By the end of the term, I will write more confidently.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Explaining a process",
+        "ar": "شرح خطوات عملية"
+      },
+      "lesson": {
+        "en": "First… / Next… / After that… / Finally…",
+        "ar": "اشرح خطوات عملية بالترتيب مستخدمًا كلمات التسلسل.",
+        "example": "First, wash your hands. Next, prepare the ingredients.",
+        "more": "Use clear verbs: mix, pour, press, wait."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Give a short recommendation about protecting the environment.",
-          "model": "We should reuse bags and save water. These small actions help protect the environment.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Which word should come at the LAST step?",
+          "hint": "كلمة الخطوة الأخيرة.",
+          "explain": "'Finally' introduces the last step.",
+          "options": [
+            "First",
+            "Next",
+            "Finally"
+          ],
+          "answer": 2,
+          "id": "g9-speak-s5-1"
         },
         {
           "type": "speak",
-          "prompt": "Describe a goal and how to achieve it.",
-          "model": "I want to improve my English. I will practise speaking and reading every day.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "First, the dates are washed. Next, they are dried in the sun.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s5-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build a step, then say it.",
+          "model": "Next, press the green button.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Next, ___.",
+          "choices": [
+            "press the green button",
+            "add the water",
+            "save your file",
+            "close the lid"
+          ],
+          "id": "g9-speak-s5-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Explain how to make something you know (tea, a sandwich, a paper boat) in four steps.",
+          "model": "First, boil some water. Next, put a tea bag in a cup. After that, pour the water and wait two minutes. Finally, add milk if you like.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "A short persuasive talk",
+        "ar": "حديث إقناعي قصير"
+      },
+      "lesson": {
+        "en": "We should… / Imagine… / Together, we can…",
+        "ar": "أقنع جمهورك بفكرة: ابدأ بسؤال، وقدّم سببين، واختم بدعوة إلى العمل.",
+        "example": "Imagine a school with no litter. We should all use the bins.",
+        "more": "End with a call to action: Let's start today!"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is a strong call to action?",
+          "hint": "دعوة الجمهور إلى العمل.",
+          "explain": "A call to action asks the audience to do something now.",
+          "options": [
+            "Let's start recycling today!",
+            "Some people recycle.",
+            "Recycling exists."
+          ],
+          "answer": 0,
+          "id": "g9-speak-s6-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "We should reuse bags and save water. These small actions protect the environment.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g9-speak-s6-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your opening, then say it.",
+          "model": "Imagine a city with clean air.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Imagine a city with ___.",
+          "choices": [
+            "clean air",
+            "more trees",
+            "safe cycle lanes",
+            "no litter"
+          ],
+          "id": "g9-speak-s6-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Persuade your class to join a charity or volunteering activity. Give two reasons and a call to action.",
+          "model": "Imagine how happy a family feels when they receive a food box. Volunteering helps others and teaches us responsibility. Let's join the school charity drive this week!",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g9-speak-s6-4"
         }
       ]
     }

@@ -3,10 +3,10 @@
   "grade": 7,
   "skill": "speaking",
   "title": {
-    "en": "Speaking",
-    "ar": "التحدث"
+    "en": "Speak with Confidence",
+    "ar": "تحدّث بثقة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,98 +14,478 @@
       "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
     },
     {
-      "en": "You can change the words to talk about yourself. There is no single right answer.",
-      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+      "en": "Change the words to talk about yourself. There is no single right answer.",
+      "ar": "غيّر الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Introducing yourself",
+        "ar": "التعريف بنفسك"
+      },
+      "lesson": {
+        "en": "My name is… / I'm… years old. / I'm in Grade 7. / I like…",
+        "ar": "عرّف نفسك بجمل قصيرة كاملة. استخدم اسمًا وعمرًا افتراضيين إن أردت.",
+        "example": "Hello! My name is Ali. I'm twelve. I'm in Grade 7.",
+        "more": "Say 'Nice to meet you' when you meet someone new."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Introduce yourself using a made-up name.",
-          "model": "My name is Ali.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Someone says, 'Nice to meet you.' What is the best reply?",
+          "hint": "هذا لقاء أول؛ ماذا نرد عادة؟",
+          "explain": "'Nice to meet you, too' is the polite reply. 'I'm fine' answers 'How are you?'",
+          "options": [
+            "Goodbye.",
+            "Nice to meet you, too.",
+            "I'm fine, thanks."
+          ],
+          "answer": 1,
+          "id": "g7-speak-s1-1"
         },
         {
           "type": "speak",
-          "prompt": "Say your age using a made-up age.",
-          "model": "I am twelve years old.",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Hello! My name is Ali. I'm twelve years old.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
           "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
+            "Use a made-up name if you like.",
             "Your voice is not recorded or saved."
-          ]
+          ],
+          "id": "g7-speak-s1-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own sentence, then say it.",
+          "model": "I'm in Grade 7 and I like football.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "I'm in Grade 7 and I like ___.",
+          "choices": [
+            "reading",
+            "drawing",
+            "football",
+            "science"
+          ],
+          "id": "g7-speak-s1-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Introduce yourself in three sentences: name (made-up is fine), age, and one thing you like.",
+          "model": "Hi, I'm Sara. I'm thirteen years old. I like drawing because it relaxes me.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "tips": [
+            "Name → age → something you like + because.",
+            "Your voice is not recorded or saved."
+          ],
+          "id": "g7-speak-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Talking about my routine",
+        "ar": "الحديث عن روتيني"
+      },
+      "lesson": {
+        "en": "I usually… / I always… / I never… + time words",
+        "ar": "استخدم المضارع البسيط وكلمات التكرار للحديث عن عاداتك اليومية.",
+        "example": "I usually wake up at six.",
+        "more": "always (100%) · usually · sometimes · never (0%)"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a habit?",
+          "hint": "العادة تأتي بالمضارع البسيط مع always.",
+          "explain": "Habits use the present simple + frequency words: always, usually, sometimes.",
+          "options": [
+            "I drank water yesterday.",
+            "I always drink water after sport.",
+            "I'm drinking water now."
+          ],
+          "answer": 1,
+          "id": "g7-speak-s2-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "I usually wake up at six and pray Fajr.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g7-speak-s2-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own sentence, then say it.",
+          "model": "After school, I usually do my homework.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "After school, I usually ___.",
+          "choices": [
+            "do my homework",
+            "help at home",
+            "play with my brother",
+            "read a story"
+          ],
+          "id": "g7-speak-s2-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Describe your school day in three or four sentences. Use first, then, after that.",
+          "model": "First, I wake up at six. Then I have breakfast. After that, I go to school by bus. In the evening, I do my homework.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g7-speak-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Asking politely",
+        "ar": "الطلب بأدب"
+      },
+      "lesson": {
+        "en": "Can I…, please? / Could you…, please? / May I…?",
+        "ar": "اطلب بأدب باستخدام Can وCould وMay مع please.",
+        "example": "Could you open the window, please?",
+        "more": "Reply: Of course. / Sure. / Sorry, I can't."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Ask for a pencil politely.",
-          "model": "May I borrow a pencil, please?",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "You need a pencil. What is the most polite?",
+          "hint": "أضف كلمة please واستخدم Could.",
+          "explain": "'Could I…, please?' is polite. Commands without please can sound rude.",
+          "options": [
+            "Pencil!",
+            "Give me a pencil.",
+            "Could I borrow a pencil, please?"
+          ],
+          "answer": 2,
+          "id": "g7-speak-s3-1"
         },
         {
           "type": "speak",
-          "prompt": "Thank someone.",
-          "model": "Thank you for your help.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "May I borrow a pencil, please?",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g7-speak-s3-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own polite request, then say it.",
+          "model": "Could you help me with this question, please?",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Could you ___, please?",
+          "choices": [
+            "help me with this question",
+            "repeat that",
+            "open the door",
+            "speak more slowly"
+          ],
+          "id": "g7-speak-s3-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "You are in a shop. Ask for something politely and thank the person.",
+          "model": "Excuse me, could I have a bottle of water, please? Thank you very much.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g7-speak-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Describing a place",
+        "ar": "وصف مكان"
+      },
+      "lesson": {
+        "en": "There is… / There are… / It has… + adjectives",
+        "ar": "صف المكان بما فيه: There is للمفرد وThere are للجمع، واستخدم الصفات.",
+        "example": "My classroom is bright. There are twenty desks.",
+        "more": "big, small, clean, bright, quiet, modern"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes a place well?",
+          "hint": "الوصف الجيد جملة كاملة فيها صفات.",
+          "explain": "A good description has a full sentence with adjectives and details.",
+          "options": [
+            "Our classroom.",
+            "Our classroom is bright and has big windows.",
+            "I go."
+          ],
+          "answer": 1,
+          "id": "g7-speak-s4-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "There is a small garden next to my house.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g7-speak-s4-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own sentence, then say it.",
+          "model": "My favourite place is the beach because it is quiet.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "My favourite place is ___ because it is quiet.",
+          "choices": [
+            "the beach",
+            "the library",
+            "the park",
+            "my grandmother's house"
+          ],
+          "id": "g7-speak-s4-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Describe your favourite room at home in three sentences.",
+          "model": "My favourite room is the living room. It is big and bright. There is a comfortable sofa where my family sits together.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g7-speak-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Likes, dislikes and reasons",
+        "ar": "ما أحب وما لا أحب مع السبب"
+      },
+      "lesson": {
+        "en": "I like / love / don't like… because…",
+        "ar": "عبّر عمّا تحب وما لا تحب، وأضف السبب بعد because.",
+        "example": "I love swimming because it keeps me fit.",
+        "more": "I don't like noisy places because I can't concentrate."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Describe a daily habit.",
-          "model": "I read a book every evening.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Which answer gives a reason?",
+          "hint": "ابحث عن because.",
+          "explain": "Adding 'because + reason' makes your answer stronger.",
+          "options": [
+            "I like science because experiments are fun.",
+            "Science.",
+            "I like science."
+          ],
+          "answer": 0,
+          "id": "g7-speak-s5-1"
         },
         {
           "type": "speak",
-          "prompt": "Say how you help at home.",
-          "model": "I help my family by tidying my room.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "I don't like fast food because it isn't healthy.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g7-speak-s5-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own sentence, then say it.",
+          "model": "I love maths because it is like a puzzle.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "I love ___ because it is interesting.",
+          "choices": [
+            "maths",
+            "art",
+            "Arabic",
+            "PE"
+          ],
+          "id": "g7-speak-s5-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Talk about one thing you like and one thing you don't like. Give a reason for each.",
+          "model": "I like reading because I learn new things. I don't like waking up late because I feel rushed.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g7-speak-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Giving simple directions",
+        "ar": "إعطاء اتجاهات بسيطة"
+      },
+      "lesson": {
+        "en": "Go straight. / Turn left / right. / It's on your left. / It's next to…",
+        "ar": "أعطِ الاتجاهات بفعل الأمر وبكلمات المكان.",
+        "example": "Go straight and turn left. The library is on your right.",
+        "more": "Start with 'Excuse me' to ask, and 'You're welcome' to reply to thanks."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "A visitor asks, 'Where is the office?' Which answer is clear?",
+          "hint": "الإجابة الواضحة فيها اتجاه ومعلَم.",
+          "explain": "Clear directions give steps (go straight, turn right) and a landmark (next to the stairs).",
+          "options": [
+            "It's there.",
+            "Go straight, then turn right. It's next to the stairs.",
+            "I don't know where."
+          ],
+          "answer": 1,
+          "id": "g7-speak-s6-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Go straight and turn left. It's on your right.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g7-speak-s6-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own directions, then say them.",
+          "model": "Turn right and the canteen is next to the gym.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Turn right and the canteen is ___.",
+          "choices": [
+            "next to the gym",
+            "opposite the library",
+            "on your left",
+            "behind the office"
+          ],
+          "id": "g7-speak-s6-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Explain how to go from your classroom to the school gate.",
+          "model": "Leave the classroom and turn left. Go straight past the library. The gate is in front of you.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g7-speak-s6-4"
         }
       ]
     }

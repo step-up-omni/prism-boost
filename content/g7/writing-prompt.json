@@ -3,10 +3,10 @@
   "grade": 7,
   "skill": "writing-prompt",
   "title": {
-    "en": "Writing",
-    "ar": "الكتابة"
+    "en": "Writing Studio",
+    "ar": "استوديو الكتابة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,140 +14,551 @@
       "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
     },
     {
-      "en": "Check: a capital letter at the start, a full stop at the end, and correct spelling.",
-      "ar": "راجع: حرف كبير في البداية، ونقطة في النهاية، وإملاء صحيح."
+      "en": "Check: capital letters, full stops, linking words and spelling. Quality matters more than length.",
+      "ar": "راجع الحروف الكبيرة والنقاط وأدوات الربط والإملاء؛ الجودة أهم من الطول."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Building a complete sentence",
+        "ar": "بناء جملة كاملة"
+      },
+      "lesson": {
+        "en": "A sentence = capital letter + subject + verb + full stop.",
+        "ar": "الجملة الكاملة تبدأ بحرف كبير، وفيها فاعل وفعل، وتنتهي بنقطة.",
+        "example": "My school bag is blue.",
+        "more": "Not a sentence: 'blue bag' (no verb)."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write a sentence about a school bag.",
-          "minWords": 5,
-          "model": "My school bag is blue.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "spot",
+          "prompt": "Tap the word that needs a capital letter.",
+          "tokens": [
+            "my",
+            "brother",
+            "plays",
+            "football."
           ],
-          "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+          "answer": 0,
+          "fix": "My",
+          "hint": "أول كلمة في الجملة تبدأ بحرف كبير.",
+          "explain": "Every sentence starts with a capital letter: My brother plays football.",
+          "id": "g7-writi-s1-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Build a sentence.",
+          "answer": [
+            "My",
+            "classroom",
+            "is",
+            "clean",
+            "and",
+            "bright."
+          ],
+          "hint": "ابدأ بالفاعل ثم الفعل is ثم الوصف.",
+          "explain": "Subject + verb + description: My classroom is clean and bright.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which one is a complete sentence?",
+            "explain": "Capital + subject + verb + full stop.",
+            "options": [
+              "The library is quiet.",
+              "The quiet library",
+              "quiet the library is"
+            ],
+            "answer": 0
+          },
+          "id": "g7-writi-s1-2"
         },
         {
           "type": "write",
-          "prompt": "Write a sentence about your classroom.",
-          "minWords": 5,
-          "model": "My classroom is clean and bright.",
+          "prompt": "Write ONE complete sentence about your school bag.",
+          "model": "My school bag is blue and has two pockets.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote one complete sentence.",
+            "My sentence has a subject and a verb.",
+            "I started with a capital letter and ended with a full stop.",
+            "I described the bag (colour, size or what is inside)."
+          ],
+          "tips": [
+            "My school bag is …",
+            "It has …"
+          ],
+          "id": "g7-writi-s1-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write two complete sentences about your classroom.",
+          "model": "My classroom is clean and bright. There are twenty desks and a big whiteboard.",
+          "checklist": [
+            "Each sentence has a subject and a verb.",
             "I used capital letters and full stops.",
+            "I used at least one describing word.",
             "I checked my spelling."
           ],
           "tips": [
-            "My …",
-            "I like …",
-            "There is …"
-          ]
+            "My classroom is …",
+            "There are …",
+            "It has …"
+          ],
+          "id": "g7-writi-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Describing a person",
+        "ar": "وصف شخص"
+      },
+      "lesson": {
+        "en": "Use adjectives for looks and character: tall, kind, patient, helpful.",
+        "ar": "استخدم الصفات لوصف المظهر والأخلاق، وأعطِ مثالًا على التصرف.",
+        "example": "My friend Hessa is kind. She always helps new students.",
+        "more": "Give an example action to show the character."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes character?",
+          "hint": "الأخلاق تُعرف من الصفات مثل patient.",
+          "explain": "'Patient' describes character; the other sentences give facts.",
+          "options": [
+            "My uncle has a car.",
+            "My uncle is very patient.",
+            "My uncle lives in Al Wakrah."
+          ],
+          "answer": 1,
+          "id": "g7-writi-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "My cousin is helpful. She ___ me with my homework.",
+          "hint": "المثال يجب أن يدعم صفة helpful.",
+          "explain": "An example must match the adjective: helpful → always helps.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the example that shows 'honest'.",
+            "explain": "Telling the truth shows honesty.",
+            "options": [
+              "He likes cars.",
+              "He always tells the truth.",
+              "He is tall."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "never helps",
+            "always helps",
+            "is help"
+          ],
+          "answer": 1,
+          "id": "g7-writi-s2-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write two sentences about someone you admire: one adjective and one example.",
+          "model": "My grandmother is generous. She always shares food with our neighbours.",
+          "checklist": [
+            "I used an adjective for character.",
+            "My second sentence gives an example.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "… is very …",
+            "She / He always …"
+          ],
+          "id": "g7-writi-s2-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short description (3 sentences) of a good friend.",
+          "model": "My friend is kind and funny. We study together after school. He always shares his books with me.",
+          "checklist": [
+            "I described looks or character.",
+            "I gave an example action.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "My friend is …",
+            "We …",
+            "He / She always …"
+          ],
+          "id": "g7-writi-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Linking with and / but",
+        "ar": "الربط بـ and وbut"
+      },
+      "lesson": {
+        "en": "and = add a similar idea · but = add a different idea",
+        "ar": "and تضيف فكرة مشابهة، وbut تضيف فكرة مختلفة أو معاكسة.",
+        "example": "I like fish and I like rice. · I like fish but my brother doesn't.",
+        "more": "Use a comma before but in longer sentences."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write two sentences about helping at home.",
-          "minWords": 10,
-          "model": "I help my family at home. I tidy my room every day.",
-          "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "gap_fill",
+          "prompt": "I like apples ___ I don't like bananas.",
+          "hint": "الفكرة الثانية عكس الأولى.",
+          "explain": "Different ideas → but. Another example: The test was hard, but I finished it.",
+          "options": [
+            "and",
+            "but",
+            "so"
           ],
-          "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+          "answer": 1,
+          "optionHints": {
+            "and": "and للأفكار المتشابهة.",
+            "so": "so للنتيجة."
+          },
+          "id": "g7-writi-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Ali plays football ___ his sister plays basketball.",
+          "hint": "الفكرتان متشابهتان (كلاهما يمارس رياضة).",
+          "explain": "Similar ideas → and.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "It was sunny ___ warm.",
+            "explain": "Two similar ideas → and.",
+            "options": [
+              "because",
+              "but",
+              "and"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "but",
+            "and",
+            "because"
+          ],
+          "answer": 1,
+          "id": "g7-writi-s3-2"
         },
         {
           "type": "write",
-          "prompt": "Write two sentences about a healthy habit.",
-          "minWords": 10,
-          "model": "I drink water every day. I eat fruit after lunch.",
+          "prompt": "Join these ideas in ONE sentence with 'but': I like summer. Summer is very hot.",
+          "model": "I like summer, but it is very hot.",
           "checklist": [
-            "My writing answers the task.",
-            "I wrote two complete sentences.",
+            "I used 'but' to join the ideas.",
+            "My sentence is complete.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "I like summer, but …"
+          ],
+          "id": "g7-writi-s3-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write three sentences about your weekend. Use 'and' once and 'but' once.",
+          "model": "On Friday, I visited my grandparents and we had lunch. I wanted to go to the beach, but it was too windy. In the evening, I read a book.",
+          "checklist": [
+            "I used 'and' and 'but' correctly.",
+            "My sentences are about one topic.",
             "I used capital letters and full stops.",
             "I checked my spelling."
           ],
           "tips": [
-            "First, …",
-            "I also …",
-            "… because …"
-          ]
+            "On Friday, I … and …",
+            "I wanted to …, but …"
+          ],
+          "id": "g7-writi-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Giving reasons with because",
+        "ar": "التعليل بـ because"
+      },
+      "lesson": {
+        "en": "because + reason: I like reading because it is relaxing.",
+        "ar": "because تأتي قبل السبب، وتجعل كتابتك أقوى وأوضح.",
+        "example": "I go to bed early because I wake up at six.",
+        "more": "Not: Because it is relaxing. (half a sentence)"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is complete?",
+          "hint": "الجملة التي تبدأ بـ Because وحدها ناقصة.",
+          "explain": "A complete sentence needs the main idea + because + reason.",
+          "options": [
+            "I drink water because it keeps me healthy.",
+            "Because it keeps me healthy.",
+            "Water because healthy."
+          ],
+          "answer": 0,
+          "id": "g7-writi-s4-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I wear a hat in summer ___ the sun is strong.",
+          "hint": "الجزء الثاني يشرح السبب.",
+          "explain": "Reason → because. Another example: I stayed home because I was ill.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "We stayed indoors ___ it was very dusty.",
+            "explain": "Reason → because.",
+            "options": [
+              "because",
+              "but",
+              "or"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "but",
+            "because",
+            "and"
+          ],
+          "answer": 1,
+          "id": "g7-writi-s4-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Finish the sentence with a reason: 'I like my school because …'",
+          "model": "I like my school because my teachers are kind and helpful.",
+          "checklist": [
+            "My reason is clear.",
+            "My sentence is complete.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "I like my school because …"
+          ],
+          "id": "g7-writi-s4-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write three sentences about a healthy habit. Give at least one reason with because.",
+          "model": "I eat fruit every day. I choose fruit because it gives me energy. I also drink water because it keeps me cool.",
+          "checklist": [
+            "I named a healthy habit.",
+            "I used because to give a reason.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "I … every day.",
+            "… because …",
+            "I also …"
+          ],
+          "id": "g7-writi-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Ordering ideas: first, then, finally",
+        "ar": "ترتيب الأفكار"
+      },
+      "lesson": {
+        "en": "Sequence words organise writing: First, … Then, … After that, … Finally, …",
+        "ar": "كلمات التسلسل تنظّم الكتابة وتسهّل قراءتها.",
+        "example": "First, I wake up. Then, I pray. Finally, I go to school.",
+        "more": "Put a comma after First, Then, Finally."
+      },
       "items": [
         {
-          "type": "write",
-          "prompt": "Write three sentences about a good friend.",
-          "minWords": 15,
-          "model": "My friend is kind and helpful. We study together after school. We always share our books.",
-          "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
-            "I used capital letters and full stops.",
-            "I checked my spelling."
+          "type": "order",
+          "prompt": "Put the sentences in a logical order.",
+          "answer": [
+            "First, I wake up at six.",
+            "Then, I have breakfast.",
+            "After that, I take the bus.",
+            "Finally, I arrive at school."
           ],
-          "tips": [
-            "In my opinion, …",
-            "For example, …",
-            "Finally, …"
-          ]
+          "hint": "ابحث عن كلمات الترتيب في بداية كل جملة.",
+          "explain": "First → Then → After that → Finally.",
+          "layout": "lines",
+          "id": "g7-writi-s5-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "___, I put on my uniform. Then, I comb my hair.",
+          "hint": "هذه أول خطوة.",
+          "explain": "The first step → First.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which word starts the last step?",
+            "explain": "Last step → Finally.",
+            "options": [
+              "Then",
+              "Finally",
+              "First"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "First",
+            "In the end",
+            "Finally"
+          ],
+          "answer": 0,
+          "id": "g7-writi-s5-2"
         },
         {
           "type": "write",
-          "prompt": "Write three sentences about a school day.",
-          "minWords": 15,
-          "model": "I go to school early. I listen to my teachers. I enjoy reading with my friends.",
+          "prompt": "Write two sentences about what you do after school. Use 'First' and 'Then'.",
+          "model": "First, I have lunch with my family. Then, I do my homework.",
           "checklist": [
-            "My writing answers the task.",
-            "My sentences are linked (and, because, so, also).",
+            "I used First and Then.",
+            "The order is logical.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "First, …",
+            "Then, …"
+          ],
+          "id": "g7-writi-s5-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short paragraph (4 sentences) about your morning. Use First, Then, After that, Finally.",
+          "model": "First, I wake up at six. Then, I pray Fajr. After that, I have breakfast with my family. Finally, I walk to school.",
+          "checklist": [
+            "I used four sequence words.",
+            "My ideas are in a logical order.",
             "I used capital letters and full stops.",
             "I checked my spelling."
           ],
           "tips": [
-            "In my opinion, …",
-            "For example, …",
+            "First, …",
+            "Then, …",
+            "After that, …",
             "Finally, …"
-          ]
+          ],
+          "id": "g7-writi-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "A short note to a friend",
+        "ar": "رسالة قصيرة إلى صديق"
+      },
+      "lesson": {
+        "en": "A note: greeting (Hi…,) + message + ending (See you soon, …)",
+        "ar": "الرسالة القصيرة تبدأ بتحية، ثم الرسالة، ثم خاتمة.",
+        "example": "Hi Omar, Can you bring my book tomorrow? Thanks, Salem",
+        "more": "Use the friend's name, not your full personal details."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is the best greeting for a note to a friend?",
+          "hint": "صديق = أسلوب غير رسمي.",
+          "explain": "Friends → informal greeting: Hi + name. 'Dear Sir' is formal.",
+          "options": [
+            "Hi Huda,",
+            "To whom it may concern,",
+            "Dear Sir,"
+          ],
+          "answer": 0,
+          "id": "g7-writi-s6-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the note in order.",
+          "answer": [
+            "Hi Faisal,",
+            "The football match is at five on Friday.",
+            "Can you come with me?",
+            "See you soon, Ahmed"
+          ],
+          "hint": "تحية ← رسالة ← سؤال ← خاتمة.",
+          "explain": "Greeting → information → question → ending.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which is a friendly ending?",
+            "explain": "Friendly ending → See you soon.",
+            "options": [
+              "Dear Madam,",
+              "Yours faithfully,",
+              "See you soon,"
+            ],
+            "answer": 2
+          },
+          "id": "g7-writi-s6-2"
+        },
+        {
+          "type": "write",
+          "prompt": "Write ONE sentence inviting a friend to your house.",
+          "model": "Would you like to come to my house on Saturday?",
+          "checklist": [
+            "My invitation is clear.",
+            "I said when.",
+            "I used capital letters and full stops."
+          ],
+          "tips": [
+            "Would you like to …?",
+            "Can you come …?"
+          ],
+          "id": "g7-writi-s6-3"
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short note (3–4 sentences) to a friend about a school event. Include a greeting and an ending.",
+          "model": "Hi Mona, Our school has a book fair on Wednesday. You can buy and exchange books. Would you like to go with me? See you soon, Sara",
+          "checklist": [
+            "I wrote a greeting and an ending.",
+            "I said what, when and where.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "Hi …,",
+            "Our school has …",
+            "Would you like …?",
+            "See you soon,"
+          ],
+          "id": "g7-writi-s6-4"
         }
       ]
     }

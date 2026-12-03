@@ -3,10 +3,10 @@
   "grade": 7,
   "skill": "comprehension",
   "title": {
-    "en": "Reading Comprehension",
-    "ar": "الفهم القرائي"
+    "en": "Reading Detective",
+    "ar": "محقق القراءة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,139 +14,638 @@
       "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
     },
     {
-      "en": "Some answers use different words from the text. Think about the meaning.",
-      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+      "en": "A good detective shows evidence: which words in the text prove your answer?",
+      "ar": "المحقق الجيد يقدّم الدليل: ما الكلمات في النص التي تثبت إجابتك؟"
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
-      "passage": {
-        "text": "Hamad has a small garden. He waters the plants every morning."
+      "session": {
+        "en": "Finding details",
+        "ar": "العثور على التفاصيل"
+      },
+      "lesson": {
+        "en": "Question words point to details: Who → a person, Where → a place, When → a time.",
+        "ar": "كلمة السؤال تدلّك على نوع التفصيلة: Who لشخص، وWhere لمكان، وWhen لوقت.",
+        "example": "Hamad has a small garden. He waters the plants every morning.",
+        "more": "When does he water them? → every morning"
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "What does Hamad have?",
-          "options": [
-            "A garden",
-            "A shop",
-            "A bike"
-          ],
-          "answer": 0,
+          "hint": "ابحث عن has في الجملة الأولى.",
           "explain": "The text says: “Hamad has a small garden.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What does Hamad have?”"
-          }
+          "options": [
+            "a pet bird",
+            "a big farm",
+            "a small garden"
+          ],
+          "answer": 2,
+          "id": "g7-compr-s1-1"
         },
         {
           "type": "mcq",
           "prompt": "When does he water the plants?",
+          "hint": "When تسأل عن الوقت.",
+          "explain": "The text says: “He waters the plants every morning.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How often does Laila feed her cat?",
+            "explain": "twice a day = two times each day.",
+            "passage": {
+              "text": "Laila feeds her cat twice a day."
+            },
+            "options": [
+              "every hour",
+              "once a week",
+              "twice a day"
+            ],
+            "answer": 2
+          },
           "options": [
-            "At night",
-            "Every morning",
-            "On Fridays"
+            "every morning",
+            "on Fridays",
+            "every evening"
+          ],
+          "answer": 0,
+          "id": "g7-compr-s1-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does he grow?",
+          "hint": "ابحث عن grows.",
+          "explain": "The text says: “He grows tomatoes and mint.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where does the aunt grow lemons?",
+            "explain": "on her balcony = the place.",
+            "passage": {
+              "text": "My aunt grows lemons on her balcony."
+            },
+            "options": [
+              "at school",
+              "in a farm",
+              "on her balcony"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "roses",
+            "tomatoes and mint",
+            "dates and lemons"
           ],
           "answer": 1,
-          "explain": "The text says: “He waters the plants every morning.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “When does he water the plants?”"
-          }
+          "id": "g7-compr-s1-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Who helps Dana?",
+          "hint": "نص جديد: Who تسأل عن شخص.",
+          "explain": "The text says: “Her older brother helps her fix the wheel.”",
+          "passage": {
+            "text": "Dana's bicycle has a broken wheel. Her older brother helps her fix it on Saturday. Now she can ride to the park again."
+          },
+          "options": [
+            "her teacher",
+            "her older brother",
+            "her friend"
+          ],
+          "answer": 1,
+          "id": "g7-compr-s1-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Hamad has a small garden. He waters the plants every morning before school. He grows tomatoes and mint. His mother uses the mint to make tea."
+      }
     },
     {
-      "id": "level-2",
-      "level": 2,
+      "id": "start-2",
+      "level": 1,
       "title": {
-        "en": "Grow",
-        "ar": "تقدّم"
+        "en": "Start",
+        "ar": "انطلق"
       },
-      "passage": {
-        "text": "Sara finds a pencil in class. She gives it to her teacher because it is not hers."
+      "session": {
+        "en": "Proving with evidence",
+        "ar": "الإثبات بالدليل"
+      },
+      "lesson": {
+        "en": "Find the exact sentence that proves an answer.",
+        "ar": "حدّد الجملة التي تثبت الإجابة بالضبط.",
+        "example": "Sara is honest. → Evidence: She gives the pencil to the teacher because it is not hers.",
+        "more": "Evidence = words from the text, not your guess."
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "What does Sara find?",
-          "options": [
-            "A ruler",
-            "A book",
-            "A pencil"
-          ],
-          "answer": 2,
+          "hint": "ابحث عن finds.",
           "explain": "The text says: “Sara finds a pencil in class.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What does Sara find?”"
-          }
+          "options": [
+            "a phone",
+            "a pencil",
+            "a book"
+          ],
+          "answer": 1,
+          "id": "g7-compr-s2-1"
         },
         {
           "type": "mcq",
-          "prompt": "Why does she give it to her teacher?",
+          "prompt": "Which sentence proves that Sara is honest?",
+          "hint": "الدليل يُظهر تصرّفًا أمينًا.",
+          "explain": "Giving back something that is not hers shows honesty.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which words show Majid is helpful?",
+            "explain": "His action shows he is helpful.",
+            "passage": {
+              "text": "Majid saw an old man carrying heavy bags, so he carried them to his car."
+            },
+            "options": [
+              "an old man",
+              "he carried them to his car",
+              "heavy bags"
+            ],
+            "answer": 1
+          },
           "options": [
-            "It is broken",
-            "It is not hers",
-            "She needs a pen"
+            "She gives it to her teacher because it is not hers.",
+            "Sara finds a pencil in class.",
+            "The pencil is blue."
           ],
-          "answer": 1,
-          "explain": "The text says: “She gives it to her teacher because it is not hers.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Why does she give it to her teacher?”"
-          }
+          "answer": 0,
+          "id": "g7-compr-s2-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "The pencil belongs to Sara.",
+          "answer": false,
+          "hint": "ابحث عن عبارة it is not hers.",
+          "explain": "The text says: “it is not hers.” So the pencil does not belong to her.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Whose is the green bag?",
+            "explain": "The green one is mine.",
+            "passage": {
+              "text": "The red bag is Huda's. The green one is mine."
+            },
+            "options": [
+              "nobody's",
+              "Huda's",
+              "the speaker's"
+            ],
+            "answer": 2
+          },
+          "id": "g7-compr-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence proves that Nasser was kind?",
+          "hint": "نص جديد: أي تصرف يدل على اللطف؟",
+          "explain": "Giving his umbrella to someone else is a kind action.",
+          "passage": {
+            "text": "It started to rain after school. Nasser saw a younger boy without an umbrella. He gave his umbrella to the boy and walked home quickly."
+          },
+          "options": [
+            "He gave his umbrella to a younger boy.",
+            "He walked home quickly.",
+            "It started to rain after school."
+          ],
+          "answer": 0,
+          "id": "g7-compr-s2-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Sara finds a pencil in class. The pencil is blue. She gives it to her teacher because it is not hers. The teacher thanks her."
+      }
     },
     {
-      "id": "level-3",
+      "id": "grow-1",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "What is it mainly about?",
+        "ar": "عمّ يتحدث النص؟"
+      },
+      "lesson": {
+        "en": "The main idea is what the whole text is about. A good title matches the main idea.",
+        "ar": "الفكرة الرئيسة هي ما يتحدث عنه النص كله، والعنوان الجيد يعبّر عنها.",
+        "example": "Text about breakfast foods, times and why it's important → title: Why breakfast matters",
+        "more": "Don't choose a detail that is only in one sentence."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What is the text mainly about?",
+          "hint": "ما المكان الذي تتحدث عنه كل الجمل؟",
+          "explain": "Every sentence describes the library: quiet, books, rules. That's the main idea.",
+          "options": [
+            "the school library",
+            "a book about animals",
+            "Yusuf's lunch"
+          ],
+          "answer": 0,
+          "id": "g7-compr-s3-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the best title?",
+          "hint": "العنوان يجب أن يناسب النص كله.",
+          "explain": "The whole text is about visiting the library, so this title fits best.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What is the main idea?",
+            "explain": "All details explain how camels live in the desert.",
+            "passage": {
+              "text": "Camels can walk for days without water. They store fat in their humps. Their feet do not sink in sand."
+            },
+            "options": [
+              "Camels are well suited to the desert.",
+              "Sand is hot.",
+              "Camels have feet."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "My Favourite Food",
+            "Animals of the Desert",
+            "A Visit to the Library"
+          ],
+          "answer": 2,
+          "id": "g7-compr-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does Yusuf do before he leaves?",
+          "hint": "ابحث عن before he leaves.",
+          "explain": "The text says: “He returns the book before he leaves.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What does Mona do before sleeping?",
+            "explain": "before she sleeps → sets her alarm.",
+            "passage": {
+              "text": "Before she sleeps, Mona sets her alarm."
+            },
+            "options": [
+              "She sets her alarm.",
+              "She has dinner.",
+              "She reads."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "He buys a book.",
+            "He returns the book.",
+            "He talks loudly."
+          ],
+          "answer": 1,
+          "id": "g7-compr-s3-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What is the best title for this text?",
+          "hint": "نص جديد: ما الفكرة التي تجمع الجمل؟",
+          "explain": "All sentences are about collecting rubbish and protecting the beach.",
+          "passage": {
+            "text": "Last Saturday, Grade 7 students went to the beach with bags and gloves. They collected plastic bottles and cans. Their teacher said, “A clean beach is safe for people and sea animals.”"
+          },
+          "options": [
+            "Fish in the Sea",
+            "Keeping Our Beach Clean",
+            "A Hot Day"
+          ],
+          "answer": 1,
+          "id": "g7-compr-s3-4"
+        }
+      ],
+      "passage": {
+        "text": "The library is quiet. Yusuf chooses a book about animals and sits down to read. Students must not eat or talk loudly there. He returns the book before he leaves."
+      }
+    },
+    {
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Putting events in order",
+        "ar": "ترتيب الأحداث"
+      },
+      "lesson": {
+        "en": "Use time words to order events: first, then, after, later, finally.",
+        "ar": "استعن بكلمات الزمن لترتيب الأحداث.",
+        "example": "After lunch, they visited the fort.",
+        "more": "after lunch = lunch happened first"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What did the family do first?",
+          "hint": "ابحث عن أول حدث في النص.",
+          "explain": "The text starts: “First, the family had breakfast at home.”",
+          "options": [
+            "They had lunch.",
+            "They visited the fort.",
+            "They had breakfast at home."
+          ],
+          "answer": 2,
+          "id": "g7-compr-s4-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the events in order.",
+          "answer": [
+            "had breakfast at home",
+            "drove to Al Zubarah Fort",
+            "ate lunch under a tree",
+            "drove home before sunset"
+          ],
+          "hint": "تابع كلمات الزمن في النص.",
+          "explain": "breakfast → drive to the fort → lunch → home before sunset.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What happened first?",
+            "explain": "After the match = the match was first.",
+            "passage": {
+              "text": "After the match, we bought ice cream. Then we went home."
+            },
+            "options": [
+              "the match",
+              "going home",
+              "buying ice cream"
+            ],
+            "answer": 0
+          },
+          "id": "g7-compr-s4-2"
+        },
+        {
+          "type": "true_false",
+          "prompt": "They went home after sunset.",
+          "answer": false,
+          "hint": "انتبه: before أم after؟",
+          "explain": "The text says: “They drove home before sunset.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which came first?",
+            "explain": "and then = the second action.",
+            "passage": {
+              "text": "We prayed Maghrib and then had dinner."
+            },
+            "options": [
+              "praying Maghrib",
+              "dinner",
+              "both together"
+            ],
+            "answer": 0
+          },
+          "id": "g7-compr-s4-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put Aisha's afternoon in order.",
+          "answer": [
+            "finished her homework",
+            "helped her mother cook",
+            "had dinner with her family",
+            "read for twenty minutes"
+          ],
+          "hint": "نص جديد.",
+          "explain": "homework → helping cook → dinner → reading.",
+          "layout": "lines",
+          "passage": {
+            "text": "Aisha finished her homework at four. Then she helped her mother cook. Later, the family had dinner together. Before bed, Aisha read for twenty minutes."
+          },
+          "id": "g7-compr-s4-4"
+        }
+      ],
+      "passage": {
+        "text": "First, the family had breakfast at home. Then they drove to Al Zubarah Fort. They ate lunch under a tree. They drove home before sunset."
+      }
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
-      "passage": {
-        "text": "The library is quiet. Yusuf chooses a book about animals and sits down to read. He returns the book before he leaves."
+      "session": {
+        "en": "Cause and effect",
+        "ar": "السبب والنتيجة"
+      },
+      "lesson": {
+        "en": "because → the cause · so → the effect (result)",
+        "ar": "because يأتي بعدها السبب، وso تأتي بعدها النتيجة.",
+        "example": "It rained, so the match was cancelled.",
+        "more": "Cause: it rained → Effect: the match was cancelled"
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Where is Yusuf?",
+          "prompt": "Why was Ahmed late?",
+          "hint": "ابحث عن because.",
+          "explain": "The text says: “Ahmed was late because the bus broke down.”",
           "options": [
-            "At a library",
-            "At a market",
-            "At a park"
+            "because he woke up late",
+            "because it rained",
+            "because the bus broke down"
           ],
-          "answer": 0,
-          "explain": "The text says: “The library is quiet. Yusuf chooses a book about animals and sits down to read.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “Where is Yusuf?”"
-          }
+          "answer": 2,
+          "id": "g7-compr-s5-1"
         },
         {
           "type": "mcq",
-          "prompt": "What does Yusuf do before leaving?",
+          "prompt": "What happened because Ahmed was late?",
+          "hint": "ابحث عن so.",
+          "explain": "The text says: “He was late, so he missed the first lesson.” This is the effect.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What was the effect of the road closure?",
+            "explain": "so → the effect.",
+            "passage": {
+              "text": "The road was closed, so we took a different way."
+            },
+            "options": [
+              "They took a different way.",
+              "The road was closed.",
+              "They stayed at home."
+            ],
+            "answer": 0
+          },
           "options": [
-            "Buys a book",
-            "Returns the book",
-            "Feeds animals"
+            "He lost his bag.",
+            "He walked home.",
+            "He missed the first lesson."
+          ],
+          "answer": 2,
+          "id": "g7-compr-s5-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "What did Ahmed do next time?",
+          "hint": "ابحث عن next time.",
+          "explain": "The text says: “The next day, he left home earlier.”",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why did Reem share a sandwich?",
+            "explain": "Cause = she forgot her lunch.",
+            "passage": {
+              "text": "Reem forgot her lunch, so she shared her friend's sandwich."
+            },
+            "options": [
+              "She forgot her lunch.",
+              "She bought one.",
+              "She was not hungry."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "He left home earlier.",
+            "He stayed at home.",
+            "He took a taxi."
+          ],
+          "answer": 0,
+          "id": "g7-compr-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why did the plants die?",
+          "hint": "نص جديد: ابحث عن السبب.",
+          "explain": "The text says: “Nobody watered them during the holiday, so they died.”",
+          "passage": {
+            "text": "Our class had beautiful plants by the window. Nobody watered them during the holiday, so they died. Now we have a watering timetable."
+          },
+          "options": [
+            "It was too cold.",
+            "The cat ate them.",
+            "Nobody watered them during the holiday."
+          ],
+          "answer": 2,
+          "id": "g7-compr-s5-4"
+        }
+      ],
+      "passage": {
+        "text": "Ahmed was late because the bus broke down. He was late, so he missed the first lesson. The next day, he left home earlier."
+      }
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Reading between the lines",
+        "ar": "القراءة بين السطور"
+      },
+      "lesson": {
+        "en": "Sometimes the text doesn't say a feeling. Use clues to infer it.",
+        "ar": "أحيانًا لا يذكر النص المشاعر مباشرة؛ استنتجها من الدلائل.",
+        "example": "Fatma smiled and jumped up and down. → She was happy.",
+        "more": "Clues: actions, faces, words."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "How did Saad feel when he saw his result?",
+          "hint": "ماذا فعل عندما رأى النتيجة؟",
+          "explain": "Clues: he smiled and ran to tell his father. These actions show he was proud.",
+          "options": [
+            "bored",
+            "proud",
+            "sad"
           ],
           "answer": 1,
-          "explain": "The text says: “He returns the book before he leaves.”",
-          "feedback": {
-            "correct": "Well done — you found the key information.",
-            "wrong": "Look at the text again and find the words that answer: “What does Yusuf do before leaving?”"
-          }
+          "id": "g7-compr-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which clue shows how Saad felt?",
+          "hint": "اختر التصرف الذي يكشف الشعور.",
+          "explain": "Running to share the news shows happiness and pride.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "How did Mona probably feel?",
+            "explain": "Looking down and red cheeks → embarrassed.",
+            "passage": {
+              "text": "Mona looked at the floor and said nothing. Her cheeks turned red."
+            },
+            "options": [
+              "angry",
+              "excited",
+              "embarrassed"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "It was Thursday.",
+            "He ran to tell his father.",
+            "He opened his report."
+          ],
+          "answer": 1,
+          "id": "g7-compr-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why did Saad's father say, 'Your hard work paid off'?",
+          "hint": "معنى paid off: أعطى نتيجة.",
+          "explain": "'Paid off' means the effort brought success. Saad studied every evening.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Why did Ali win?",
+            "explain": "Practice → success.",
+            "passage": {
+              "text": "Ali practised every day, and he finally won the race."
+            },
+            "options": [
+              "He practised every day.",
+              "He was lucky.",
+              "He was tall."
+            ],
+            "answer": 0
+          },
+          "options": [
+            "Saad bought something.",
+            "Saad was lazy.",
+            "Saad studied hard and did well."
+          ],
+          "answer": 2,
+          "id": "g7-compr-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where is Khalid probably?",
+          "hint": "نص جديد: استنتج المكان من الكلمات.",
+          "explain": "Clues: nurse, waiting room, the doctor will see you → a hospital or clinic.",
+          "passage": {
+            "text": "Khalid sat in the waiting room with his father. A nurse called his name and said, “The doctor will see you now.”"
+          },
+          "options": [
+            "at a hospital",
+            "at a stadium",
+            "at a restaurant"
+          ],
+          "answer": 0,
+          "id": "g7-compr-s6-4"
         }
-      ]
+      ],
+      "passage": {
+        "text": "Saad opened his report on Thursday. He smiled and ran to tell his father. He had studied every evening. His father hugged him and said, “Your hard work paid off.”"
+      }
     }
   ]
 }

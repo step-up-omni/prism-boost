@@ -3,139 +3,691 @@
   "grade": 7,
   "skill": "grammar",
   "title": {
-    "en": "Grammar",
-    "ar": "القواعد"
+    "en": "Grammar Lab",
+    "ar": "مختبر القواعد"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
-      "en": "I am · he / she / it is · we / you / they are",
-      "ar": "am مع I، و is مع المفرد، و are مع الجمع."
+      "en": "Look at the subject and the time words before you choose.",
+      "ar": "انظر إلى الفاعل وكلمات الزمن قبل أن تختار."
     },
     {
-      "en": "Present simple: he / she / it + verb + s (He plays). I / we / they + verb (They play).",
-      "ar": "المضارع البسيط: نضيف s للفعل مع he/she/it."
+      "en": "Discover the rule from examples, then use it in a new sentence.",
+      "ar": "اكتشف القاعدة من الأمثلة، ثم استخدمها في جملة جديدة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Using am, is and are",
+        "ar": "استخدام am وis وare"
+      },
+      "lesson": {
+        "en": "I am · he / she / it is · we / you / they are",
+        "ar": "نستخدم am مع I، وis مع المفرد (he/she/it)، وare مع الجمع ومع you.",
+        "example": "I am ready. Salma is in Grade 7. We are classmates.",
+        "more": "Two names = they: Ali and Omar are brothers."
+      },
       "items": [
         {
           "type": "gap_fill",
-          "prompt": "I ___ a student.",
-          "options": [
-            "am",
-            "is",
-            "are"
-          ],
-          "answer": 0,
-          "explain": "We use am with I. → I am a student.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
-        },
-        {
-          "type": "gap_fill",
-          "prompt": "She ___ my sister.",
+          "prompt": "I ___ a student in Grade 7.",
+          "hint": "انظر إلى الفاعل: I دائمًا تأتي معها am.",
+          "explain": "With I we always use am. Another example: I am happy today.",
           "options": [
             "are",
             "am",
             "is"
           ],
-          "answer": 2,
-          "explain": "We use is with he, she and it. → She is my sister.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
-        }
-      ]
-    },
-    {
-      "id": "level-2",
-      "level": 2,
-      "title": {
-        "en": "Grow",
-        "ar": "تقدّم"
-      },
-      "items": [
-        {
-          "type": "gap_fill",
-          "prompt": "He ___ football on Fridays.",
-          "options": [
-            "play",
-            "plays",
-            "playing"
-          ],
           "answer": 1,
-          "explain": "Present simple with he: add -s (plays). → He plays football on Fridays.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "is": "is للمفرد الغائب مثل he وshe.",
+            "are": "are للجمع ومع you."
+          },
+          "id": "g7-gramm-s1-1"
         },
         {
           "type": "gap_fill",
-          "prompt": "They ___ English every day.",
+          "prompt": "My brother ___ twelve years old.",
+          "hint": "My brother شخص واحد، أي he.",
+          "explain": "My brother = he, so we use is. Another example: My aunt is a teacher.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "My grandmother ___ at home.",
+            "explain": "My grandmother = she → is.",
+            "options": [
+              "is",
+              "am",
+              "are"
+            ],
+            "answer": 0
+          },
           "options": [
-            "study",
-            "studies",
-            "studying"
+            "am",
+            "are",
+            "is"
           ],
-          "answer": 0,
-          "explain": "Present simple with they: no -s (study). → They study English every day.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
-        }
-      ]
-    },
-    {
-      "id": "level-3",
-      "level": 3,
-      "title": {
-        "en": "Rise",
-        "ar": "ارتقِ"
-      },
-      "items": [
+          "answer": 2,
+          "optionHints": {
+            "are": "are للجمع، والأخ هنا شخص واحد.",
+            "am": "am تأتي مع I فقط."
+          },
+          "id": "g7-gramm-s1-2"
+        },
         {
           "type": "gap_fill",
-          "prompt": "There ___ two books on the desk.",
+          "prompt": "Hessa and Noor ___ in the library.",
+          "hint": "اسمان معًا = they، والجمع يأخذ are.",
+          "explain": "Two people = they, so we use are. Another example: The boys are in the playground.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The books ___ on the shelf.",
+            "explain": "The books = they (plural) → are.",
+            "options": [
+              "is",
+              "am",
+              "are"
+            ],
+            "answer": 2
+          },
           "options": [
             "is",
             "are",
             "am"
           ],
           "answer": 1,
-          "explain": "There are + plural noun (two books). → There are two books on the desk.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "optionHints": {
+            "is": "is لشخص واحد فقط.",
+            "am": "am تأتي مع I فقط."
+          },
+          "id": "g7-gramm-s1-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "Our",
+            "teacher",
+            "are",
+            "very",
+            "kind."
+          ],
+          "answer": 2,
+          "fix": "is",
+          "hint": "Our teacher شخص واحد، فما الفعل المناسب؟",
+          "explain": "Our teacher = she or he (one person), so: Our teacher is very kind.",
+          "id": "g7-gramm-s1-4"
+        }
+      ]
+    },
+    {
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Using have and has",
+        "ar": "استخدام have وhas"
+      },
+      "lesson": {
+        "en": "I / you / we / they have · he / she / it has",
+        "ar": "نستخدم has مع المفرد الغائب (he/she/it)، وhave مع بقية الضمائر.",
+        "example": "I have a blue pen. Yousef has a new bag.",
+        "more": "A school has a library. Students have lessons."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "She ___ two sisters.",
+          "hint": "مع she نستخدم has وليس have.",
+          "explain": "He, she and it take has. Another example: He has a bicycle.",
+          "options": [
+            "have",
+            "is",
+            "has"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "have": "have مع I وyou وwe وthey.",
+            "is": "is لا تدل على الملكية هنا."
+          },
+          "id": "g7-gramm-s2-1"
         },
         {
           "type": "gap_fill",
-          "prompt": "We ___ not waste water.",
+          "prompt": "We ___ English on Sunday.",
+          "hint": "We ضمير جمع، فما الفعل المناسب له؟",
+          "explain": "We, you and they take have. Another example: They have a test today.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "My friends ___ a football.",
+            "explain": "My friends = they → have.",
+            "options": [
+              "have",
+              "has",
+              "is"
+            ],
+            "answer": 0
+          },
           "options": [
-            "does",
+            "have",
+            "are",
+            "has"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "has": "has مع he وshe وit فقط.",
+            "are": "نقول have English أي لدينا حصة إنجليزي."
+          },
+          "id": "g7-gramm-s2-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Which subjects take have and which take has?",
+          "categories": [
+            "have",
+            "has"
+          ],
+          "items": [
+            [
+              "I",
+              0
+            ],
+            [
+              "The cat",
+              1
+            ],
+            [
+              "Fatima and I",
+              0
+            ],
+            [
+              "My uncle",
+              1
+            ]
+          ],
+          "hint": "Fatima and I تعني we، وThe cat تعني it، وMy uncle تعني he.",
+          "explain": "I / Fatima and I (= we) → have. The cat (= it) / My uncle (= he) → has.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The classroom ___ big windows.",
+            "explain": "The classroom = it → has.",
+            "options": [
+              "have",
+              "has",
+              "are"
+            ],
+            "answer": 1
+          },
+          "id": "g7-gramm-s2-3"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "My",
+            "father",
+            "have",
+            "a",
+            "small",
+            "car."
+          ],
+          "answer": 2,
+          "fix": "has",
+          "hint": "My father = he. أي فعل يأتي مع he؟",
+          "explain": "My father = he, so: My father has a small car.",
+          "id": "g7-gramm-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Present simple: he / she adds -s",
+        "ar": "المضارع البسيط: إضافة s مع he وshe"
+      },
+      "lesson": {
+        "en": "He / She / It + verb + s: She reads. · I / We / They + verb: We read.",
+        "ar": "في المضارع البسيط نضيف s أو es للفعل مع he وshe وit فقط.",
+        "example": "Ahmed walks to school. My parents work in Doha.",
+        "more": "Verbs ending in -ch, -sh, -o add -es: watch → watches, go → goes."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "He ___ football on Fridays.",
+          "hint": "الفاعل he، فماذا نضيف إلى الفعل؟",
+          "explain": "With he we add -s: plays. Another example: She swims on Mondays.",
+          "options": [
+            "play",
+            "playing",
+            "plays"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "play": "play بدون s تأتي مع I وwe وthey.",
+            "playing": "playing تحتاج am/is/are قبلها."
+          },
+          "id": "g7-gramm-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "My sister ___ her homework after lunch.",
+          "hint": "do مع she تصبح does (نضيف es).",
+          "explain": "Do → does with he / she / it. Another example: He goes to bed at nine.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Omar ___ TV in the evening.",
+            "explain": "Watch ends in -ch, so we add -es: watches.",
+            "options": [
+              "watch",
+              "watchs",
+              "watches"
+            ],
+            "answer": 2
+          },
+          "options": [
             "do",
-            "is"
+            "doing",
+            "does"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "do": "do تأتي مع I وyou وwe وthey.",
+            "doing": "doing تحتاج is قبلها."
+          },
+          "id": "g7-gramm-s3-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "They ___ English every day.",
+          "hint": "They جمع، فهل نضيف s؟",
+          "explain": "With they we use the base verb with no -s. Another example: We help our parents.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "My cousins ___ in Al Khor.",
+            "explain": "My cousins = they → live (no -s).",
+            "options": [
+              "live",
+              "lives",
+              "living"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "studying",
+            "studies",
+            "study"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "studies": "studies للمفرد الغائب فقط.",
+            "studying": "studying تحتاج are قبلها."
+          },
+          "id": "g7-gramm-s3-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order.",
+          "answer": [
+            "My",
+            "uncle",
+            "drives",
+            "to",
+            "work",
+            "every",
+            "morning."
+          ],
+          "hint": "ابدأ بالفاعل ثم الفعل، وضع كلمات الوقت في النهاية.",
+          "explain": "Subject + verb + place + time: My uncle drives to work every morning.",
+          "id": "g7-gramm-s3-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Questions and negatives with do / does",
+        "ar": "السؤال والنفي مع do وdoes"
+      },
+      "lesson": {
+        "en": "Negative: I don't like… / She doesn't like… · Question: Do you…? / Does he…?",
+        "ar": "نستخدم doesn't وdoes مع he/she/it، ويعود الفعل بعدهما إلى أصله دون s.",
+        "example": "She doesn't eat fish. Does he walk to school?",
+        "more": "After does / doesn't, no -s: Does she play? (not plays)"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "___ you like reading?",
+          "hint": "الفاعل you، فأي فعل مساعد نستخدم؟",
+          "explain": "We use Do with I, you, we and they. Another example: Do they live near the school?",
+          "options": [
+            "Do",
+            "Does",
+            "Are"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "Does": "Does مع he وshe وit.",
+            "Are": "Are لا تأتي مع فعل مثل like في المضارع البسيط."
+          },
+          "id": "g7-gramm-s4-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Salem ___ drink coffee.",
+          "hint": "Salem = he، فأي صيغة نفي تناسبه؟",
+          "explain": "He / she / it + doesn't + base verb. Another example: My brother doesn't like noise.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "My mother ___ work on Fridays.",
+            "explain": "My mother = she → doesn't work.",
+            "options": [
+              "don't",
+              "isn't",
+              "doesn't"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "isn't",
+            "don't",
+            "doesn't"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "don't": "don't تأتي مع I وyou وwe وthey.",
+            "isn't": "isn't لا تنفي فعلًا مثل drink."
+          },
+          "id": "g7-gramm-s4-2"
+        },
+        {
+          "type": "spot",
+          "prompt": "Tap the wrong word.",
+          "tokens": [
+            "Does",
+            "she",
+            "plays",
+            "the",
+            "piano?"
+          ],
+          "answer": 2,
+          "fix": "play",
+          "hint": "بعد does يعود الفعل إلى أصله.",
+          "explain": "After does the verb has no -s: Does she play the piano?",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the correct question.",
+            "explain": "Does + he + base verb: Does he speak French?",
+            "options": [
+              "Does he speak French?",
+              "Does he speaks French?",
+              "Do he speak French?"
+            ],
+            "answer": 0
+          },
+          "id": "g7-gramm-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct sentence.",
+          "hint": "We جمع، ثم انتبه إلى الفعل بعد don't.",
+          "explain": "We + don't + base verb: We don't have a test today.",
+          "options": [
+            "We doesn't have a test today.",
+            "We don't have a test today.",
+            "We don't has a test today."
           ],
           "answer": 1,
-          "explain": "Negative present simple with we: do not + verb. → We do not waste water.",
-          "feedback": {
-            "correct": "Correct!",
-            "wrong": "Look at the subject and the time words, then try again."
-          }
+          "id": "g7-gramm-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "There is / There are, a / an",
+        "ar": "There is وThere are وأداتا a وan"
+      },
+      "lesson": {
+        "en": "There is + one thing · There are + two or more things · a + consonant sound, an + vowel sound",
+        "ar": "نستخدم There is للمفرد وThere are للجمع، ونستخدم an قبل الكلمة التي تبدأ بصوت متحرك.",
+        "example": "There is a mosque near my house. There are three parks in our area.",
+        "more": "an apple, an hour (silent h) · a uniform (sounds like 'you')"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "There ___ a whiteboard in our classroom.",
+          "hint": "a whiteboard شيء واحد.",
+          "explain": "One thing → There is. Another example: There is a clock on the wall.",
+          "options": [
+            "are",
+            "am",
+            "is"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "are": "are للجمع.",
+            "am": "am تأتي مع I فقط."
+          },
+          "id": "g7-gramm-s5-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "There ___ twenty desks in the room.",
+          "hint": "twenty desks جمع.",
+          "explain": "More than one → There are. Another example: There are four windows.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "There ___ two doors in the hall.",
+            "explain": "Two doors = plural → There are.",
+            "options": [
+              "are",
+              "is",
+              "am"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "are",
+            "am",
+            "is"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "is": "is لشيء واحد.",
+            "am": "am لا تأتي مع there."
+          },
+          "id": "g7-gramm-s5-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I eat ___ orange every morning.",
+          "hint": "orange تبدأ بصوت متحرك (o).",
+          "explain": "Use an before a vowel sound: an orange, an egg. Use a before a consonant sound: a banana.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "She has ___ umbrella.",
+            "explain": "Umbrella starts with a vowel sound → an umbrella.",
+            "options": [
+              "an",
+              "a",
+              "two"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "a",
+            "the two",
+            "an"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "a": "a قبل الصوت الساكن مثل a banana.",
+            "the two": "orange هنا مفردة."
+          },
+          "id": "g7-gramm-s5-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Which needs There is and which needs There are?",
+          "categories": [
+            "There is …",
+            "There are …"
+          ],
+          "items": [
+            [
+              "a bus stop near the school",
+              0
+            ],
+            [
+              "many shops in the souq",
+              1
+            ],
+            [
+              "an old fort in the town",
+              0
+            ],
+            [
+              "two libraries in our area",
+              1
+            ]
+          ],
+          "hint": "عُدّ الأشياء: واحد أم أكثر؟",
+          "explain": "One thing → There is (a bus stop, an old fort). Two or more → There are (many shops, two libraries).",
+          "id": "g7-gramm-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Present continuous: happening now",
+        "ar": "المضارع المستمر: ما يحدث الآن"
+      },
+      "lesson": {
+        "en": "am / is / are + verb-ing for actions happening now",
+        "ar": "نستخدم المضارع المستمر لما يحدث في لحظة الكلام: am/is/are + الفعل مع ing.",
+        "example": "Look! Khalid is running. We are reading now.",
+        "more": "Spelling: write → writing, swim → swimming."
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "Listen! The baby ___.",
+          "hint": "كلمة Listen! تدل على أن الحدث يقع الآن.",
+          "explain": "Now → am / is / are + -ing. Another example: Look! It is raining.",
+          "options": [
+            "crying",
+            "cries",
+            "is crying"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "cries": "cries للعادة المتكررة وليس الآن.",
+            "crying": "ينقصها is قبل crying."
+          },
+          "id": "g7-gramm-s6-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "We ___ for the bus at the moment.",
+          "hint": "at the moment = الآن، والفاعل we.",
+          "explain": "We + are + -ing: We are waiting. Another example: They are playing outside.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Right now, my parents ___ dinner.",
+            "explain": "Right now + they → are cooking.",
+            "options": [
+              "are cooking",
+              "cooks",
+              "cooking"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "are waiting",
+            "waiting",
+            "wait"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "waiting": "ينقصها are.",
+            "wait": "wait بلا ing لا تدل على أن الحدث يحدث الآن."
+          },
+          "id": "g7-gramm-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence describes an action happening NOW?",
+          "hint": "ابحث عن am/is/are + ing.",
+          "explain": "is writing = happening now. writes every day = a habit. wrote yesterday = past.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which sentence is about now?",
+            "explain": "am drawing = happening now.",
+            "options": [
+              "I drew a map last week.",
+              "I am drawing a map.",
+              "I draw maps on Sundays."
+            ],
+            "answer": 1
+          },
+          "options": [
+            "Mona is writing an email.",
+            "Mona writes emails every day.",
+            "Mona wrote an email yesterday."
+          ],
+          "answer": 0,
+          "id": "g7-gramm-s6-3"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the words in order.",
+          "answer": [
+            "The",
+            "students",
+            "are",
+            "cleaning",
+            "the",
+            "beach",
+            "now."
+          ],
+          "hint": "الفاعل ثم are ثم الفعل مع ing.",
+          "explain": "Subject + are + verb-ing + object + time: The students are cleaning the beach now.",
+          "id": "g7-gramm-s6-4"
         }
       ]
     }

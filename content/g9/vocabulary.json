@@ -3,10 +3,10 @@
   "grade": 9,
   "skill": "vocabulary",
   "title": {
-    "en": "Vocabulary",
-    "ar": "المفردات"
+    "en": "Word Builder",
+    "ar": "بنّاء الكلمات"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -20,131 +20,670 @@
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Prefixes: un-, dis-, re-, mis-",
+        "ar": "البادئات"
+      },
+      "lesson": {
+        "en": "un- / dis- = not · re- = again · mis- = wrongly",
+        "ar": "البادئة تغيّر معنى الكلمة: un وdis للنفي، وre للتكرار، وmis للخطأ.",
+        "example": "unhappy = not happy · redo = do again · misunderstand = understand wrongly",
+        "more": "dis-: agree → disagree, honest → dishonest"
+      },
       "items": [
         {
           "type": "match",
           "prompt": "Match each word with its meaning.",
           "pairs": [
             [
-              "benefit",
-              "advantage"
+              "rewrite",
+              "write again"
             ],
             [
-              "challenge",
-              "difficult task"
+              "unfair",
+              "not fair"
             ],
             [
-              "improve",
-              "make better"
+              "misread",
+              "read wrongly"
             ]
-          ]
+          ],
+          "hint": "ركّز على البادئة في بداية كل كلمة.",
+          "explain": "re- = again, un- = not, mis- = wrongly.",
+          "id": "g9-vocab-s1-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I ___ with your idea; I think there is a better way.",
+          "hint": "agree تأخذ البادئة dis للنفي.",
+          "explain": "agree → disagree. Another example: like → dislike.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "It is ___ to take someone's money without asking.",
+            "explain": "honest → dishonest.",
+            "options": [
+              "unhonest",
+              "dishonest",
+              "rehonest"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "unagree",
+            "reagree",
+            "disagree"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "unagree": "لا توجد كلمة unagree.",
+            "reagree": "لا توجد كلمة reagree بهذا المعنى."
+          },
+          "id": "g9-vocab-s1-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "The instructions were unclear, so many students ___ the question.",
+          "hint": "فهموا السؤال بشكل خاطئ.",
+          "explain": "mis- = wrongly: misunderstand, mispronounce, misspell.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Check your work. You ___ that word.",
+            "explain": "Spelt wrongly → misspelt.",
+            "options": [
+              "disspelt",
+              "misspelt",
+              "unspelt"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "reunderstood",
+            "misunderstood",
+            "disunderstood"
+          ],
+          "answer": 1,
+          "id": "g9-vocab-s1-3"
         },
         {
           "type": "mcq",
-          "prompt": "Learning a new skill can be a ___.",
+          "prompt": "The phone stopped working, so I had to ___ it.",
+          "hint": "تشغيله مرة أخرى.",
+          "explain": "re- = again: restart, rebuild, reuse.",
           "options": [
-            "challenge",
-            "bottle",
-            "window"
+            "misstart",
+            "restart",
+            "unstart"
           ],
-          "answer": 0,
-          "explain": "Learning a new skill can be a challenge. (challenge = a difficult task)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "answer": 1,
+          "id": "g9-vocab-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Suffixes: -ful, -less, -ment, -tion",
+        "ar": "اللواحق"
+      },
+      "lesson": {
+        "en": "-ful = full of · -less = without · -ment / -tion make nouns",
+        "ar": "اللاحقة تغيّر نوع الكلمة أو معناها: ful تعني مليء بـ، وless تعني بدون.",
+        "example": "careful ↔ careless · improve → improvement · educate → education",
+        "more": "hopeful = full of hope · hopeless = without hope"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "A smartphone without power is ___.",
+          "hint": "بدون فائدة.",
+          "explain": "-less = without: useless, careless, endless.",
+          "options": [
+            "useless",
+            "usement",
+            "useful"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "useful": "useful تعني مفيد، وهذا عكس المقصود.",
+            "usement": "لا توجد كلمة usement."
+          },
+          "id": "g9-vocab-s2-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "There has been a big ___ in your handwriting.",
+          "hint": "بعد a big نحتاج اسمًا.",
+          "explain": "improve (verb) → improvement (noun).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Good ___ helps a country grow.",
+            "explain": "Noun from educate → education.",
+            "options": [
+              "educateful",
+              "educate",
+              "education"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "improve",
+            "improvation",
+            "improvement"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "improve": "improve فعل.",
+            "improvation": "لا توجد كلمة improvation."
+          },
+          "id": "g9-vocab-s2-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "-ful or -less?",
+          "categories": [
+            "-ful (full of)",
+            "-less (without)"
+          ],
+          "items": [
+            [
+              "a ___ person who never stops helping (help)",
+              0
+            ],
+            [
+              "a ___ night with no clouds (cloud)",
+              1
+            ],
+            [
+              "a ___ driver who causes accidents (care)",
+              1
+            ],
+            [
+              "a ___ tip that saves time (use)",
+              0
+            ]
+          ],
+          "hint": "هل المعنى مليء بالشيء أم من دونه؟",
+          "explain": "helpful, useful (full of) · cloudless, careless (without).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "He made many ___ mistakes because he rushed.",
+            "explain": "Rushing → without care → careless.",
+            "options": [
+              "careful",
+              "caring",
+              "careless"
+            ],
+            "answer": 2
+          },
+          "id": "g9-vocab-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the correct noun: 'The ___ of the new library was on Sunday.'",
+          "hint": "نحتاج اسمًا يدل على الحدث.",
+          "explain": "opening = the event when something opens. opener = a tool.",
+          "options": [
+            "opening",
+            "open",
+            "opener"
+          ],
+          "answer": 0,
+          "id": "g9-vocab-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Choosing the precise word",
+        "ar": "اختيار الكلمة الدقيقة"
+      },
+      "lesson": {
+        "en": "Many words are similar but not the same: look, watch, see · say, tell, speak.",
+        "ar": "كلمات متقاربة المعنى ولكل منها استخدام دقيق.",
+        "example": "I watched a match. (for a time) · I saw a falcon. (noticed with my eyes)",
+        "more": "say something · tell someone something · speak a language"
+      },
       "items": [
         {
-          "type": "match",
-          "prompt": "Match each word with its meaning.",
-          "pairs": [
-            [
-              "responsible",
-              "acting with care"
+          "type": "gap_fill",
+          "prompt": "Can you ___ me the way to the station?",
+          "hint": "بعد الفعل يأتي شخص (me).",
+          "explain": "tell + person: tell me, tell her. say + words: say hello. speak + language: speak Arabic.",
+          "options": [
+            "say",
+            "tell",
+            "speak"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "say": "say لا يأتي بعدها شخص مباشرة.",
+            "speak": "speak تأتي مع اللغة أو to someone."
+          },
+          "id": "g9-vocab-s3-1"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "We ___ the match on TV for two hours.",
+          "hint": "مشاهدة شيء يتحرك مدة من الزمن.",
+          "explain": "watch = look at something for a period of time (a match, a film).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Look! Did you ___ that shooting star?",
+            "explain": "A quick moment → see.",
+            "options": [
+              "watch",
+              "see",
+              "tell"
             ],
-            [
-              "efficient",
-              "working well without waste"
-            ],
-            [
-              "accurate",
-              "correct and exact"
-            ]
-          ]
+            "answer": 1
+          },
+          "options": [
+            "watched",
+            "looked",
+            "saw"
+          ],
+          "answer": 0,
+          "optionHints": {
+            "saw": "saw تدل على رؤية سريعة.",
+            "looked": "looked تحتاج at بعدها."
+          },
+          "id": "g9-vocab-s3-2"
         },
         {
           "type": "mcq",
-          "prompt": "An ___ method saves time.",
+          "prompt": "Choose the precise word: 'The new road made the journey ___: it now takes 20 minutes instead of 40.'",
+          "hint": "الجملة الثانية تذكر الوقت: 20 دقيقة بدلًا من 40.",
+          "explain": "shorter = takes less time. The detail '20 minutes instead of 40' tells us exactly what changed.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the most precise word: 'The medicine ___ his pain.'",
+            "explain": "reduced = made less — exact meaning.",
+            "options": [
+              "made",
+              "reduced",
+              "did"
+            ],
+            "answer": 1
+          },
           "options": [
-            "empty",
-            "efficient",
-            "ancient"
+            "shorter",
+            "louder",
+            "heavier"
           ],
-          "answer": 1,
-          "explain": "An efficient method saves time. (efficient = working well without waste)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "answer": 0,
+          "id": "g9-vocab-s3-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the similar words with the correct use.",
+          "pairs": [
+            [
+              "speak",
+              "Arabic and English"
+            ],
+            [
+              "say",
+              "thank you"
+            ],
+            [
+              "tell",
+              "a story"
+            ]
+          ],
+          "hint": "تذكّر: speak لغة، say كلمات، tell قصة أو شخصًا.",
+          "explain": "speak a language, say words, tell a story / tell someone.",
+          "id": "g9-vocab-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Collocations for study and life",
+        "ar": "التلازمات اللفظية"
+      },
+      "lesson": {
+        "en": "Some words naturally go together: take part, pay attention, make progress.",
+        "ar": "بعض الكلمات تأتي معًا عادة ويجب حفظها معًا.",
+        "example": "Please pay attention in class.",
+        "more": "take part in a competition · make progress · do your best · keep a promise"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "Many students ___ part in the science fair.",
+          "hint": "التعبير الصحيح take part in.",
+          "explain": "take part in = join an activity. Another example: Twenty schools took part in the race.",
+          "options": [
+            "made",
+            "took",
+            "did"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "made": "لا نقول make part.",
+            "did": "لا نقول do part."
+          },
+          "id": "g9-vocab-s4-1"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the words that go together.",
+          "pairs": [
+            [
+              "pay",
+              "attention"
+            ],
+            [
+              "keep",
+              "a promise"
+            ],
+            [
+              "make",
+              "progress"
+            ]
+          ],
+          "hint": "هذه تلازمات ثابتة في الإنجليزية.",
+          "explain": "pay attention, keep a promise, make progress.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "You should always ___ a promise.",
+            "explain": "keep a promise = do what you said.",
+            "options": [
+              "make up",
+              "pay",
+              "keep"
+            ],
+            "answer": 2
+          },
+          "id": "g9-vocab-s4-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "I'm not sure I will win, but I will ___ my best.",
+          "hint": "التعبير الثابت مع best هو do your best.",
+          "explain": "do your best = try as hard as you can.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Our class has ___ great progress this term.",
+            "explain": "make progress → made progress.",
+            "options": [
+              "taken",
+              "done",
+              "made"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "do",
+            "make",
+            "take"
+          ],
+          "answer": 0,
+          "id": "g9-vocab-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence sounds natural?",
+          "hint": "decision تأتي مع make عادة.",
+          "explain": "make a decision (British English also accepts take a decision, but never do a decision).",
+          "options": [
+            "She made a decision quickly.",
+            "She did a decision quickly.",
+            "She took a decide quickly."
+          ],
+          "answer": 0,
+          "id": "g9-vocab-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Technology and study skills",
+        "ar": "التقنية ومهارات الدراسة"
+      },
+      "lesson": {
+        "en": "Words for studying online and safely: password, download, research, reliable.",
+        "ar": "كلمات الدراسة والتقنية والأمان على الإنترنت.",
+        "example": "Keep your password private.",
+        "more": "reliable source = information you can trust"
+      },
       "items": [
         {
-          "type": "match",
-          "prompt": "Match each word with its meaning.",
-          "pairs": [
-            [
-              "preserve",
-              "keep in good condition"
-            ],
-            [
-              "contribute",
-              "give help or support"
-            ],
-            [
-              "heritage",
-              "traditions from the past"
-            ]
-          ]
+          "type": "mcq",
+          "prompt": "You should never share your ___ with others.",
+          "hint": "شيء سري يحمي حسابك.",
+          "explain": "A password protects your account. Keep it private.",
+          "options": [
+            "screen",
+            "password",
+            "keyboard"
+          ],
+          "answer": 1,
+          "id": "g9-vocab-s5-1"
         },
         {
           "type": "mcq",
-          "prompt": "We should ___ our cultural heritage.",
+          "prompt": "A ___ website gives correct, trustworthy information.",
+          "hint": "موقع يمكن أن تثق بمعلوماته.",
+          "explain": "reliable = can be trusted. Check the author and the date of a website.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Before you use information, check that the source is ___.",
+            "explain": "We use reliable sources for research.",
+            "options": [
+              "funny",
+              "reliable",
+              "cheap"
+            ],
+            "answer": 1
+          },
           "options": [
-            "ignore",
-            "damage",
-            "preserve"
+            "noisy",
+            "colourful",
+            "reliable"
           ],
           "answer": 2,
-          "explain": "We should preserve our cultural heritage. (preserve = keep in good condition)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "id": "g9-vocab-s5-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Safe or unsafe online?",
+          "categories": [
+            "Safe",
+            "Unsafe"
+          ],
+          "items": [
+            [
+              "using a strong password",
+              0
+            ],
+            [
+              "sharing your home address",
+              1
+            ],
+            [
+              "asking an adult about a strange message",
+              0
+            ],
+            [
+              "clicking unknown links",
+              1
+            ]
+          ],
+          "hint": "هل يحمي هذا السلوك معلوماتك؟",
+          "explain": "Strong passwords and asking an adult keep you safe. Sharing personal details and clicking unknown links are risky.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "You receive a message from a stranger. What should you do?",
+            "explain": "Strangers online → tell a trusted adult.",
+            "options": [
+              "tell a trusted adult",
+              "click the link",
+              "reply with your address"
+            ],
+            "answer": 0
+          },
+          "id": "g9-vocab-s5-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "To ___ means to look for information to learn about a topic.",
+          "hint": "البحث عن المعلومات.",
+          "explain": "research = study a topic carefully. delete = remove; upload = send a file to the internet.",
+          "options": [
+            "research",
+            "upload",
+            "delete"
+          ],
+          "answer": 0,
+          "id": "g9-vocab-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Formal and informal words",
+        "ar": "الكلمات الرسمية وغير الرسمية"
+      },
+      "lesson": {
+        "en": "Formal words fit letters and reports; informal words fit friends and chats.",
+        "ar": "نستخدم الكلمات الرسمية في الرسائل والتقارير، وغير الرسمية مع الأصدقاء.",
+        "example": "informal: get · formal: receive · informal: help · formal: assist",
+        "more": "start → begin / commence · ask → request · need → require"
+      },
+      "items": [
+        {
+          "type": "match",
+          "prompt": "Match the informal word with the formal word.",
+          "pairs": [
+            [
+              "get",
+              "receive"
+            ],
+            [
+              "help",
+              "assist"
+            ],
+            [
+              "ask for",
+              "request"
+            ]
+          ],
+          "hint": "ابحث عن الكلمة ذات المعنى نفسه في أسلوب رسمي.",
+          "explain": "get → receive, help → assist, ask for → request.",
+          "id": "g9-vocab-s6-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence suits a formal email to a school principal?",
+          "hint": "الرسالة إلى مدير المدرسة رسمية.",
+          "explain": "Formal: I would like to request… Informal: wanna, hey.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Choose the formal ending for a letter.",
+            "explain": "Yours sincerely is formal.",
+            "options": [
+              "Yours sincerely,",
+              "See ya!",
+              "Bye for now!"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "I wanna meet you.",
+            "I would like to request a meeting.",
+            "Hey, can we meet?"
+          ],
+          "answer": 1,
+          "id": "g9-vocab-s6-2"
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Students are ___ to wear their uniform.",
+          "hint": "أسلوب لائحة رسمية.",
+          "explain": "required = must (formal). Another example: A passport is required for the trip.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "The meeting will ___ at 9 a.m.",
+            "explain": "Formal → begin.",
+            "options": [
+              "kick off",
+              "begin",
+              "get going"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "required",
+            "wanted",
+            "liked"
+          ],
+          "answer": 0,
+          "id": "g9-vocab-s6-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Formal or informal?",
+          "categories": [
+            "Formal",
+            "Informal"
+          ],
+          "items": [
+            [
+              "I apologise for the delay.",
+              0
+            ],
+            [
+              "Sorry I'm late!",
+              1
+            ],
+            [
+              "Please find attached the report.",
+              0
+            ],
+            [
+              "Here's the file.",
+              1
+            ]
+          ],
+          "hint": "تخيّل لمن تُكتب الجملة.",
+          "explain": "Formal: apologise, please find attached. Informal: sorry I'm late, here's the file.",
+          "id": "g9-vocab-s6-4"
         }
       ]
     }

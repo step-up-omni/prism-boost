@@ -3,10 +3,10 @@
   "grade": 8,
   "skill": "speaking",
   "title": {
-    "en": "Speaking",
-    "ar": "التحدث"
+    "en": "Speak with Confidence",
+    "ar": "تحدّث بثقة"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -14,98 +14,470 @@
       "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
     },
     {
-      "en": "You can change the words to talk about yourself. There is no single right answer.",
-      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+      "en": "Change the words to talk about yourself. There is no single right answer.",
+      "ar": "غيّر الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
     }
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Talking about the weekend",
+        "ar": "الحديث عن عطلة نهاية الأسبوع"
+      },
+      "lesson": {
+        "en": "Past simple: I visited… / We went… / It was…",
+        "ar": "تحدّث عن عطلتك بالماضي البسيط، وأضف رأيك في النهاية.",
+        "example": "Last weekend, I visited my grandfather. It was relaxing.",
+        "more": "Ask back: What about you?"
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Describe something you did yesterday.",
-          "model": "Yesterday, I visited my grandfather.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "A friend asks, 'What did you do at the weekend?' Which answer fits?",
+          "hint": "السؤال بالماضي (did).",
+          "explain": "Questions with did need a past answer: I went…",
+          "options": [
+            "I went to the museum with my cousins.",
+            "I will go to the museum.",
+            "I go to the museum."
+          ],
+          "answer": 0,
+          "id": "g8-speak-s1-1"
         },
         {
           "type": "speak",
-          "prompt": "Ask about a past activity.",
-          "model": "What did you do yesterday?",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Yesterday, I visited my grandfather and we had lunch together.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s1-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own sentence, then say it.",
+          "model": "Last Friday, we went to the beach.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Last Friday, we went to ___.",
+          "choices": [
+            "the beach",
+            "the park",
+            "my uncle's farm",
+            "the mall"
+          ],
+          "id": "g8-speak-s1-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Talk about your last weekend: where you went, what you did and how it was.",
+          "model": "Last weekend, I went to the desert with my family. We had a barbecue and looked at the stars. It was amazing.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Making suggestions",
+        "ar": "تقديم الاقتراحات"
+      },
+      "lesson": {
+        "en": "Let's… / Why don't we…? / How about + -ing?",
+        "ar": "اقترح بأدب باستخدام Let's أو Why don't we أو How about.",
+        "example": "How about visiting the science centre?",
+        "more": "Reply: Good idea! / I'm not sure. What about…?"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which is a suggestion?",
+          "hint": "الاقتراح فيه Why don't we.",
+          "explain": "'Why don't we…?' offers an idea. The others report or ask about facts.",
+          "options": [
+            "Why don't we study together?",
+            "Do we study together?",
+            "We studied together."
+          ],
+          "answer": 0,
+          "id": "g8-speak-s2-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "How about organising a school clean-up?",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s2-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own suggestion, then say it.",
+          "model": "Let's play basketball after school.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Let's ___ after school.",
+          "choices": [
+            "play basketball",
+            "visit the library",
+            "revise for the test",
+            "help the new student"
+          ],
+          "id": "g8-speak-s2-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Suggest an activity for your class at the end of term, and give one reason.",
+          "model": "Why don't we plant trees in the school garden? It will make the playground cooler.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Inviting and replying",
+        "ar": "الدعوة والرد عليها"
+      },
+      "lesson": {
+        "en": "Would you like to…? / I'd love to! / I'm sorry, I can't because…",
+        "ar": "ادعُ بأدب، وأجب بالقبول أو بالاعتذار مع ذكر السبب.",
+        "example": "Would you like to come to my house on Friday? — I'd love to!",
+        "more": "Refuse politely: Thanks for inviting me, but…"
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Give directions to a library.",
-          "model": "Go straight and turn left.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "How can you refuse an invitation politely?",
+          "hint": "الاعتذار المهذب فيه شكر وسبب.",
+          "explain": "Thank the person, then give a reason. This keeps the friendship warm.",
+          "options": [
+            "No.",
+            "Thanks for inviting me, but I have to visit my aunt.",
+            "I don't want to."
+          ],
+          "answer": 1,
+          "id": "g8-speak-s3-1"
         },
         {
           "type": "speak",
-          "prompt": "Ask for directions politely.",
-          "model": "Excuse me, where is the library?",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Would you like to come to my house on Friday?",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s3-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your reply, then say it.",
+          "model": "I'd love to come. What time should I arrive?",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "I'd love to ___. What time should I arrive?",
+          "choices": [
+            "come",
+            "join you",
+            "help",
+            "watch the match"
+          ],
+          "id": "g8-speak-s3-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Invite a friend to an event. Say what, when and where.",
+          "model": "Would you like to come to the science fair with me? It's on Thursday at ten in the main hall.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Comparing two things",
+        "ar": "المقارنة بين شيئين"
+      },
+      "lesson": {
+        "en": "…is bigger / more useful than… / both… / but…",
+        "ar": "قارن باستخدام صيغة المقارنة وكلمتي both وbut.",
+        "example": "Buses are cheaper than taxis, but taxis are faster.",
+        "more": "In my opinion, … is better because…"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which sentence compares correctly?",
+          "hint": "صفة قصيرة: er + than.",
+          "explain": "Short adjective + -er + than: hotter than.",
+          "options": [
+            "Summer is more hot winter.",
+            "Summer is hotter than winter.",
+            "Summer is hot than winter."
+          ],
+          "answer": 1,
+          "id": "g8-speak-s4-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Reading a book is more relaxing than watching TV.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s4-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own comparison, then say it.",
+          "model": "Walking is healthier than driving.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "Walking is ___ than driving.",
+          "choices": [
+            "healthier",
+            "cheaper",
+            "slower",
+            "quieter"
+          ],
+          "id": "g8-speak-s4-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Compare two places you know (for example, the beach and the desert). Say which you prefer and why.",
+          "model": "The beach is cooler than the desert in summer, but the desert is quieter. I prefer the beach because I love swimming.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Asking for and giving advice",
+        "ar": "طلب النصيحة وتقديمها"
+      },
+      "lesson": {
+        "en": "What should I do? / You should… / You shouldn't… / If I were you, I'd…",
+        "ar": "اطلب النصيحة وقدّمها باستخدام should.",
+        "example": "You should sleep earlier.",
+        "more": "Give a reason: …because it helps you focus."
+      },
       "items": [
         {
-          "type": "speak",
-          "prompt": "Suggest a way to save water.",
-          "model": "We should turn off the tap after washing our hands.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "type": "mcq",
+          "prompt": "Your friend says, 'I'm always tired in class.' Which is good advice?",
+          "hint": "النصيحة المفيدة تحل المشكلة.",
+          "explain": "Sleeping earlier solves the problem of tiredness.",
+          "options": [
+            "Don't sleep.",
+            "You should go to bed earlier.",
+            "You should stay up late."
+          ],
+          "answer": 1,
+          "id": "g8-speak-s5-1"
         },
         {
           "type": "speak",
-          "prompt": "Explain why reading is useful.",
-          "model": "Reading helps us learn new words and ideas.",
-          "tips": [
-            "Listen to the model, then say it slowly.",
-            "Change the words to talk about yourself if you like.",
-            "Your voice is not recorded or saved."
-          ]
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "You shouldn't use your phone before bed.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s5-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own advice, then say it.",
+          "model": "You should drink more water.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "You should ___.",
+          "choices": [
+            "drink more water",
+            "make a study plan",
+            "ask your teacher",
+            "eat breakfast"
+          ],
+          "id": "g8-speak-s5-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "A classmate is nervous about a presentation. Give two pieces of advice.",
+          "model": "You should practise in front of your family. You should also speak slowly and breathe calmly.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Telling a short story",
+        "ar": "سرد قصة قصيرة"
+      },
+      "lesson": {
+        "en": "First… / Then… / Suddenly… / In the end…",
+        "ar": "رتّب قصتك بكلمات التسلسل، واستخدم الماضي البسيط.",
+        "example": "First, we arrived at the park. Suddenly, it started to rain.",
+        "more": "In the end tells how the story finished."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Which word tells the listener something unexpected happened?",
+          "hint": "كلمة تدل على المفاجأة.",
+          "explain": "'Suddenly' signals a surprise in a story.",
+          "options": [
+            "Usually",
+            "First",
+            "Suddenly"
+          ],
+          "answer": 2,
+          "id": "g8-speak-s6-1"
+        },
+        {
+          "type": "speak",
+          "mode": "repeat",
+          "prompt": "Listen and repeat.",
+          "model": "Suddenly, the lights went out, but we stayed calm.",
+          "checklist": [
+            "I listened to the model first.",
+            "I said the whole sentence clearly.",
+            "I said it again without looking."
+          ],
+          "id": "g8-speak-s6-2"
+        },
+        {
+          "type": "speak",
+          "mode": "swap",
+          "prompt": "Build your own story sentence, then say it.",
+          "model": "In the end, we found the lost cat.",
+          "checklist": [
+            "I chose my own words.",
+            "My sentence is complete.",
+            "I spoke clearly and not too fast."
+          ],
+          "frame": "In the end, we ___.",
+          "choices": [
+            "found the lost cat",
+            "won the match",
+            "got home safely",
+            "finished the project"
+          ],
+          "id": "g8-speak-s6-3"
+        },
+        {
+          "type": "speak",
+          "mode": "free",
+          "prompt": "Tell a short story (true or invented) in four sentences using first, then, suddenly, in the end.",
+          "model": "First, we went to the beach. Then we built a sandcastle. Suddenly, a big wave destroyed it. In the end, we laughed and built a bigger one.",
+          "checklist": [
+            "I answered the question.",
+            "I used full sentences.",
+            "I gave a reason or an example.",
+            "I spoke clearly and calmly."
+          ],
+          "id": "g8-speak-s6-4"
         }
       ]
     }

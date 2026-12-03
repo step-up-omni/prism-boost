@@ -3,10 +3,10 @@
   "grade": 7,
   "skill": "vocabulary",
   "title": {
-    "en": "Vocabulary",
-    "ar": "المفردات"
+    "en": "Word Builder",
+    "ar": "بنّاء الكلمات"
   },
-  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "curriculumRef": "Independent foundational English remediation (Term 1 support). Not aligned to a specific national textbook.",
   "status": "draft",
   "learn": [
     {
@@ -20,131 +20,731 @@
   ],
   "sets": [
     {
-      "id": "level-1",
+      "id": "start-1",
       "level": 1,
       "title": {
         "en": "Start",
         "ar": "انطلق"
       },
+      "session": {
+        "en": "Things in the classroom",
+        "ar": "أدوات الصف"
+      },
+      "lesson": {
+        "en": "Name the things you use every day at school.",
+        "ar": "تعلّم أسماء الأدوات التي تستخدمها يوميًا في المدرسة.",
+        "example": "I use a ruler to draw straight lines.",
+        "more": "A sharpener makes a pencil sharp. A highlighter marks important words."
+      },
       "items": [
         {
+          "type": "mcq",
+          "prompt": "Which one do you use to draw a straight line?",
+          "hint": "فكّر في الأداة التي لها حافة مستقيمة.",
+          "explain": "A ruler has a straight edge, so we use it to draw lines and measure length.",
+          "options": [
+            "an eraser",
+            "a stapler",
+            "a ruler"
+          ],
+          "answer": 2,
+          "icons": [
+            "🧽",
+            "📎",
+            "📏"
+          ],
+          "id": "g7-vocab-s1-1"
+        },
+        {
           "type": "match",
-          "prompt": "Match each word with its meaning.",
+          "prompt": "Match each word with what it does.",
           "pairs": [
             [
-              "clean",
-              "not dirty"
+              "eraser",
+              "removes pencil marks"
             ],
             [
-              "help",
-              "assist"
+              "stapler",
+              "joins papers together"
             ],
             [
-              "early",
-              "before the usual time"
+              "highlighter",
+              "marks important words"
             ]
-          ]
+          ],
+          "hint": "اقرأ وظيفة كل أداة وفكّر أين تستخدمها.",
+          "explain": "An eraser removes pencil marks; a stapler joins papers; a highlighter makes words stand out.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which tool joins papers together?",
+            "explain": "A stapler joins papers with a small metal clip.",
+            "options": [
+              "a sharpener",
+              "a stapler",
+              "a ruler"
+            ],
+            "answer": 1
+          },
+          "id": "g7-vocab-s1-2"
         },
         {
           "type": "mcq",
-          "prompt": "Salem arrives before the lesson starts. He is ___.",
+          "prompt": "My pencil is not sharp. I need a ___.",
+          "hint": "ما الأداة التي تجعل القلم حادًّا؟",
+          "explain": "A sharpener makes a pencil sharp. A calculator does sums; a folder keeps papers.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "I keep my worksheets in a ___.",
+            "explain": "A folder keeps papers together and safe.",
+            "options": [
+              "folder",
+              "sharpener",
+              "ruler"
+            ],
+            "answer": 0
+          },
           "options": [
-            "early",
-            "dirty",
-            "hungry"
+            "calculator",
+            "folder",
+            "sharpener"
           ],
-          "answer": 0,
-          "explain": "Salem arrives before the lesson starts, so he is early. (early = before the usual time)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "answer": 2,
+          "id": "g7-vocab-s1-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Classroom or kitchen?",
+          "categories": [
+            "Classroom",
+            "Kitchen"
+          ],
+          "items": [
+            [
+              "whiteboard",
+              0
+            ],
+            [
+              "frying pan",
+              1
+            ],
+            [
+              "timetable",
+              0
+            ],
+            [
+              "fridge",
+              1
+            ],
+            [
+              "projector",
+              0
+            ],
+            [
+              "kettle",
+              1
+            ]
+          ],
+          "hint": "تخيّل كل شيء: أين تراه عادة؟",
+          "explain": "Whiteboard, timetable and projector belong in a classroom. A frying pan, a fridge and a kettle belong in a kitchen.",
+          "id": "g7-vocab-s1-4"
         }
       ]
     },
     {
-      "id": "level-2",
+      "id": "start-2",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "session": {
+        "en": "Everyday actions",
+        "ar": "أفعال يومية"
+      },
+      "lesson": {
+        "en": "Action words (verbs) tell us what people do.",
+        "ar": "الأفعال تخبرنا بما يفعله الناس في يومهم.",
+        "example": "I wake up at six. Then I brush my teeth and get dressed.",
+        "more": "Some actions have two words: wake up, get dressed, go to bed."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "You do this with a toothbrush.",
+          "hint": "ما الذي نفعله بفرشاة الأسنان؟",
+          "explain": "We brush our teeth with a toothbrush. We comb hair with a comb.",
+          "options": [
+            "tie your shoes",
+            "comb your hair",
+            "brush your teeth"
+          ],
+          "answer": 2,
+          "icons": [
+            "👟",
+            "💇",
+            "🪥"
+          ],
+          "id": "g7-vocab-s2-1"
+        },
+        {
+          "type": "order",
+          "prompt": "Put the morning actions in a sensible order.",
+          "answer": [
+            "wake up",
+            "wash my face",
+            "get dressed",
+            "leave home"
+          ],
+          "hint": "ماذا تفعل أولًا عندما تستيقظ؟",
+          "explain": "A logical morning: wake up → wash my face → get dressed → leave home.",
+          "layout": "lines",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "What do you usually do last at night?",
+            "explain": "At the end of the day we go to sleep.",
+            "options": [
+              "go to sleep",
+              "wake up",
+              "have breakfast"
+            ],
+            "answer": 0
+          },
+          "id": "g7-vocab-s2-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Please ___ the lights when you leave the room.",
+          "hint": "عند مغادرة الغرفة نوفّر الكهرباء.",
+          "explain": "switch off = stop a machine or light. switch on = start it. We save energy when we switch off lights.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "It's dark. Can you ___ the lamp, please?",
+            "explain": "Dark room → switch on the lamp.",
+            "options": [
+              "get up",
+              "switch on",
+              "switch off"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "wake up",
+            "switch off",
+            "switch on"
+          ],
+          "answer": 1,
+          "optionHints": {
+            "switch on": "switch on تعني نشغّل، وهذا عكس المطلوب.",
+            "wake up": "wake up تعني نستيقظ."
+          },
+          "id": "g7-vocab-s2-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence uses 'tidy' correctly?",
+          "hint": "tidy تعني نرتّب.",
+          "explain": "tidy = put things in the right place: tidy my room, tidy my desk.",
+          "options": [
+            "I tidy my lunch at school.",
+            "I tidy to the park.",
+            "I tidy my room every Saturday."
+          ],
+          "answer": 2,
+          "id": "g7-vocab-s2-4"
+        }
+      ]
+    },
+    {
+      "id": "grow-1",
       "level": 2,
       "title": {
         "en": "Grow",
         "ar": "تقدّم"
       },
+      "session": {
+        "en": "Food and healthy habits",
+        "ar": "الطعام والعادات الصحية"
+      },
+      "lesson": {
+        "en": "Group food words: fruit, vegetables, drinks, and healthy or less healthy choices.",
+        "ar": "صنّف كلمات الطعام: فواكه وخضراوات ومشروبات، واختيارات صحية وأقل صحة.",
+        "example": "Dates and bananas are fruit. Carrots are vegetables.",
+        "more": "We say 'a glass of water', 'a bowl of rice', 'a piece of bread'."
+      },
       "items": [
         {
-          "type": "match",
-          "prompt": "Match each word with its meaning.",
-          "pairs": [
+          "type": "categorize",
+          "prompt": "Fruit or vegetable?",
+          "categories": [
+            "Fruit",
+            "Vegetable"
+          ],
+          "items": [
             [
-              "borrow",
-              "take and return"
+              "mango",
+              0
             ],
             [
-              "return",
-              "give back"
+              "cucumber",
+              1
             ],
             [
-              "library",
-              "a place where you borrow books"
+              "dates",
+              0
+            ],
+            [
+              "onion",
+              1
             ]
-          ]
+          ],
+          "hint": "الفاكهة غالبًا حلوة المذاق ونأكلها وحدها.",
+          "explain": "Mango and dates are fruit. Cucumber and onion are vegetables.",
+          "id": "g7-vocab-s3-1"
         },
         {
           "type": "mcq",
-          "prompt": "I ___ a book from the library.",
+          "prompt": "I am thirsty. Can I have a ___ of water?",
+          "hint": "الماء يُشرب في كوب.",
+          "explain": "a glass of water / juice · a slice of cake / bread · a loaf of bread.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Would you like a ___ of bread?",
+            "explain": "Bread is solid → a piece / slice of bread.",
+            "options": [
+              "cup",
+              "glass",
+              "piece"
+            ],
+            "answer": 2
+          },
           "options": [
-            "cook",
-            "borrow",
-            "wash"
+            "loaf",
+            "slice",
+            "glass"
           ],
-          "answer": 1,
-          "explain": "I borrow a book from the library. (borrow = take something and give it back later)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "answer": 2,
+          "optionHints": {
+            "slice": "slice قطعة رقيقة من الخبز أو الكعك.",
+            "loaf": "loaf رغيف خبز."
+          },
+          "id": "g7-vocab-s3-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which is the healthiest snack?",
+          "hint": "أي خيار فيه سكر وملح أقل؟",
+          "explain": "Fruit gives vitamins and natural energy. Crisps have a lot of salt and fizzy drinks have a lot of sugar.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which drink is best after sport?",
+            "explain": "Water is the healthiest drink for your body.",
+            "options": [
+              "cola",
+              "water",
+              "energy drink"
+            ],
+            "answer": 1
+          },
+          "options": [
+            "a fizzy drink",
+            "a bag of crisps",
+            "an apple"
+          ],
+          "answer": 2,
+          "icons": [
+            "🥤",
+            "🍟",
+            "🍎"
+          ],
+          "id": "g7-vocab-s3-3"
+        },
+        {
+          "type": "match",
+          "prompt": "Match the meals with the times.",
+          "pairs": [
+            [
+              "breakfast",
+              "in the morning"
+            ],
+            [
+              "lunch",
+              "in the middle of the day"
+            ],
+            [
+              "dinner",
+              "in the evening"
+            ]
+          ],
+          "hint": "فكّر في ترتيب الوجبات خلال اليوم.",
+          "explain": "breakfast (morning) → lunch (midday) → dinner (evening).",
+          "id": "g7-vocab-s3-4"
         }
       ]
     },
     {
-      "id": "level-3",
+      "id": "grow-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "session": {
+        "en": "Describing people",
+        "ar": "وصف الأشخاص"
+      },
+      "lesson": {
+        "en": "Adjectives describe people: their looks and their character.",
+        "ar": "الصفات تصف الأشخاص في مظهرهم وفي أخلاقهم.",
+        "example": "My uncle is tall and friendly.",
+        "more": "Opposites help you remember: tall – short, quiet – noisy, patient – impatient."
+      },
+      "items": [
+        {
+          "type": "match",
+          "prompt": "Match the opposites.",
+          "pairs": [
+            [
+              "tall",
+              "short"
+            ],
+            [
+              "quiet",
+              "noisy"
+            ],
+            [
+              "old",
+              "young"
+            ]
+          ],
+          "hint": "ابحث عن الكلمة ذات المعنى المعاكس.",
+          "explain": "Opposites: tall ↔ short, quiet ↔ noisy, old ↔ young.",
+          "id": "g7-vocab-s4-1"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Faisal always helps others and shares his things. He is ___.",
+          "hint": "ما الصفة التي تصف من يشارك ما عنده؟",
+          "explain": "generous = happy to give and share. lazy = does not want to work. rude = not polite.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Maha waits calmly when the bus is late. She is ___.",
+            "explain": "patient = able to wait calmly.",
+            "options": [
+              "patient",
+              "noisy",
+              "angry"
+            ],
+            "answer": 0
+          },
+          "options": [
+            "lazy",
+            "rude",
+            "generous"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "lazy": "lazy تعني كسول.",
+            "rude": "rude تعني غير مهذب."
+          },
+          "id": "g7-vocab-s4-2"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Looks or character?",
+          "categories": [
+            "Looks (appearance)",
+            "Character (personality)"
+          ],
+          "items": [
+            [
+              "curly hair",
+              0
+            ],
+            [
+              "honest",
+              1
+            ],
+            [
+              "tall",
+              0
+            ],
+            [
+              "helpful",
+              1
+            ],
+            [
+              "brown eyes",
+              0
+            ],
+            [
+              "polite",
+              1
+            ]
+          ],
+          "hint": "هل نراها بالعين أم نعرفها من التصرفات؟",
+          "explain": "We see looks (hair, eyes, height). We learn character from actions (honest, helpful, polite).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Which word describes character?",
+            "explain": "Honest describes how a person behaves.",
+            "options": [
+              "blond",
+              "honest",
+              "short"
+            ],
+            "answer": 1
+          },
+          "id": "g7-vocab-s4-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Choose the best word: 'My grandfather tells the truth. He is very ___.'",
+          "hint": "من يقول الصدق دائمًا…",
+          "explain": "honest = tells the truth. Honesty is an important value at home and at school.",
+          "options": [
+            "funny",
+            "tidy",
+            "honest"
+          ],
+          "answer": 2,
+          "id": "g7-vocab-s4-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-1",
       "level": 3,
       "title": {
         "en": "Rise",
         "ar": "ارتقِ"
       },
+      "session": {
+        "en": "Places in town",
+        "ar": "أماكن في المدينة"
+      },
+      "lesson": {
+        "en": "Places in town and what we do there.",
+        "ar": "أسماء الأماكن في المدينة وما نفعله فيها.",
+        "example": "We buy medicine at the pharmacy.",
+        "more": "We pray at the mosque. We post letters at the post office."
+      },
       "items": [
         {
+          "type": "mcq",
+          "prompt": "Where do you buy medicine?",
+          "hint": "أين يعمل الصيدلي؟",
+          "explain": "A pharmacy sells medicine. A bakery sells bread; a stadium is for sport.",
+          "options": [
+            "at a bakery",
+            "at a stadium",
+            "at a pharmacy"
+          ],
+          "answer": 2,
+          "icons": [
+            "🥖",
+            "🏟️",
+            "💊"
+          ],
+          "id": "g7-vocab-s5-1"
+        },
+        {
           "type": "match",
-          "prompt": "Match each word with its meaning.",
+          "prompt": "Match each place with an activity.",
           "pairs": [
             [
-              "careful",
-              "taking care"
+              "library",
+              "borrow books"
             ],
             [
-              "quiet",
-              "not noisy"
+              "bank",
+              "save money"
             ],
             [
-              "polite",
-              "kind in the way you speak"
+              "park",
+              "go for a walk"
             ]
-          ]
+          ],
+          "hint": "ماذا تفعل عادة في كل مكان؟",
+          "explain": "library → borrow books · bank → save money · park → go for a walk.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Where can you see doctors and nurses?",
+            "explain": "Doctors and nurses work in a hospital.",
+            "options": [
+              "a library",
+              "a hospital",
+              "a bakery"
+            ],
+            "answer": 1
+          },
+          "id": "g7-vocab-s5-2"
         },
         {
           "type": "mcq",
-          "prompt": "Please be ___ in the library.",
+          "prompt": "The ___ is full of fresh fish in the morning.",
+          "hint": "أين نجد السمك الطازج؟",
+          "explain": "A fish market sells fresh fish. A petrol station sells fuel; a car park is for cars.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "We fill the car with fuel at the ___.",
+            "explain": "Fuel for cars → petrol station.",
+            "options": [
+              "fish market",
+              "post office",
+              "petrol station"
+            ],
+            "answer": 2
+          },
           "options": [
-            "noisy",
-            "quiet",
-            "wet"
+            "car park",
+            "petrol station",
+            "fish market"
+          ],
+          "answer": 2,
+          "id": "g7-vocab-s5-3"
+        },
+        {
+          "type": "categorize",
+          "prompt": "Where would you hear these words?",
+          "categories": [
+            "At the airport",
+            "At the hospital"
+          ],
+          "items": [
+            [
+              "passport",
+              0
+            ],
+            [
+              "nurse",
+              1
+            ],
+            [
+              "boarding gate",
+              0
+            ],
+            [
+              "medicine",
+              1
+            ]
+          ],
+          "hint": "فكّر في الأشخاص والأشياء في كل مكان.",
+          "explain": "Passports and boarding gates are at the airport. Nurses and medicine are at the hospital.",
+          "id": "g7-vocab-s5-4"
+        }
+      ]
+    },
+    {
+      "id": "rise-2",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "session": {
+        "en": "Make, do, have",
+        "ar": "make وdo وhave"
+      },
+      "lesson": {
+        "en": "Some nouns go with make, some with do and some with have.",
+        "ar": "بعض الأسماء تأتي مع make، وبعضها مع do، وبعضها مع have؛ وتُحفظ معًا.",
+        "example": "make a cake · do homework · have lunch",
+        "more": "make a mistake, make a plan · do the shopping, do exercise · have a shower, have fun"
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "I always ___ my homework before dinner.",
+          "hint": "homework تأتي مع do.",
+          "explain": "We say do homework, do exercise, do the shopping.",
+          "options": [
+            "make",
+            "have",
+            "do"
+          ],
+          "answer": 2,
+          "optionHints": {
+            "make": "نقول make a cake وليس make homework.",
+            "have": "have تأتي مع الوجبات مثل have lunch."
+          },
+          "id": "g7-vocab-s6-1"
+        },
+        {
+          "type": "categorize",
+          "prompt": "make or do?",
+          "categories": [
+            "make",
+            "do"
+          ],
+          "items": [
+            [
+              "a mistake",
+              0
+            ],
+            [
+              "the washing-up",
+              1
+            ],
+            [
+              "a plan",
+              0
+            ],
+            [
+              "exercise",
+              1
+            ]
+          ],
+          "hint": "make غالبًا لصنع شيء جديد، وdo للأعمال والمهام.",
+          "explain": "make a mistake, make a plan (create something) · do the washing-up, do exercise (tasks and activities).",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "My mother asked me to ___ the shopping.",
+            "explain": "Tasks → do the shopping.",
+            "options": [
+              "do",
+              "make",
+              "have"
+            ],
+            "answer": 0
+          },
+          "id": "g7-vocab-s6-2"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Let's ___ a picnic on the beach on Friday.",
+          "hint": "نقول have a picnic.",
+          "explain": "have a picnic, have fun, have a good time.",
+          "recovery": {
+            "type": "mcq",
+            "prompt": "Did you ___ a good time at the wedding?",
+            "explain": "have a good time = enjoy yourself.",
+            "options": [
+              "do",
+              "make",
+              "have"
+            ],
+            "answer": 2
+          },
+          "options": [
+            "do",
+            "have",
+            "make"
           ],
           "answer": 1,
-          "explain": "Please be quiet in the library. (quiet = not noisy)",
-          "feedback": {
-            "correct": "Great word choice!",
-            "wrong": "Read the whole sentence. Which word makes sense?"
-          }
+          "id": "g7-vocab-s6-3"
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which sentence is correct?",
+          "hint": "mistake تأتي مع فعل واحد فقط من الثلاثة.",
+          "explain": "We say make a mistake. Mistakes are a normal part of learning!",
+          "options": [
+            "Everyone makes mistakes when they learn.",
+            "Everyone does mistakes when they learn.",
+            "Everyone has mistakes when they learn."
+          ],
+          "answer": 0,
+          "id": "g7-vocab-s6-4"
         }
       ]
     }
