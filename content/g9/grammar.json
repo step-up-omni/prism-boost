@@ -406,12 +406,12 @@
         },
         {
           "type": "gap_fill",
-          "prompt": "The prizes ___ given to the best teams.",
+          "prompt": "The prizes ___ given to the best teams yesterday.",
           "hint": "The prizes جمع، والحدث انتهى.",
           "explain": "Plural + past → were + past participle. Another example: The trees were planted last spring.",
           "recovery": {
             "type": "mcq",
-            "prompt": "The windows ___ broken in the storm.",
+            "prompt": "The windows ___ broken in the storm last night.",
             "explain": "Plural + past → were broken.",
             "options": [
               "were",
