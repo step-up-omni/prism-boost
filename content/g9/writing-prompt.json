@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "writing-prompt",
+  "title": {
+    "en": "Writing",
+    "ar": "الكتابة"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Plan first: what is your main idea?",
+      "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
+    },
+    {
+      "en": "Check: a capital letter at the start, a full stop at the end, and correct spelling.",
+      "ar": "راجع: حرف كبير في البداية، ونقطة في النهاية، وإملاء صحيح."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Write a sentence giving a reason for studying English.",
+          "minWords": 8,
+          "model": "I study English because it helps me communicate with others.",
+          "checklist": [
+            "My writing answers the task.",
+            "I wrote one complete sentence.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "My …",
+            "I like …",
+            "There is …"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Write a sentence suggesting a way to reduce waste.",
+          "minWords": 8,
+          "model": "We should reuse shopping bags to reduce plastic waste.",
+          "checklist": [
+            "My writing answers the task.",
+            "I wrote one complete sentence.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "My …",
+            "I like …",
+            "There is …"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Write two or three sentences about managing time.",
+          "minWords": 15,
+          "model": "I make a list of my tasks each morning. I finish important work first and take short breaks.",
+          "checklist": [
+            "My writing answers the task.",
+            "I wrote two complete sentences.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "First, …",
+            "I also …",
+            "… because …"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Write two or three sentences about teamwork.",
+          "minWords": 15,
+          "model": "Teamwork helps us solve problems together. We listen to each other and share tasks fairly.",
+          "checklist": [
+            "My writing answers the task.",
+            "I wrote two complete sentences.",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "First, …",
+            "I also …",
+            "… because …"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "write",
+          "prompt": "Write a short paragraph about protecting the environment.",
+          "minWords": 25,
+          "model": "We can protect the environment through simple daily actions. We should save water, reuse bags and recycle paper. If everyone helps, our community will become cleaner and healthier.",
+          "checklist": [
+            "My writing answers the task.",
+            "My sentences are linked (and, because, so, also).",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "In my opinion, …",
+            "For example, …",
+            "Finally, …"
+          ]
+        },
+        {
+          "type": "write",
+          "prompt": "Write a short paragraph about improving your English.",
+          "minWords": 25,
+          "model": "I want to improve my English step by step. I will read short texts, listen carefully and practise new words. I will also ask my teacher for help when I need it.",
+          "checklist": [
+            "My writing answers the task.",
+            "My sentences are linked (and, because, so, also).",
+            "I used capital letters and full stops.",
+            "I checked my spelling."
+          ],
+          "tips": [
+            "In my opinion, …",
+            "For example, …",
+            "Finally, …"
+          ]
+        }
+      ]
+    }
+  ]
+}

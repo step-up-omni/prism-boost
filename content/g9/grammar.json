@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "grammar",
+  "title": {
+    "en": "Grammar",
+    "ar": "القواعد"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Present perfect: have / has + past participle (I have finished).",
+      "ar": "المضارع التام: have/has + التصريف الثالث للفعل."
+    },
+    {
+      "en": "Passive: is / are + past participle (The room is cleaned).",
+      "ar": "المبني للمجهول: is/are + التصريف الثالث للفعل."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "I have ___ my homework.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing"
+          ],
+          "answer": 1,
+          "explain": "Present perfect: have + past participle (finished). → I have finished my homework.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "She has ___ this book before.",
+          "options": [
+            "read",
+            "reads",
+            "reading"
+          ],
+          "answer": 0,
+          "explain": "Present perfect: has + past participle. Read → read. → She has read this book before.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "The classroom ___ cleaned every day.",
+          "options": [
+            "are",
+            "is",
+            "be"
+          ],
+          "answer": 1,
+          "explain": "Passive, singular subject: is + past participle. → The classroom is cleaned every day.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "These books ___ written in English.",
+          "options": [
+            "is",
+            "am",
+            "are"
+          ],
+          "answer": 2,
+          "explain": "Passive, plural subject: are + past participle. → These books are written in English.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "If we recycle more, we ___ reduce waste.",
+          "options": [
+            "will",
+            "were",
+            "did"
+          ],
+          "answer": 0,
+          "explain": "First conditional: If + present, will + verb. → If we recycle more, we will reduce waste.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "Although he was tired, he ___ his work.",
+          "options": [
+            "finish",
+            "finished",
+            "finishing"
+          ],
+          "answer": 1,
+          "explain": "The sentence is in the past (was), so we use finished. → Although he was tired, he finished his work.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    }
+  ]
+}

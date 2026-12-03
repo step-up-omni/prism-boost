@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "skill": "grammar",
+  "title": {
+    "en": "Grammar",
+    "ar": "القواعد"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Past simple: regular verbs add -ed (visit → visited). Some verbs are irregular (go → went).",
+      "ar": "الماضي البسيط: نضيف ed للأفعال المنتظمة، وبعض الأفعال شاذة."
+    },
+    {
+      "en": "Comparatives: short adjectives add -er (large → larger); long ones use more (more interesting).",
+      "ar": "المقارنة: er للصفات القصيرة، و more للصفات الطويلة."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "Yesterday, I ___ my uncle.",
+          "options": [
+            "visit",
+            "visited",
+            "visits"
+          ],
+          "answer": 1,
+          "explain": "Yesterday tells us the past: visit → visited. → Yesterday, I visited my uncle.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "They ___ to the park last week.",
+          "options": [
+            "went",
+            "go",
+            "goes"
+          ],
+          "answer": 0,
+          "explain": "Last week = past. Go is irregular: go → went. → They went to the park last week.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "This book is ___ than that one.",
+          "options": [
+            "interesting",
+            "more interesting",
+            "most interesting"
+          ],
+          "answer": 1,
+          "explain": "Long adjectives use more + adjective + than. → This book is more interesting than that one.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "A bus is ___ than a bicycle.",
+          "options": [
+            "large",
+            "largest",
+            "larger"
+          ],
+          "answer": 2,
+          "explain": "Short adjectives add -er + than: larger than. → A bus is larger than a bicycle.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "You ___ wear a seat belt in a car.",
+          "options": [
+            "must",
+            "must not",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "Must = it is necessary. Seat belts keep us safe. → You must wear a seat belt in a car.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "If it rains, we ___ stay indoors.",
+          "options": [
+            "was",
+            "will",
+            "did"
+          ],
+          "answer": 1,
+          "explain": "First conditional: If + present, will + verb. → If it rains, we will stay indoors.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    }
+  ]
+}

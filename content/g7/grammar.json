@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "skill": "grammar",
+  "title": {
+    "en": "Grammar",
+    "ar": "القواعد"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "I am · he / she / it is · we / you / they are",
+      "ar": "am مع I، و is مع المفرد، و are مع الجمع."
+    },
+    {
+      "en": "Present simple: he / she / it + verb + s (He plays). I / we / they + verb (They play).",
+      "ar": "المضارع البسيط: نضيف s للفعل مع he/she/it."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "I ___ a student.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "We use am with I. → I am a student.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "She ___ my sister.",
+          "options": [
+            "are",
+            "am",
+            "is"
+          ],
+          "answer": 2,
+          "explain": "We use is with he, she and it. → She is my sister.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "He ___ football on Fridays.",
+          "options": [
+            "play",
+            "plays",
+            "playing"
+          ],
+          "answer": 1,
+          "explain": "Present simple with he: add -s (plays). → He plays football on Fridays.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "They ___ English every day.",
+          "options": [
+            "study",
+            "studies",
+            "studying"
+          ],
+          "answer": 0,
+          "explain": "Present simple with they: no -s (study). → They study English every day.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "gap_fill",
+          "prompt": "There ___ two books on the desk.",
+          "options": [
+            "is",
+            "are",
+            "am"
+          ],
+          "answer": 1,
+          "explain": "There are + plural noun (two books). → There are two books on the desk.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        },
+        {
+          "type": "gap_fill",
+          "prompt": "We ___ not waste water.",
+          "options": [
+            "does",
+            "do",
+            "is"
+          ],
+          "answer": 1,
+          "explain": "Negative present simple with we: do not + verb. → We do not waste water.",
+          "feedback": {
+            "correct": "Correct!",
+            "wrong": "Look at the subject and the time words, then try again."
+          }
+        }
+      ]
+    }
+  ]
+}

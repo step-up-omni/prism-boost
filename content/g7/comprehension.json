@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "skill": "comprehension",
+  "title": {
+    "en": "Reading Comprehension",
+    "ar": "الفهم القرائي"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question, then find the sentence in the text that answers it.",
+      "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
+    },
+    {
+      "en": "Some answers use different words from the text. Think about the meaning.",
+      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "text": "Hamad has a small garden. He waters the plants every morning."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What does Hamad have?",
+          "options": [
+            "A garden",
+            "A shop",
+            "A bike"
+          ],
+          "answer": 0,
+          "explain": "The text says: “Hamad has a small garden.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What does Hamad have?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "When does he water the plants?",
+          "options": [
+            "At night",
+            "Every morning",
+            "On Fridays"
+          ],
+          "answer": 1,
+          "explain": "The text says: “He waters the plants every morning.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “When does he water the plants?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "text": "Sara finds a pencil in class. She gives it to her teacher because it is not hers."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What does Sara find?",
+          "options": [
+            "A ruler",
+            "A book",
+            "A pencil"
+          ],
+          "answer": 2,
+          "explain": "The text says: “Sara finds a pencil in class.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What does Sara find?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why does she give it to her teacher?",
+          "options": [
+            "It is broken",
+            "It is not hers",
+            "She needs a pen"
+          ],
+          "answer": 1,
+          "explain": "The text says: “She gives it to her teacher because it is not hers.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Why does she give it to her teacher?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "text": "The library is quiet. Yusuf chooses a book about animals and sits down to read. He returns the book before he leaves."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Where is Yusuf?",
+          "options": [
+            "At a library",
+            "At a market",
+            "At a park"
+          ],
+          "answer": 0,
+          "explain": "The text says: “The library is quiet. Yusuf chooses a book about animals and sits down to read.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Where is Yusuf?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What does Yusuf do before leaving?",
+          "options": [
+            "Buys a book",
+            "Returns the book",
+            "Feeds animals"
+          ],
+          "answer": 1,
+          "explain": "The text says: “He returns the book before he leaves.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What does Yusuf do before leaving?”"
+          }
+        }
+      ]
+    }
+  ]
+}

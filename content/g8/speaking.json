@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "skill": "speaking",
+  "title": {
+    "en": "Speaking",
+    "ar": "التحدث"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Listen to the model, then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+    },
+    {
+      "en": "You can change the words to talk about yourself. There is no single right answer.",
+      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Describe something you did yesterday.",
+          "model": "Yesterday, I visited my grandfather.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Ask about a past activity.",
+          "model": "What did you do yesterday?",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Give directions to a library.",
+          "model": "Go straight and turn left.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Ask for directions politely.",
+          "model": "Excuse me, where is the library?",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Suggest a way to save water.",
+          "model": "We should turn off the tap after washing our hands.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Explain why reading is useful.",
+          "model": "Reading helps us learn new words and ideas.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    }
+  ]
+}

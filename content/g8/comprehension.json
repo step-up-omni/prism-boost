@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "skill": "comprehension",
+  "title": {
+    "en": "Reading Comprehension",
+    "ar": "الفهم القرائي"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question, then find the sentence in the text that answers it.",
+      "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
+    },
+    {
+      "en": "Some answers use different words from the text. Think about the meaning.",
+      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "text": "Last Saturday, Salem visited his grandfather. They talked about traditional boats and life near the sea."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Who did Salem visit?",
+          "options": [
+            "His uncle",
+            "His grandfather",
+            "His teacher"
+          ],
+          "answer": 1,
+          "explain": "The text says: “Last Saturday, Salem visited his grandfather.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Who did Salem visit?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What did they talk about?",
+          "options": [
+            "Traditional boats",
+            "New cars",
+            "School tests"
+          ],
+          "answer": 0,
+          "explain": "The text says: “They talked about traditional boats and life near the sea.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What did they talk about?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "text": "A class collected used paper for recycling. Each group brought a box. By the end of the week, they had filled six boxes."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Why did the class collect paper?",
+          "options": [
+            "To sell books",
+            "To recycle it",
+            "To draw pictures"
+          ],
+          "answer": 1,
+          "explain": "The text says: “A class collected used paper for recycling.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Why did the class collect paper?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "How many boxes were filled?",
+          "options": [
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "answer": 2,
+          "explain": "The text says: “By the end of the week, they had filled six boxes.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “How many boxes were filled?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "text": "Aisha wanted to finish her project quickly, but she noticed a mistake. She checked her work again and corrected it before handing it in."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What did Aisha notice?",
+          "options": [
+            "A mistake",
+            "A missing bag",
+            "A new lesson"
+          ],
+          "answer": 0,
+          "explain": "The text says: “Aisha wanted to finish her project quickly, but she noticed a mistake.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What did Aisha notice?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "Which quality did she show?",
+          "options": [
+            "Carelessness",
+            "Patience and care",
+            "Anger"
+          ],
+          "answer": 1,
+          "explain": "The text says: “She checked her work again and corrected it.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Which quality did she show?”"
+          }
+        }
+      ]
+    }
+  ]
+}

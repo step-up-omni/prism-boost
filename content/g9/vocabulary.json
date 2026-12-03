@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "vocabulary",
+  "title": {
+    "en": "Vocabulary",
+    "ar": "المفردات"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Use the words around a new word to guess its meaning.",
+      "ar": "استعن بالكلمات المحيطة بالكلمة الجديدة لتخمين معناها."
+    },
+    {
+      "en": "Say the new word in your own sentence to remember it.",
+      "ar": "استخدم الكلمة الجديدة في جملة من عندك لتتذكرها."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "match",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "benefit",
+              "advantage"
+            ],
+            [
+              "challenge",
+              "difficult task"
+            ],
+            [
+              "improve",
+              "make better"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "Learning a new skill can be a ___.",
+          "options": [
+            "challenge",
+            "bottle",
+            "window"
+          ],
+          "answer": 0,
+          "explain": "Learning a new skill can be a challenge. (challenge = a difficult task)",
+          "feedback": {
+            "correct": "Great word choice!",
+            "wrong": "Read the whole sentence. Which word makes sense?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "match",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "responsible",
+              "acting with care"
+            ],
+            [
+              "efficient",
+              "working well without waste"
+            ],
+            [
+              "accurate",
+              "correct and exact"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "An ___ method saves time.",
+          "options": [
+            "empty",
+            "efficient",
+            "ancient"
+          ],
+          "answer": 1,
+          "explain": "An efficient method saves time. (efficient = working well without waste)",
+          "feedback": {
+            "correct": "Great word choice!",
+            "wrong": "Read the whole sentence. Which word makes sense?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "match",
+          "prompt": "Match each word with its meaning.",
+          "pairs": [
+            [
+              "preserve",
+              "keep in good condition"
+            ],
+            [
+              "contribute",
+              "give help or support"
+            ],
+            [
+              "heritage",
+              "traditions from the past"
+            ]
+          ]
+        },
+        {
+          "type": "mcq",
+          "prompt": "We should ___ our cultural heritage.",
+          "options": [
+            "ignore",
+            "damage",
+            "preserve"
+          ],
+          "answer": 2,
+          "explain": "We should preserve our cultural heritage. (preserve = keep in good condition)",
+          "feedback": {
+            "correct": "Great word choice!",
+            "wrong": "Read the whole sentence. Which word makes sense?"
+          }
+        }
+      ]
+    }
+  ]
+}

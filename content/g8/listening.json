@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 8,
+  "skill": "listening",
+  "title": {
+    "en": "Listening",
+    "ar": "الاستماع"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question first, so you know what to listen for.",
+      "ar": "اقرأ السؤال أولًا لتعرف ما الذي تبحث عنه أثناء الاستماع."
+    },
+    {
+      "en": "Listen for key words such as names, times and places. You can listen again.",
+      "ar": "انتبه للكلمات المفتاحية مثل الأسماء والأوقات والأماكن، ويمكنك إعادة الاستماع."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "audioText": "Fahad visited the library yesterday. He borrowed a book about the sea."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Where did Fahad go?",
+          "options": [
+            "A library",
+            "A beach",
+            "A shop"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “Fahad visited the library yesterday.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Where did Fahad go?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the book about?",
+          "options": [
+            "Space",
+            "The sea",
+            "Food"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “He borrowed a book about the sea.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “What was the book about?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "audioText": "Noura is preparing for a school project. She needs paper and coloured pencils. Her sister offers to help."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What is Noura preparing?",
+          "options": [
+            "A meal",
+            "A school project",
+            "A trip"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “Noura is preparing for a school project.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “What is Noura preparing?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "Who offers to help?",
+          "options": [
+            "Her teacher",
+            "Her friend",
+            "Her sister"
+          ],
+          "answer": 2,
+          "explain": "The recording says: “Her sister offers to help.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Who offers to help?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "audioText": "The school trip was planned for Tuesday, but the weather was windy. The teacher moved it to Thursday."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Why was the trip moved?",
+          "options": [
+            "It was windy",
+            "The bus was full",
+            "It was late"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “The school trip was planned for Tuesday, but the weather was windy.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Why was the trip moved?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "When is the new trip?",
+          "options": [
+            "Monday",
+            "Thursday",
+            "Tuesday"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “The teacher moved it to Thursday.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “When is the new trip?”"
+          }
+        }
+      ]
+    }
+  ]
+}

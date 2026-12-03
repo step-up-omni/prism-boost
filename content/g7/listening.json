@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "skill": "listening",
+  "title": {
+    "en": "Listening",
+    "ar": "الاستماع"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question first, so you know what to listen for.",
+      "ar": "اقرأ السؤال أولًا لتعرف ما الذي تبحث عنه أثناء الاستماع."
+    },
+    {
+      "en": "Listen for key words such as names, times and places. You can listen again.",
+      "ar": "انتبه للكلمات المفتاحية مثل الأسماء والأوقات والأماكن، ويمكنك إعادة الاستماع."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "audioText": "Ali goes to school by bus. His bag is blue."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "How does Ali go to school?",
+          "options": [
+            "By car",
+            "By bus",
+            "On foot"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “Ali goes to school by bus.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “How does Ali go to school?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What colour is his bag?",
+          "options": [
+            "Blue",
+            "Green",
+            "Red"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “His bag is blue.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “What colour is his bag?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "audioText": "Mariam helps her family after school. She puts the books on a shelf."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "When does Mariam help?",
+          "options": [
+            "Before school",
+            "At night",
+            "After school"
+          ],
+          "answer": 2,
+          "explain": "The recording says: “Mariam helps her family after school.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “When does Mariam help?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "Where does she put the books?",
+          "options": [
+            "On a shelf",
+            "In a bag",
+            "On the floor"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “She puts the books on a shelf.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Where does she put the books?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "audioText": "Omar wants to play football. It is very hot outside, so he waits until the evening."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Why does Omar wait?",
+          "options": [
+            "He is tired",
+            "It is hot",
+            "He has no ball"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “It is very hot outside, so he waits until the evening.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Why does Omar wait?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "When will he play?",
+          "options": [
+            "In the evening",
+            "At noon",
+            "In the morning"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “He waits until the evening.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “When will he play?”"
+          }
+        }
+      ]
+    }
+  ]
+}

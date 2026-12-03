@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "listening",
+  "title": {
+    "en": "Listening",
+    "ar": "الاستماع"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question first, so you know what to listen for.",
+      "ar": "اقرأ السؤال أولًا لتعرف ما الذي تبحث عنه أثناء الاستماع."
+    },
+    {
+      "en": "Listen for key words such as names, times and places. You can listen again.",
+      "ar": "انتبه للكلمات المفتاحية مثل الأسماء والأوقات والأماكن، ويمكنك إعادة الاستماع."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "audioText": "The school is organising a book fair on Wednesday. Students can bring books to exchange with classmates."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "When is the fair?",
+          "options": [
+            "Wednesday",
+            "Thursday",
+            "Sunday"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “The school is organising a book fair on Wednesday.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “When is the fair?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What can students exchange?",
+          "options": [
+            "Uniforms",
+            "Books",
+            "Phones"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “Students can bring books to exchange with classmates.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “What can students exchange?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "audioText": "Khalid planned to cycle to the park, but his bicycle had a flat tyre. He walked instead and arrived ten minutes late."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Why did Khalid walk?",
+          "options": [
+            "The park was closed",
+            "His bicycle had a flat tyre",
+            "He lost his shoes"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “Khalid planned to cycle to the park, but his bicycle had a flat tyre.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Why did Khalid walk?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "How late was he?",
+          "options": [
+            "Five minutes",
+            "Twenty minutes",
+            "Ten minutes"
+          ],
+          "answer": 2,
+          "explain": "The recording says: “He walked instead and arrived ten minutes late.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “How late was he?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "audioText": "A group of students designed posters to encourage recycling. They used clear pictures because they wanted younger students to understand the message."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What did the students design?",
+          "options": [
+            "Posters",
+            "Bags",
+            "Bicycles"
+          ],
+          "answer": 0,
+          "explain": "The recording says: “A group of students designed posters to encourage recycling.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “What did the students design?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "Why did they use clear pictures?",
+          "options": [
+            "To save time",
+            "To help younger students understand",
+            "To hide the message"
+          ],
+          "answer": 1,
+          "explain": "The recording says: “They used clear pictures because they wanted younger students to understand the message.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Listen again and find the words that answer: “Why did they use clear pictures?”"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "comprehension",
+  "title": {
+    "en": "Reading Comprehension",
+    "ar": "الفهم القرائي"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Read the question, then find the sentence in the text that answers it.",
+      "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
+    },
+    {
+      "en": "Some answers use different words from the text. Think about the meaning.",
+      "ar": "قد تأتي الإجابة بكلمات مختلفة عن كلمات النص؛ فكّر في المعنى."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "passage": {
+        "text": "A school started a reading club to help students enjoy books. Members meet once a week and share their favourite stories."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "Why was the club started?",
+          "options": [
+            "To sell books",
+            "To encourage reading",
+            "To organise sport"
+          ],
+          "answer": 1,
+          "explain": "The text says: “A school started a reading club to help students enjoy books.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “Why was the club started?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "How often do members meet?",
+          "options": [
+            "Every day",
+            "Once a month",
+            "Once a week"
+          ],
+          "answer": 2,
+          "explain": "The text says: “Members meet once a week and share their favourite stories.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “How often do members meet?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "passage": {
+        "text": "Rashid used to leave his homework until late at night. He made a simple timetable and began completing tasks earlier. Now he has more time to rest."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What did Rashid change?",
+          "options": [
+            "His school",
+            "His study routine",
+            "His subjects"
+          ],
+          "answer": 1,
+          "explain": "The text says: “He made a simple timetable and began completing tasks earlier.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What did Rashid change?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the result?",
+          "options": [
+            "More time to rest",
+            "Less sleep",
+            "More homework"
+          ],
+          "answer": 0,
+          "explain": "The text says: “Now he has more time to rest.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What was the result?”"
+          }
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "passage": {
+        "text": "A coastal clean-up brought families together. Volunteers collected plastic bottles and sorted them for recycling. The organisers hoped the event would encourage people to reduce waste every day."
+      },
+      "items": [
+        {
+          "type": "mcq",
+          "prompt": "What did volunteers collect?",
+          "options": [
+            "Plastic bottles",
+            "Sea shells",
+            "Books"
+          ],
+          "answer": 0,
+          "explain": "The text says: “Volunteers collected plastic bottles and sorted them for recycling.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What did volunteers collect?”"
+          }
+        },
+        {
+          "type": "mcq",
+          "prompt": "What was the wider aim?",
+          "options": [
+            "To build houses",
+            "To encourage daily waste reduction",
+            "To sell food"
+          ],
+          "answer": 1,
+          "explain": "The text says: “The organisers hoped the event would encourage people to reduce waste every day.”",
+          "feedback": {
+            "correct": "Well done — you found the key information.",
+            "wrong": "Look at the text again and find the words that answer: “What was the wider aim?”"
+          }
+        }
+      ]
+    }
+  ]
+}

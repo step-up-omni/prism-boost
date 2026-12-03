@@ -31,7 +31,15 @@ If the file is missing or fails validation, the student sees «قريبًا» �
 | `passage` | optional `text`, `audioText` (read aloud by the browser), or `audioSrc` (file under `content/`). Listening sets require `audioText` or `audioSrc`. |
 
 Item types (the **Play** step, instant feedback):
-`mcq`, `true_false`, `gap_fill` (scored) · `order`, `match` (scored) · `speak` (model + optional speech recognition + self-check) · `write` (word count + checklist + model answer).
+`mcq`, `true_false`, `gap_fill` (scored) · `order`, `match` (scored) · `speak` (model + optional word matching + self-check) · `write` (word count + checklist + model answer).
+
+Optional on any item: `feedback: { "correct", "wrong" }` (the `wrong` text is shown as a hint before the second try) and `explain` (shown after the answer — quote the clue or state the rule, never just "Answer: X"). `tips`: on `speak`, short advice; on `write`, sentence starters the student can tap.
+
+Feedback and scoring: options are shuffled on every visit. `mcq` / `gap_fill` allow one more try after a hint (1 point first try, ½ point second try); `match` loses ¼ point per wrong pairing; `speak` and `write` are self-checked practice and are not scored. Stars: ≥85 % → 3, ≥60 % → 2, otherwise 1.
 
 ## Privacy
-No accounts, no tracking, no personal data. Links carry only grade and skill. Progress stars stay on the student's own device (localStorage).
+No accounts, no tracking, no personal data. Links carry only grade and skill. Progress stars stay on the student's own device (localStorage); written answers are never saved or sent.
+
+**Speaking:** the microphone tool is optional and starts only after the student reads a notice and taps «موافق، جرّب». The notice says that the browser sends the voice to its own speech service (e.g. Google or Apple) to turn it into text, and that Prism Boost does not record or store it. The result is shown as *words recognised out of the model's words* — it is rough word matching, **not** a pronunciation assessment, and it does not affect stars.
+
+**Achievement card:** a PNG drawn on the device with grade, skill and stars only (no name, no score details, no link parameters).

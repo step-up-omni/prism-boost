@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "grade": 7,
+  "skill": "speaking",
+  "title": {
+    "en": "Speaking",
+    "ar": "التحدث"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Listen to the model, then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+    },
+    {
+      "en": "You can change the words to talk about yourself. There is no single right answer.",
+      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Introduce yourself using a made-up name.",
+          "model": "My name is Ali.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Say your age using a made-up age.",
+          "model": "I am twelve years old.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Ask for a pencil politely.",
+          "model": "May I borrow a pencil, please?",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Thank someone.",
+          "model": "Thank you for your help.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Describe a daily habit.",
+          "model": "I read a book every evening.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Say how you help at home.",
+          "model": "I help my family by tidying my room.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "grade": 9,
+  "skill": "speaking",
+  "title": {
+    "en": "Speaking",
+    "ar": "التحدث"
+  },
+  "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+  "status": "draft",
+  "learn": [
+    {
+      "en": "Listen to the model, then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+    },
+    {
+      "en": "You can change the words to talk about yourself. There is no single right answer.",
+      "ar": "يمكنك تغيير الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+    }
+  ],
+  "sets": [
+    {
+      "id": "level-1",
+      "level": 1,
+      "title": {
+        "en": "Start",
+        "ar": "انطلق"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Describe a useful habit and give a reason.",
+          "model": "I plan my homework because it helps me save time.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Express an opinion about reading.",
+          "model": "I think reading is useful because it improves vocabulary.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-2",
+      "level": 2,
+      "title": {
+        "en": "Grow",
+        "ar": "تقدّم"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Explain a simple problem and solution.",
+          "model": "Our classroom has too much rubbish, so we should use recycling bins.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Make a polite suggestion.",
+          "model": "Why don't we organise a school clean-up?",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "level-3",
+      "level": 3,
+      "title": {
+        "en": "Rise",
+        "ar": "ارتقِ"
+      },
+      "items": [
+        {
+          "type": "speak",
+          "prompt": "Give a short recommendation about protecting the environment.",
+          "model": "We should reuse bags and save water. These small actions help protect the environment.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        },
+        {
+          "type": "speak",
+          "prompt": "Describe a goal and how to achieve it.",
+          "model": "I want to improve my English. I will practise speaking and reading every day.",
+          "tips": [
+            "Listen to the model, then say it slowly.",
+            "Change the words to talk about yourself if you like.",
+            "Your voice is not recorded or saved."
+          ]
+        }
+      ]
+    }
+  ]
+}

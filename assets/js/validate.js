@@ -43,6 +43,8 @@ export function validatePack(pack, expect = {}) {
       if (it.type === "match") {
         if (!Array.isArray(it.pairs) || it.pairs.length < 2 || !it.pairs.every((x) => Array.isArray(x) && x.length === 2 && x.every(isStr))) e.push(`${p}.pairs needs 2+ [left, right] pairs`);
       }
+      if (it.feedback != null && !(typeof it.feedback === "object" && ["correct", "wrong"].every((k) => it.feedback[k] == null || isStr(it.feedback[k])))) e.push(`${p}.feedback must be {correct?, wrong?} strings`);
+      if (it.tips != null && !(Array.isArray(it.tips) && it.tips.length && it.tips.every(isStr))) e.push(`${p}.tips must be a non-empty array of strings`);
       if (it.type === "speak" && !isStr(it.model)) e.push(`${p}.model (sentence to say) is required`);
       if (it.type === "write") {
         if (!Array.isArray(it.checklist) || !it.checklist.length) e.push(`${p}.checklist is required`);
