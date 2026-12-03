@@ -1,0 +1,2081 @@
+[
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "listening",
+    "title": {
+      "en": "Listening",
+      "ar": "الاستماع"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen for key words. Listen again if you need to.",
+        "ar": "استمع إلى الكلمات المفتاحية، وأعد الاستماع عند الحاجة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "audioText": "Ali goes to school by bus. His bag is blue."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "How does Ali go to school?",
+            "options": [
+              "By car",
+              "By bus",
+              "On foot"
+            ],
+            "answer": 1,
+            "explain": "Answer: By bus."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What colour is his bag?",
+            "options": [
+              "Blue",
+              "Green",
+              "Red"
+            ],
+            "answer": 0,
+            "explain": "Answer: Blue."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "audioText": "Mariam helps her mother after school. She puts the books on a shelf."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "When does Mariam help?",
+            "options": [
+              "Before school",
+              "At night",
+              "After school"
+            ],
+            "answer": 2,
+            "explain": "Answer: After school."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Where does she put the books?",
+            "options": [
+              "On a shelf",
+              "In a bag",
+              "On the floor"
+            ],
+            "answer": 0,
+            "explain": "Answer: On a shelf."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "audioText": "Omar wants to play football. It is very hot outside, so he waits until the evening."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Why does Omar wait?",
+            "options": [
+              "He is tired",
+              "It is hot",
+              "He has no ball"
+            ],
+            "answer": 1,
+            "explain": "Answer: It is hot."
+          },
+          {
+            "type": "mcq",
+            "prompt": "When will he play?",
+            "options": [
+              "In the evening",
+              "At noon",
+              "In the morning"
+            ],
+            "answer": 0,
+            "explain": "Answer: In the evening."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "comprehension",
+    "title": {
+      "en": "Reading comprehension",
+      "ar": "الفهم القرائي"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Read the question, then find the clue in the text.",
+        "ar": "اقرأ السؤال ثم ابحث عن الدليل في النص."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "text": "Hamad has a small garden. He waters the plants every morning."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What does Hamad have?",
+            "options": [
+              "A garden",
+              "A shop",
+              "A bike"
+            ],
+            "answer": 0,
+            "explain": "Answer: A garden."
+          },
+          {
+            "type": "mcq",
+            "prompt": "When does he water the plants?",
+            "options": [
+              "At night",
+              "Every morning",
+              "On Fridays"
+            ],
+            "answer": 1,
+            "explain": "Answer: Every morning."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "text": "Sara finds a pencil in class. She gives it to her teacher because it is not hers."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What does Sara find?",
+            "options": [
+              "A ruler",
+              "A book",
+              "A pencil"
+            ],
+            "answer": 2,
+            "explain": "Answer: A pencil."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Why does she give it to her teacher?",
+            "options": [
+              "It is broken",
+              "It is not hers",
+              "She needs a pen"
+            ],
+            "answer": 1,
+            "explain": "Answer: It is not hers."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "text": "The library is quiet. Yusuf chooses a book about animals and sits down to read. He returns the book before he leaves."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Where is Yusuf?",
+            "options": [
+              "At a library",
+              "At a market",
+              "At a park"
+            ],
+            "answer": 0,
+            "explain": "Answer: At a library."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What does Yusuf do before leaving?",
+            "options": [
+              "Buys a book",
+              "Returns the book",
+              "Feeds animals"
+            ],
+            "answer": 1,
+            "explain": "Answer: Returns the book."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "vocabulary",
+    "title": {
+      "en": "Vocabulary",
+      "ar": "المفردات"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Use the meaning and the words around a new word.",
+        "ar": "استعن بالمعنى والكلمات المحيطة بالكلمة الجديدة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "clean",
+                "dirty"
+              ],
+              [
+                "help",
+                "assist"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "A person who is not late is ___.",
+            "options": [
+              "early",
+              "dirty",
+              "hungry"
+            ],
+            "answer": 0,
+            "explain": "A person who is not late is early."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "borrow",
+                "take and return"
+              ],
+              [
+                "return",
+                "give back"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "I ___ a book from the library.",
+            "options": [
+              "cook",
+              "borrow",
+              "wash"
+            ],
+            "answer": 1,
+            "explain": "I borrow a book from the library."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "careful",
+                "taking care"
+              ],
+              [
+                "quiet",
+                "not noisy"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "Please be ___ in the library.",
+            "options": [
+              "noisy",
+              "quiet",
+              "wet"
+            ],
+            "answer": 1,
+            "explain": "Please be quiet in the library."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "grammar",
+    "title": {
+      "en": "Grammar",
+      "ar": "القواعد"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Look at the subject, time words and sentence pattern.",
+        "ar": "انتبه إلى الفاعل وكلمات الزمن وتركيب الجملة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "I ___ a student.",
+            "options": [
+              "am",
+              "is",
+              "are"
+            ],
+            "answer": 0,
+            "explain": "I am a student."
+          },
+          {
+            "type": "mcq",
+            "prompt": "She ___ my sister.",
+            "options": [
+              "are",
+              "am",
+              "is"
+            ],
+            "answer": 2,
+            "explain": "She is my sister."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "He ___ football on Fridays.",
+            "options": [
+              "play",
+              "plays",
+              "playing"
+            ],
+            "answer": 1,
+            "explain": "He plays football on Fridays."
+          },
+          {
+            "type": "mcq",
+            "prompt": "They ___ English every day.",
+            "options": [
+              "study",
+              "studies",
+              "studying"
+            ],
+            "answer": 0,
+            "explain": "They study English every day."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "There ___ two books on the desk.",
+            "options": [
+              "is",
+              "are",
+              "am"
+            ],
+            "answer": 1,
+            "explain": "There are two books on the desk."
+          },
+          {
+            "type": "mcq",
+            "prompt": "We ___ not waste water.",
+            "options": [
+              "does",
+              "do",
+              "is"
+            ],
+            "answer": 1,
+            "explain": "We do not waste water."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "speaking",
+    "title": {
+      "en": "Speaking",
+      "ar": "التحدث"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen to the model, then say your own answer slowly and clearly.",
+        "ar": "استمع إلى النموذج ثم قل إجابتك بهدوء ووضوح."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Introduce yourself using a made-up name.",
+            "model": "My name is Ali.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Say your age using a made-up age.",
+            "model": "I am twelve years old.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Ask for a pencil politely.",
+            "model": "May I borrow a pencil, please?",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Thank someone.",
+            "model": "Thank you for your help.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Describe a daily habit.",
+            "model": "I read a book every evening.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Say how you help at home.",
+            "model": "I help my family by tidying my room.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 7,
+    "skill": "writing-prompt",
+    "title": {
+      "en": "Writing",
+      "ar": "الكتابة"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Plan your idea. Write clearly, then check capitals, spelling and punctuation.",
+        "ar": "خطط لفكرتك، ثم اكتب بوضوح وراجع الحروف الكبيرة والإملاء وعلامات الترقيم."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write a sentence about a school bag.",
+            "minWords": 5,
+            "model": "My school bag is blue.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write a sentence about your classroom.",
+            "minWords": 5,
+            "model": "My classroom is clean and bright.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write two sentences about helping at home.",
+            "minWords": 10,
+            "model": "I help my family at home. I tidy my room every day.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write two sentences about a healthy habit.",
+            "minWords": 10,
+            "model": "I drink water every day. I eat fruit after lunch.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write three sentences about a good friend.",
+            "minWords": 15,
+            "model": "My friend is kind and helpful. We study together after school. We always share our books.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write three sentences about a school day.",
+            "minWords": 15,
+            "model": "I go to school early. I listen to my teachers. I enjoy reading with my friends.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "listening",
+    "title": {
+      "en": "Listening",
+      "ar": "الاستماع"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen for key words. Listen again if you need to.",
+        "ar": "استمع إلى الكلمات المفتاحية، وأعد الاستماع عند الحاجة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "audioText": "Fahad visited the library yesterday. He borrowed a book about the sea."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Where did Fahad go?",
+            "options": [
+              "A library",
+              "A beach",
+              "A shop"
+            ],
+            "answer": 0,
+            "explain": "Answer: A library."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What was the book about?",
+            "options": [
+              "Space",
+              "The sea",
+              "Food"
+            ],
+            "answer": 1,
+            "explain": "Answer: The sea."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "audioText": "Noura is preparing for a school project. She needs paper and coloured pencils. Her sister offers to help."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What is Noura preparing?",
+            "options": [
+              "A meal",
+              "A school project",
+              "A trip"
+            ],
+            "answer": 1,
+            "explain": "Answer: A school project."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Who offers to help?",
+            "options": [
+              "Her teacher",
+              "Her friend",
+              "Her sister"
+            ],
+            "answer": 2,
+            "explain": "Answer: Her sister."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "audioText": "The school trip was planned for Tuesday, but the weather was windy. The teacher moved it to Thursday."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Why was the trip moved?",
+            "options": [
+              "It was windy",
+              "The bus was full",
+              "It was late"
+            ],
+            "answer": 0,
+            "explain": "Answer: It was windy."
+          },
+          {
+            "type": "mcq",
+            "prompt": "When is the new trip?",
+            "options": [
+              "Monday",
+              "Thursday",
+              "Tuesday"
+            ],
+            "answer": 1,
+            "explain": "Answer: Thursday."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "comprehension",
+    "title": {
+      "en": "Reading comprehension",
+      "ar": "الفهم القرائي"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Read the question, then find the clue in the text.",
+        "ar": "اقرأ السؤال ثم ابحث عن الدليل في النص."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "text": "Last Saturday, Salem visited his grandfather. They talked about traditional boats and life near the sea."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Who did Salem visit?",
+            "options": [
+              "His uncle",
+              "His grandfather",
+              "His teacher"
+            ],
+            "answer": 1,
+            "explain": "Answer: His grandfather."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What did they talk about?",
+            "options": [
+              "Traditional boats",
+              "New cars",
+              "School tests"
+            ],
+            "answer": 0,
+            "explain": "Answer: Traditional boats."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "text": "A class collected used paper for recycling. Each group brought a box. By the end of the week, they had filled six boxes."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Why did the class collect paper?",
+            "options": [
+              "To sell books",
+              "To recycle it",
+              "To draw pictures"
+            ],
+            "answer": 1,
+            "explain": "Answer: To recycle it."
+          },
+          {
+            "type": "mcq",
+            "prompt": "How many boxes were filled?",
+            "options": [
+              "Four",
+              "Five",
+              "Six"
+            ],
+            "answer": 2,
+            "explain": "Answer: Six."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "text": "Aisha wanted to finish her project quickly, but she noticed a mistake. She checked her work again and corrected it before handing it in."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What did Aisha notice?",
+            "options": [
+              "A mistake",
+              "A missing bag",
+              "A new lesson"
+            ],
+            "answer": 0,
+            "explain": "Answer: A mistake."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Which quality did she show?",
+            "options": [
+              "Carelessness",
+              "Patience and care",
+              "Anger"
+            ],
+            "answer": 1,
+            "explain": "Answer: Patience and care."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "vocabulary",
+    "title": {
+      "en": "Vocabulary",
+      "ar": "المفردات"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Use the meaning and the words around a new word.",
+        "ar": "استعن بالمعنى والكلمات المحيطة بالكلمة الجديدة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "repair",
+                "fix"
+              ],
+              [
+                "protect",
+                "keep safe"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "We should ___ trees from damage.",
+            "options": [
+              "protect",
+              "break",
+              "forget"
+            ],
+            "answer": 0,
+            "explain": "We should protect trees from damage."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "journey",
+                "trip"
+              ],
+              [
+                "arrive",
+                "reach a place"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "The bus will ___ at eight.",
+            "options": [
+              "repair",
+              "arrive",
+              "collect"
+            ],
+            "answer": 1,
+            "explain": "The bus will arrive at eight."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "reduce",
+                "make less"
+              ],
+              [
+                "reuse",
+                "use again"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "We can ___ waste by using fewer bags.",
+            "options": [
+              "increase",
+              "reduce",
+              "hide"
+            ],
+            "answer": 1,
+            "explain": "We can reduce waste by using fewer bags."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "grammar",
+    "title": {
+      "en": "Grammar",
+      "ar": "القواعد"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Look at the subject, time words and sentence pattern.",
+        "ar": "انتبه إلى الفاعل وكلمات الزمن وتركيب الجملة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Yesterday, I ___ my uncle.",
+            "options": [
+              "visit",
+              "visited",
+              "visits"
+            ],
+            "answer": 1,
+            "explain": "Yesterday, I visited my uncle."
+          },
+          {
+            "type": "mcq",
+            "prompt": "They ___ to the park last week.",
+            "options": [
+              "went",
+              "go",
+              "goes"
+            ],
+            "answer": 0,
+            "explain": "They went to the park last week."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "This book is ___ than that one.",
+            "options": [
+              "interesting",
+              "more interesting",
+              "most interesting"
+            ],
+            "answer": 1,
+            "explain": "This book is more interesting than that one."
+          },
+          {
+            "type": "mcq",
+            "prompt": "A bus is ___ than a bicycle.",
+            "options": [
+              "large",
+              "largest",
+              "larger"
+            ],
+            "answer": 2,
+            "explain": "A bus is larger than a bicycle."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "You ___ wear a seat belt in a car.",
+            "options": [
+              "must",
+              "must not",
+              "are"
+            ],
+            "answer": 0,
+            "explain": "You must wear a seat belt in a car."
+          },
+          {
+            "type": "mcq",
+            "prompt": "If it rains, we ___ stay indoors.",
+            "options": [
+              "was",
+              "will",
+              "did"
+            ],
+            "answer": 1,
+            "explain": "If it rains, we will stay indoors."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "speaking",
+    "title": {
+      "en": "Speaking",
+      "ar": "التحدث"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen to the model, then say your own answer slowly and clearly.",
+        "ar": "استمع إلى النموذج ثم قل إجابتك بهدوء ووضوح."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Describe something you did yesterday.",
+            "model": "Yesterday, I visited my grandfather.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Ask about a past activity.",
+            "model": "What did you do yesterday?",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Give directions to a library.",
+            "model": "Go straight and turn left.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Ask for directions politely.",
+            "model": "Excuse me, where is the library?",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Suggest a way to save water.",
+            "model": "We should turn off the tap after washing our hands.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Explain why reading is useful.",
+            "model": "Reading helps us learn new words and ideas.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 8,
+    "skill": "writing-prompt",
+    "title": {
+      "en": "Writing",
+      "ar": "الكتابة"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Plan your idea. Write clearly, then check capitals, spelling and punctuation.",
+        "ar": "خطط لفكرتك، ثم اكتب بوضوح وراجع الحروف الكبيرة والإملاء وعلامات الترقيم."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write a sentence about yesterday.",
+            "minWords": 6,
+            "model": "Yesterday, I helped my brother with homework.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write a sentence comparing two objects.",
+            "minWords": 6,
+            "model": "A school bus is larger than a car.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write two sentences about saving water.",
+            "minWords": 12,
+            "model": "We should turn off the tap. We can also use less water when washing.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write two sentences about a family visit.",
+            "minWords": 12,
+            "model": "Last Friday, we visited our grandparents. We talked together and helped prepare lunch.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write a short paragraph about keeping school clean.",
+            "minWords": 20,
+            "model": "Our school should be clean and tidy. We can put rubbish in bins and recycle paper. Everyone can help to protect our school.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write a short paragraph about a useful hobby.",
+            "minWords": 20,
+            "model": "Reading is my favourite hobby. I read short stories in my free time. Reading helps me learn new words and understand new ideas.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "listening",
+    "title": {
+      "en": "Listening",
+      "ar": "الاستماع"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen for key words. Listen again if you need to.",
+        "ar": "استمع إلى الكلمات المفتاحية، وأعد الاستماع عند الحاجة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "audioText": "The school is organising a book fair on Wednesday. Students can bring books to exchange with classmates."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "When is the fair?",
+            "options": [
+              "Wednesday",
+              "Thursday",
+              "Sunday"
+            ],
+            "answer": 0,
+            "explain": "Answer: Wednesday."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What can students exchange?",
+            "options": [
+              "Uniforms",
+              "Books",
+              "Phones"
+            ],
+            "answer": 1,
+            "explain": "Answer: Books."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "audioText": "Khalid planned to cycle to the park, but his bicycle had a flat tyre. He walked instead and arrived ten minutes late."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Why did Khalid walk?",
+            "options": [
+              "The park was closed",
+              "His bicycle had a flat tyre",
+              "He lost his shoes"
+            ],
+            "answer": 1,
+            "explain": "Answer: His bicycle had a flat tyre."
+          },
+          {
+            "type": "mcq",
+            "prompt": "How late was he?",
+            "options": [
+              "Five minutes",
+              "Twenty minutes",
+              "Ten minutes"
+            ],
+            "answer": 2,
+            "explain": "Answer: Ten minutes."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "audioText": "A group of students designed posters to encourage recycling. They used clear pictures because they wanted younger students to understand the message."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What did the students design?",
+            "options": [
+              "Posters",
+              "Bags",
+              "Bicycles"
+            ],
+            "answer": 0,
+            "explain": "Answer: Posters."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Why did they use clear pictures?",
+            "options": [
+              "To save time",
+              "To help younger students understand",
+              "To hide the message"
+            ],
+            "answer": 1,
+            "explain": "Answer: To help younger students understand."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "comprehension",
+    "title": {
+      "en": "Reading comprehension",
+      "ar": "الفهم القرائي"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Read the question, then find the clue in the text.",
+        "ar": "اقرأ السؤال ثم ابحث عن الدليل في النص."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "passage": {
+          "text": "A school started a reading club to help students enjoy books. Members meet once a week and share their favourite stories."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "Why was the club started?",
+            "options": [
+              "To sell books",
+              "To encourage reading",
+              "To organise sport"
+            ],
+            "answer": 1,
+            "explain": "Answer: To encourage reading."
+          },
+          {
+            "type": "mcq",
+            "prompt": "How often do members meet?",
+            "options": [
+              "Every day",
+              "Once a month",
+              "Once a week"
+            ],
+            "answer": 2,
+            "explain": "Answer: Once a week."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "passage": {
+          "text": "Rashid used to leave his homework until late at night. He made a simple timetable and began completing tasks earlier. Now he has more time to rest."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What did Rashid change?",
+            "options": [
+              "His school",
+              "His study routine",
+              "His subjects"
+            ],
+            "answer": 1,
+            "explain": "Answer: His study routine."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What was the result?",
+            "options": [
+              "More time to rest",
+              "Less sleep",
+              "More homework"
+            ],
+            "answer": 0,
+            "explain": "Answer: More time to rest."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "passage": {
+          "text": "A coastal clean-up brought families together. Volunteers collected plastic bottles and sorted them for recycling. The organisers hoped the event would encourage people to reduce waste every day."
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "What did volunteers collect?",
+            "options": [
+              "Plastic bottles",
+              "Sea shells",
+              "Books"
+            ],
+            "answer": 0,
+            "explain": "Answer: Plastic bottles."
+          },
+          {
+            "type": "mcq",
+            "prompt": "What was the wider aim?",
+            "options": [
+              "To build houses",
+              "To encourage daily waste reduction",
+              "To sell food"
+            ],
+            "answer": 1,
+            "explain": "Answer: To encourage daily waste reduction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "vocabulary",
+    "title": {
+      "en": "Vocabulary",
+      "ar": "المفردات"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Use the meaning and the words around a new word.",
+        "ar": "استعن بالمعنى والكلمات المحيطة بالكلمة الجديدة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "benefit",
+                "advantage"
+              ],
+              [
+                "challenge",
+                "difficult task"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "Learning a new skill can be a ___.",
+            "options": [
+              "challenge",
+              "bottle",
+              "journey"
+            ],
+            "answer": 0,
+            "explain": "Learning a new skill can be a challenge."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "responsible",
+                "acting with care"
+              ],
+              [
+                "efficient",
+                "working well without waste"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "An ___ method saves time.",
+            "options": [
+              "empty",
+              "efficient",
+              "ancient"
+            ],
+            "answer": 1,
+            "explain": "An efficient method saves time."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "match",
+            "prompt": "Match the words and meanings.",
+            "pairs": [
+              [
+                "preserve",
+                "keep in good condition"
+              ],
+              [
+                "contribute",
+                "give help or support"
+              ]
+            ]
+          },
+          {
+            "type": "mcq",
+            "prompt": "We should ___ our cultural heritage.",
+            "options": [
+              "ignore",
+              "damage",
+              "preserve"
+            ],
+            "answer": 2,
+            "explain": "We should preserve our cultural heritage."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "grammar",
+    "title": {
+      "en": "Grammar",
+      "ar": "القواعد"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Look at the subject, time words and sentence pattern.",
+        "ar": "انتبه إلى الفاعل وكلمات الزمن وتركيب الجملة."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "I have ___ my homework.",
+            "options": [
+              "finish",
+              "finished",
+              "finishing"
+            ],
+            "answer": 1,
+            "explain": "I have finished my homework."
+          },
+          {
+            "type": "mcq",
+            "prompt": "She has ___ this book before.",
+            "options": [
+              "read",
+              "reads",
+              "reading"
+            ],
+            "answer": 0,
+            "explain": "She has read this book before."
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "The classroom ___ cleaned every day.",
+            "options": [
+              "are",
+              "is",
+              "be"
+            ],
+            "answer": 1,
+            "explain": "The classroom is cleaned every day."
+          },
+          {
+            "type": "mcq",
+            "prompt": "These books ___ written in English.",
+            "options": [
+              "is",
+              "am",
+              "are"
+            ],
+            "answer": 2,
+            "explain": "These books are written in English."
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "mcq",
+            "prompt": "If we recycle more, we ___ reduce waste.",
+            "options": [
+              "will",
+              "were",
+              "did"
+            ],
+            "answer": 0,
+            "explain": "If we recycle more, we will reduce waste."
+          },
+          {
+            "type": "mcq",
+            "prompt": "Although he was tired, he ___ his work.",
+            "options": [
+              "finish",
+              "finished",
+              "finishing"
+            ],
+            "answer": 1,
+            "explain": "Although he was tired, he finished his work."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "speaking",
+    "title": {
+      "en": "Speaking",
+      "ar": "التحدث"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Listen to the model, then say your own answer slowly and clearly.",
+        "ar": "استمع إلى النموذج ثم قل إجابتك بهدوء ووضوح."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Describe a useful habit and give a reason.",
+            "model": "I plan my homework because it helps me save time.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Express an opinion about reading.",
+            "model": "I think reading is useful because it improves vocabulary.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Explain a simple problem and solution.",
+            "model": "Our classroom has too much rubbish, so we should use recycling bins.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Make a polite suggestion.",
+            "model": "Why don't we organise a school clean-up?",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "speak",
+            "prompt": "Give a short recommendation about protecting the environment.",
+            "model": "We should reuse bags and save water. These small actions help protect the environment.",
+            "tips": [
+              "Speak clearly. You may use your own words."
+            ]
+          },
+          {
+            "type": "speak",
+            "prompt": "Describe a goal and how to achieve it.",
+            "model": "I want to improve my English. I will practise speaking and reading every day.",
+            "tips": [
+              "Practise at your own pace."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "grade": 9,
+    "skill": "writing-prompt",
+    "title": {
+      "en": "Writing",
+      "ar": "الكتابة"
+    },
+    "curriculumRef": "Independent foundational English remediation; Term 1 support; not aligned to a specific national textbook.",
+    "status": "draft",
+    "learn": [
+      {
+        "en": "Plan your idea. Write clearly, then check capitals, spelling and punctuation.",
+        "ar": "خطط لفكرتك، ثم اكتب بوضوح وراجع الحروف الكبيرة والإملاء وعلامات الترقيم."
+      }
+    ],
+    "sets": [
+      {
+        "id": "level-1",
+        "level": 1,
+        "title": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write a sentence giving a reason for studying English.",
+            "minWords": 8,
+            "model": "I study English because it helps me communicate with others.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write a sentence suggesting a way to reduce waste.",
+            "minWords": 8,
+            "model": "We should reuse shopping bags to reduce plastic waste.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-2",
+        "level": 2,
+        "title": {
+          "en": "Grow",
+          "ar": "النمو"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write two or three sentences about managing time.",
+            "minWords": 15,
+            "model": "I make a list of my tasks each morning. I finish important work first and take short breaks.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write two or three sentences about teamwork.",
+            "minWords": 15,
+            "model": "Teamwork helps us solve problems together. We listen to each other and share tasks fairly.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "level-3",
+        "level": 3,
+        "title": {
+          "en": "Shine",
+          "ar": "التألق"
+        },
+        "items": [
+          {
+            "type": "write",
+            "prompt": "Write a short paragraph about protecting the environment.",
+            "minWords": 25,
+            "model": "We can protect the environment through simple daily actions. We should save water, reuse bags and recycle paper. If everyone helps, our community will become cleaner and healthier.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          },
+          {
+            "type": "write",
+            "prompt": "Write a short paragraph about improving your English.",
+            "minWords": 25,
+            "model": "I want to improve my English step by step. I will read short texts, listen carefully and practise new words. I will also ask my teacher for help when I need it.",
+            "checklist": [
+              "My ideas answer the task.",
+              "I checked spelling and punctuation."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
