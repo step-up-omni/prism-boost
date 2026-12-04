@@ -288,7 +288,7 @@ async function path(route) {
       const litNow = Math.round((doneNow / pack.sets.length) * 5);
       const earned = !viaText && (ev.status === "mastered" || ev.status === "self");   // only real progress refracts the light
       const rec = recommend(pack, prog);
-      const result = { grade, skill, session: set.id, status: ev.status, code: imp.code, attempt: newAttemptId(), ...summarise(records) };
+      const result = { grade, skill, session: set.id, status: ev.status, code: imp.code, fileKey: imp.fileKey, attempt: newAttemptId(), ...summarise(records) };
       const msg0 = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
       const msg = viaText ? "أكملت التدرّب بالبديل النصي — تدرّب بمساعدة النص." : msg0;
       const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
