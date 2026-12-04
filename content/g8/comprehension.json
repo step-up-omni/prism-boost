@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "Notices are short. Scan for dates, times, places and rules.",
-        "ar": "الإعلانات قصيرة؛ امسحها بعينك بحثًا عن التواريخ والأوقات والأماكن والقواعد.",
+        "ar": "تكون الإعلانات قصيرة عادةً. تصفّحها سريعًا بحثًا عن التواريخ والأوقات والأماكن والقواعد.",
         "example": "Swimming Club: Mondays, 3–4 p.m. Bring a swimming cap.",
         "more": "Scan = look quickly for one piece of information."
       },
@@ -54,7 +54,7 @@
           "type": "mcq",
           "prompt": "What must members bring?",
           "hint": "ابحث عن Bring.",
-          "explain": "The notice says: “Bring: a phone or a camera.”",
+          "explain": "The notice says to bring a camera or a phone if your school allows it.",
           "recovery": {
             "type": "mcq",
             "prompt": "Where is the chess club?",
@@ -70,7 +70,7 @@
             "answer": 1
           },
           "options": [
-            "a phone or camera",
+            "a camera, or a phone if the school allows it",
             "a laptop",
             "paint"
           ],
@@ -79,10 +79,10 @@
         },
         {
           "type": "true_false",
-          "prompt": "Students need their parents' permission to join.",
+          "prompt": "Students need permission from a parent or guardian to join.",
           "answer": true,
           "hint": "ابحث عن permission.",
-          "explain": "The notice says: “Permission form needed from parents.”",
+          "explain": "The notice asks you to bring a permission form signed by a parent or guardian.",
           "recovery": {
             "type": "mcq",
             "prompt": "Do students need to sign up?",
@@ -91,7 +91,7 @@
               "text": "Football trials: Grade 8 only. No sign-up needed."
             },
             "options": [
-              "Only Grade 7",
+              "Only if they are new to the school.",
               "No",
               "Yes"
             ],
@@ -117,7 +117,7 @@
         }
       ],
       "passage": {
-        "text": "PHOTOGRAPHY CLUB — Meets: Wednesdays, 2:30–3:30, Art Room. Bring: a phone or a camera. Permission form needed from parents. Learn to take great photos of nature and heritage sites!"
+        "text": "PHOTOGRAPHY CLUB — Meets: Wednesdays, 2.30–3.30 p.m., Art Room. Bring: a camera or a phone if your school allows it. Bring a permission form signed by a parent or guardian. Learn to take photos of nature and heritage sites!"
       }
     },
     {
@@ -161,12 +161,12 @@
             "prompt": "Which is the topic sentence?",
             "explain": "The first, general sentence is the topic sentence.",
             "passage": {
-              "text": "Sports help young people. They keep the body fit, they teach teamwork and they reduce stress."
+              "text": "Sport can help young people. It keeps them fit, teaches teamwork and can reduce stress."
             },
             "options": [
-              "They reduce stress.",
-              "They keep the body fit.",
-              "Sports help young people."
+              "It can reduce stress.",
+              "It keeps them fit.",
+              "Sport can help young people."
             ],
             "answer": 2
           },
@@ -188,10 +188,10 @@
             "prompt": "Which is a supporting detail?",
             "explain": "A specific example supports the main idea.",
             "passage": {
-              "text": "Water is important for good health. It keeps us cool and helps us think."
+              "text": "Water is important for good health. Drinking enough water helps us stay hydrated and concentrate."
             },
             "options": [
-              "It keeps us cool.",
+              "It helps us stay hydrated.",
               "Health is good.",
               "Water is important for good health."
             ],
@@ -240,7 +240,7 @@
       "lesson": {
         "en": "Linking words show cause and result: because, as a result, so, due to.",
         "ar": "كلمات الربط تبيّن السبب والنتيجة.",
-        "example": "The class collected paper. As a result, they filled six boxes.",
+        "example": "The class used the blank sides of old worksheets. As a result, they needed fewer new sheets.",
         "more": "As a result = this is the effect."
       },
       "items": [
@@ -294,10 +294,10 @@
             "prompt": "What was the result?",
             "explain": "As a result → effect.",
             "passage": {
-              "text": "The school planted fifty trees. As a result, the playground is cooler."
+              "text": "The school planted fifty trees. A few years later, their shade covered part of the playground. As a result, the playground felt cooler."
             },
             "options": [
-              "The playground is cooler.",
+              "The playground felt cooler.",
               "They planted trees.",
               "It is hotter."
             ],
@@ -329,7 +329,7 @@
         }
       ],
       "passage": {
-        "text": "A class collected used paper for recycling. By the end of the week, they had filled six boxes. As a result, the school used less new paper."
+        "text": "A class collected used paper for recycling. By the end of the week, they had filled six boxes. They used the blank sides of suitable sheets for rough work before recycling them. As a result, the school used less new paper."
       }
     },
     {
@@ -345,7 +345,7 @@
       },
       "lesson": {
         "en": "Guess new words from the sentence around them.",
-        "ar": "خمّن معنى الكلمة الجديدة من الجملة التي حولها.",
+        "ar": "استنتج معنى الكلمة الجديدة من الجملة التي وردت فيها والجمل القريبة منها.",
         "example": "The path was narrow, so only one person could walk on it. → narrow = not wide",
         "more": "Look for examples, opposites and explanations near the word."
       },
@@ -367,7 +367,7 @@
           "type": "mcq",
           "prompt": "What does 'spectacular' mean in the text?",
           "hint": "كيف وصف الغروب؟",
-          "explain": "Clue: 'everyone took photos' — people photograph impressive things.",
+          "explain": "‘It filled the sky with brilliant colours’ shows the sunset was impressive and beautiful.",
           "recovery": {
             "type": "mcq",
             "prompt": "What does 'cramped' mean?",
@@ -393,8 +393,8 @@
         {
           "type": "mcq",
           "prompt": "What does 'reluctant' mean?",
-          "hint": "ابحث عن but… at first.",
-          "explain": "Clue: 'He was reluctant at first, but his friends encouraged him.' → he did not want to.",
+          "hint": "انتبه إلى ما كان يشعر به بدر في البداية، وما قاله النص عن تشجيع أصدقائه.",
+          "explain": "‘Did not want to go’ explains reluctant. His friends encouraged him to join.",
           "recovery": {
             "type": "mcq",
             "prompt": "What does 'murky' mean?",
@@ -435,7 +435,7 @@
         }
       ],
       "passage": {
-        "text": "Badr was reluctant at first, but his friends encouraged him to join the hike. After a long hike, he was exhausted and slept for ten hours. The sunset from the hill was spectacular, and everyone took photos."
+        "text": "Badr was reluctant at first and did not want to go, but his friends encouraged him to join the hike. After a long walk, he was exhausted and slept for ten hours. The sunset was spectacular: it filled the sky with brilliant colours, and everyone took photos."
       }
     },
     {
@@ -453,14 +453,14 @@
         "en": "Characters' actions show what kind of people they are.",
         "ar": "تصرفات الشخصيات تكشف صفاتها.",
         "example": "Aisha noticed a mistake and corrected it. → careful, responsible",
-        "more": "Ask: what did they do? what did they say?"
+        "more": "Ask: What did they do? What did they say?"
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "What did Aisha notice?",
           "hint": "ابحث عن noticed.",
-          "explain": "The text says: “She noticed a mistake.”",
+          "explain": "The text says that Aisha ‘noticed a mistake’ in her project.",
           "options": [
             "a mistake in her project",
             "a broken pen",
@@ -498,10 +498,10 @@
         },
         {
           "type": "true_false",
-          "prompt": "Aisha handed in the project without checking it.",
+          "prompt": "Aisha left the mistake in her project.",
           "answer": false,
           "hint": "هل راجعت عملها؟",
-          "explain": "The text says she checked her work again. So the statement is false.",
+          "explain": "The text says, ‘She checked her work again and corrected it.’ She did not leave the mistake.",
           "recovery": {
             "type": "mcq",
             "prompt": "Did Hamza check the form?",
@@ -554,7 +554,7 @@
         "en": "Facts can be proved. Opinions use words like best, beautiful, should, I think.",
         "ar": "الحقائق يمكن إثباتها، والآراء تستخدم كلمات مثل best وshould وI think.",
         "example": "Fact: The souq is in the centre of Doha. Opinion: It's the most exciting place in the city.",
-        "more": "Numbers and dates are usually facts."
+        "more": "Numbers and dates can make a claim easier to check, but they do not prove it is true."
       },
       "items": [
         {
@@ -580,11 +580,11 @@
             "prompt": "Which part is an opinion?",
             "explain": "'coolest' = opinion.",
             "passage": {
-              "text": "The new mall has 200 shops. It's the coolest place to spend a weekend."
+              "text": "The new shopping centre has 200 shops. It's the coolest place to spend a weekend."
             },
             "options": [
               "200 shops",
-              "a new mall",
+              "a new shopping centre",
               "the coolest place to spend a weekend"
             ],
             "answer": 2
@@ -627,9 +627,9 @@
           "recovery": {
             "type": "mcq",
             "prompt": "Is this a fact or an opinion?",
-            "explain": "A distance can be measured.",
+            "explain": "The standard distance of a full marathon is 42.195 kilometres. It can be checked in the competition rules.",
             "passage": {
-              "text": "The marathon is 42 kilometres long."
+              "text": "The official marathon distance is 42.195 kilometres."
             },
             "options": [
               "a fact",

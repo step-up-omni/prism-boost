@@ -60,7 +60,7 @@
         {
           "type": "gap_fill",
           "prompt": "Last week, we ___ a delicious meal together.",
-          "hint": "have في الماضي فعل شاذ.",
+          "hint": "have فعل غير منتظم في الماضي؛ اختر صيغته الصحيحة.",
           "explain": "have → had. Another example: She had a great time.",
           "recovery": {
             "type": "mcq",
@@ -99,7 +99,7 @@
         {
           "type": "write",
           "prompt": "Write a paragraph (4–5 sentences) about a special day you remember.",
-          "model": "Last Eid, my family visited my grandparents. We wore new clothes and had a big lunch. My cousins and I played in the garden. In the evening, we watched fireworks. It was a wonderful day.",
+          "model": "Last Eid, my family visited my grandparents. We wore new clothes and had a big lunch. My cousins and I played in the garden. In the evening, we watched fireworks from a safe distance. I felt happy to spend the day with my family.",
           "checklist": [
             "I used the past simple correctly.",
             "I used sequence or time words.",
@@ -131,7 +131,7 @@
         "en": "…is -er than… / more… than… / both / but / however",
         "ar": "قارن بين شيئين بصيغ المقارنة وأدوات الربط.",
         "example": "A school bus is larger than a car, but a car is faster.",
-        "more": "However starts a new sentence: However, …"
+        "more": "To show contrast at the start of a new sentence, use However followed by a comma: However, the bus is cheaper."
       },
       "items": [
         {
@@ -149,7 +149,7 @@
         },
         {
           "type": "gap_fill",
-          "prompt": "Both cities are beautiful. ___, Doha is bigger.",
+          "prompt": "Both parks are beautiful. ___, the new park is bigger.",
           "hint": "الجملة الثانية تقدّم فرقًا.",
           "explain": "However shows a difference and begins a new sentence with a comma.",
           "recovery": {
@@ -174,7 +174,7 @@
         {
           "type": "write",
           "prompt": "Write one sentence comparing two objects in your classroom.",
-          "model": "The whiteboard is bigger than the notice board.",
+          "model": "The whiteboard is bigger than the noticeboard.",
           "checklist": [
             "I used a comparative (-er / more … than).",
             "My sentence is complete.",
@@ -187,8 +187,8 @@
         },
         {
           "type": "write",
-          "prompt": "Write a short paragraph comparing summer and winter in your country.",
-          "model": "Summer is hotter than winter. In summer, people stay indoors in the afternoon. However, winter is perfect for desert trips. Both seasons have special activities, but I prefer winter.",
+          "prompt": "Write a short paragraph comparing summer and winter in your country or an imaginary place. Use at least two comparative forms and say which season you prefer.",
+          "model": "In my town, summer is hotter than winter. Winter afternoons are cooler than summer afternoons. However, both seasons have activities I enjoy. I prefer winter because the air is cooler on our desert trips.",
           "checklist": [
             "I used at least two comparatives.",
             "I used however / but / both.",
@@ -235,7 +235,7 @@
           ],
           "answer": 0,
           "optionHints": {
-            "because": "because تأتي قبل السبب لا النتيجة.",
+            "because": "تأتي because هنا قبل السبب، لا قبل النتيجة.",
             "but": "but للتعارض."
           },
           "id": "g8-writi-s3-1"
@@ -281,7 +281,7 @@
         {
           "type": "write",
           "prompt": "Write three sentences about a problem you solved. Use because, so and but.",
-          "model": "My bicycle had a flat tyre, so I couldn't ride it. I asked my father for help because he knows how to fix it. It took an hour, but we repaired it together.",
+          "model": "My bicycle had a flat tyre, so I couldn't ride it. I asked my father for help because he knew how to fix it. It took an hour, but we repaired it together.",
           "checklist": [
             "I used because, so and but correctly.",
             "My ideas are connected.",
@@ -309,8 +309,8 @@
         "ar": "الجملة المفتاحية والتفاصيل الداعمة"
       },
       "lesson": {
-        "en": "A paragraph = topic sentence + supporting sentences + concluding sentence.",
-        "ar": "الفقرة تتكوّن من جملة مفتاحية، ثم جمل داعمة، ثم جملة ختامية.",
+        "en": "A clear practice paragraph can have a topic sentence, supporting sentences and a concluding sentence.",
+        "ar": "يمكن أن تتكوّن فقرة التدريب من جملة مفتاحية، ثم جمل داعمة، ثم جملة ختامية.",
         "example": "Topic: Reading is my favourite hobby. Support: I read stories every night…",
         "more": "Every sentence must support the topic."
       },
@@ -347,7 +347,7 @@
           "options": [
             "Take shorter showers.",
             "My favourite colour is blue.",
-            "Turn off the tap while brushing."
+            "Turn off the tap while brushing your teeth."
           ],
           "answer": 1,
           "id": "g8-writi-s4-2"
@@ -432,8 +432,8 @@
           "layout": "lines",
           "recovery": {
             "type": "mcq",
-            "prompt": "Which step comes first when planting a tree?",
-            "explain": "You dig a hole before planting.",
+            "prompt": "Of these three steps, which comes first when planting a young tree?",
+            "explain": "Of the listed steps, digging the hole comes before planting and watering.",
             "options": [
               "Watch it grow.",
               "Dig a hole.",
@@ -445,11 +445,12 @@
         },
         {
           "type": "write",
-          "prompt": "Write two instructions for using a library computer.",
-          "model": "First, log in with your library card number. Then, save your work before you leave.",
+          "prompt": "Write two safe instructions for using a library computer. Do not include any real account details.",
+          "model": "First, ask a librarian how to start. Then, sign out before you leave.",
           "checklist": [
-            "I started each instruction with a verb.",
-            "I used sequence words.",
+            "After a sequence word, I started each instruction with an action verb.",
+            "I put both instructions in order.",
+            "I did not share any real account details.",
             "I used capital letters and full stops."
           ],
           "tips": [
@@ -461,8 +462,8 @@
         },
         {
           "type": "write",
-          "prompt": "Write instructions (4 steps) for making a simple drink or snack.",
-          "model": "First, wash two bananas. Then, cut them into pieces. After that, blend them with milk. Finally, pour the drink into a glass and enjoy it.",
+          "prompt": "Write four steps for making a simple drink or snack. Include one safety or helpful tip in your steps.",
+          "model": "First, peel two bananas. Then, break them into small pieces. After that, ask an adult to help you blend the pieces with milk. Finally, pour the drink into a glass.",
           "checklist": [
             "I used imperative verbs.",
             "My steps are in order.",
@@ -493,7 +494,7 @@
       "lesson": {
         "en": "Friendly email: Hi + name, · Thank you for your email. / How are you? · your news · Take care, / See you soon, / Best wishes,",
         "ar": "البريد الودّي إلى صديق: تحية بالاسم، ثم شكر أو سؤال عن الحال، ثم خبرك، ثم خاتمة ودّية.",
-        "example": "Hi Nasser, How are you? I have a new bike. Take care, Hamad",
+        "example": "Hi Nasser,\n\nHow are you? I have a new bike.\n\nTake care,\nHamad",
         "more": "Use made-up names. Never write your real address or phone number."
       },
       "items": [
@@ -501,11 +502,11 @@
           "type": "mcq",
           "prompt": "Which sentence asks about your friend?",
           "hint": "اختر السؤال الودّي عن أحوال صديقك.",
-          "explain": "Friendly emails ask about the friend: How are you? How was your trip? The other two are for formal letters.",
+          "explain": "‘How was your trip?’ asks about your friend. The other replies share news or end the email.",
           "options": [
             "How was your trip?",
-            "Yours faithfully,",
-            "I am writing to request information."
+            "I played football yesterday.",
+            "See you soon,"
           ],
           "answer": 0,
           "id": "g8-writi-s6-1"
@@ -517,7 +518,7 @@
             "Hi Khalid,",
             "Thank you for your email.",
             "Yes, I can come to the science fair on Thursday.",
-            "See you soon, Rashid"
+            "See you soon,\nRashid"
           ],
           "hint": "تحية ← شكر على رسالته ← الرد ← خاتمة.",
           "explain": "Greeting → thanks → answer → friendly ending.",
@@ -525,10 +526,10 @@
           "recovery": {
             "type": "mcq",
             "prompt": "Which is a friendly ending for an email?",
-            "explain": "Friendly endings: Take care, / See you soon, / Best wishes,",
+            "explain": "‘Take care’ is a friendly ending. ‘Hi Khalid’ is a greeting.",
             "options": [
-              "Yours faithfully,",
-              "Dear Sir,",
+              "Hi Khalid,",
+              "Thanks for your message.",
               "Take care,"
             ],
             "answer": 2
@@ -538,11 +539,11 @@
         {
           "type": "write",
           "prompt": "Write the first two lines of an email to a friend: a greeting and a friendly question. Use a made-up name.",
-          "model": "Hi Salem, How are you? How was your weekend?",
+          "model": "Hi Salem,\nHow was your weekend?",
           "checklist": [
-            "I started with Hi + a made-up name.",
-            "I asked a friendly question.",
-            "I used capital letters and full stops."
+            "I used ‘Hi’ and a made-up name on the first line.",
+            "I wrote one friendly question on the next line.",
+            "I used a capital letter and a question mark."
           ],
           "tips": [
             "Hi …,",
@@ -553,13 +554,13 @@
         },
         {
           "type": "write",
-          "prompt": "Write a short email (3–4 sentences) to a friend about your weekend. Use made-up names. End with Take care, See you soon or Best wishes.",
-          "model": "Hi Salem, How are you? Last weekend, I visited my grandparents and we had a big lunch. It was fun! See you soon, Faisal",
+          "prompt": "Write a short email to a friend about a weekend. Write 3–4 body sentences, not counting the greeting or sign-off. Use made-up names. End with ‘Take care’, ‘See you soon’ or ‘Best wishes’.",
+          "model": "Hi Salem,\n\nHow are you? Last weekend, I visited my grandparents. We had a big lunch together. It was fun!\n\nSee you soon,\nFaisal",
           "checklist": [
             "I wrote a greeting and a friendly ending.",
-            "I shared one piece of news.",
-            "I used made-up names.",
-            "I checked my spelling."
+            "I wrote 3–4 body sentences.",
+            "I shared one piece of news and used made-up names.",
+            "I checked my spelling and punctuation."
           ],
           "tips": [
             "Hi …,",

@@ -43,16 +43,11 @@
           "hint": "فكّر في الأداة التي لها حافة مستقيمة.",
           "explain": "A ruler has a straight edge, so we use it to draw lines and measure length.",
           "options": [
-            "an eraser",
+            "a rubber",
             "a stapler",
             "a ruler"
           ],
           "answer": 2,
-          "icons": [
-            "🧽",
-            "📎",
-            "📏"
-          ],
           "id": "g7-vocab-s1-1"
         },
         {
@@ -60,7 +55,7 @@
           "prompt": "Match each word with what it does.",
           "pairs": [
             [
-              "eraser",
+              "rubber",
               "removes pencil marks"
             ],
             [
@@ -73,11 +68,11 @@
             ]
           ],
           "hint": "اقرأ وظيفة كل أداة وفكّر أين تستخدمها.",
-          "explain": "An eraser removes pencil marks; a stapler joins papers; a highlighter makes words stand out.",
+          "explain": "A rubber removes pencil marks. A stapler joins papers with staples. A highlighter makes words stand out.",
           "recovery": {
             "type": "mcq",
             "prompt": "Which tool joins papers together?",
-            "explain": "A stapler joins papers with a small metal clip.",
+            "explain": "A stapler joins sheets of paper with a small piece of metal called a staple.",
             "options": [
               "a sharpener",
               "a stapler",
@@ -94,14 +89,14 @@
           "explain": "A sharpener makes a pencil sharp. A calculator does sums; a folder keeps papers.",
           "recovery": {
             "type": "mcq",
-            "prompt": "I keep my worksheets in a ___.",
-            "explain": "A folder keeps papers together and safe.",
+            "prompt": "Which tool makes a pencil sharp?",
+            "explain": "A sharpener makes the end of a pencil sharp.",
             "options": [
-              "folder",
-              "sharpener",
-              "ruler"
+              "a folder",
+              "a sharpener",
+              "a ruler"
             ],
-            "answer": 0
+            "answer": 1
           },
           "options": [
             "calculator",
@@ -113,7 +108,7 @@
         },
         {
           "type": "categorize",
-          "prompt": "Classroom or kitchen?",
+          "prompt": "Where would you typically find or use these items in a school: in a classroom or in the kitchen?",
           "categories": [
             "Classroom",
             "Kitchen"
@@ -196,7 +191,7 @@
             "leave home"
           ],
           "hint": "ماذا تفعل أولًا عندما تستيقظ؟",
-          "explain": "wake up (open your eyes) → get up (leave your bed) → get dressed → leave home. Each step must happen before the next.",
+          "explain": "A typical morning can follow this order: wake up, get up, get dressed, then leave home.",
           "layout": "lines",
           "recovery": {
             "type": "mcq",
@@ -274,7 +269,7 @@
       "items": [
         {
           "type": "categorize",
-          "prompt": "Fruit or vegetable?",
+          "prompt": "Sort these foods into fruit or vegetables, as we usually group them when cooking.",
           "categories": [
             "Fruit",
             "Vegetable"
@@ -297,8 +292,8 @@
               1
             ]
           ],
-          "hint": "الفاكهة غالبًا حلوة المذاق ونأكلها وحدها.",
-          "explain": "Mango and dates are fruit. Carrots and onions are vegetables.",
+          "hint": "فكّر في أسماء الأطعمة في الاستعمال اليومي: أيُّها نعدّه عادةً من الفاكهة، وأيُّها من الخضراوات؟",
+          "explain": "In everyday cooking, mangoes and dates are fruit, and carrots and onions are vegetables.",
           "id": "g7-vocab-s3-1"
         },
         {
@@ -331,13 +326,13 @@
         },
         {
           "type": "mcq",
-          "prompt": "Which is the healthiest snack?",
-          "hint": "أي خيار فيه سكر وملح أقل؟",
-          "explain": "Fruit gives vitamins and natural energy. Crisps have a lot of salt and fizzy drinks have a lot of sugar.",
+          "prompt": "Which option is a piece of fresh fruit?",
+          "hint": "ابحث عن طعام طازج ينتمي إلى الفاكهة، وليس عن مشروب أو وجبة خفيفة مُصنَّعة.",
+          "explain": "An apple is fresh fruit. Crisps are thin, crunchy slices of potato. A fizzy drink contains bubbles; some have added sugar.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Which drink is best after sport?",
-            "explain": "Water is the healthiest drink for your body.",
+            "prompt": "Which is a good choice to drink after ordinary exercise?",
+            "explain": "Water is a good choice for replacing fluid after ordinary exercise.",
             "options": [
               "cola",
               "water",
@@ -351,16 +346,11 @@
             "an apple"
           ],
           "answer": 2,
-          "icons": [
-            "🥤",
-            "🍟",
-            "🍎"
-          ],
           "id": "g7-vocab-s3-3"
         },
         {
           "type": "match",
-          "prompt": "Match the meals with the times.",
+          "prompt": "Match the meals with their times in this family's usual routine.",
           "pairs": [
             [
               "breakfast",
@@ -376,7 +366,7 @@
             ]
           ],
           "hint": "فكّر في ترتيب الوجبات خلال اليوم.",
-          "explain": "breakfast (morning) → lunch (midday) → dinner (evening).",
+          "explain": "In this family's routine, breakfast is in the morning, lunch is at midday and dinner is in the evening.",
           "id": "g7-vocab-s3-4"
         }
       ]
@@ -427,10 +417,10 @@
           "explain": "generous = happy to give and share. lazy = does not want to work. rude = not polite.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Maha waits calmly when the bus is late. She is ___.",
-            "explain": "patient = able to wait calmly.",
+            "prompt": "Maha shares her snack with a friend who forgot his lunch. She is ___.",
+            "explain": "Sharing something with another person is an example of being generous.",
             "options": [
-              "patient",
+              "generous",
               "noisy",
               "angry"
             ],
@@ -605,7 +595,7 @@
         },
         {
           "type": "categorize",
-          "prompt": "Where would you hear these words?",
+          "prompt": "Match each word to the place it is most closely associated with in these examples.",
           "categories": [
             "At the airport",
             "At the hospital"
@@ -694,8 +684,8 @@
               1
             ]
           ],
-          "hint": "make غالبًا لصنع شيء جديد، وdo للأعمال والمهام.",
-          "explain": "make a mistake, make a plan (create something) · do the washing-up, do exercise (tasks and activities).",
+          "hint": "هذه تراكيب ثابتة: تذكّر أيَّ فعل يُستخدم عادةً مع كل عبارة.",
+          "explain": "Learn these fixed combinations: make a mistake, make a plan, do the washing-up, and do exercise.",
           "recovery": {
             "type": "mcq",
             "prompt": "My mother asked me to ___ the shopping.",

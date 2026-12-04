@@ -63,7 +63,7 @@
           "recovery": {
             "type": "mcq",
             "prompt": "What was the magazine about?",
-            "explain": "about cooking.",
+            "explain": "The speaker says the magazine was about cooking. Listen for the word after ‘about’.",
             "passage": {
               "audioText": "Aisha bought a magazine about cooking."
             },
@@ -84,10 +84,10 @@
         },
         {
           "type": "true_false",
-          "prompt": "Fahad returned the book on the same day.",
-          "answer": false,
-          "hint": "متى سيعيد الكتاب؟",
-          "explain": "The speaker says: “He must return it next week.” So he did not return it the same day.",
+          "prompt": "Fahad must return the book next week.",
+          "answer": true,
+          "hint": "استمع إلى موعد إعادة الكتاب بعد must return.",
+          "explain": "The speaker says he must return it next week. For example, if a book is due next week, that is when it must go back.",
           "recovery": {
             "type": "mcq",
             "prompt": "When must the book go back?",
@@ -113,7 +113,7 @@
             "had lunch with her aunt",
             "visited the museum"
           ],
-          "hint": "نص جديد: تابع الأفعال الماضية بالترتيب.",
+          "hint": "استمع إلى ما فعلته هدى أولًا، ثم لاحظ ما حدث بعد ذلك وفي فترة ما بعد الظهر.",
           "explain": "She went to the souq, bought spices, had lunch with her aunt, then visited the museum.",
           "layout": "lines",
           "passage": {
@@ -140,7 +140,7 @@
       "lesson": {
         "en": "Instructions use imperatives and sequence: First, wash… Then, cut…",
         "ar": "التعليمات تستخدم فعل الأمر وكلمات الترتيب.",
-        "example": "First, wash the fruit. Then, cut it into small pieces.",
+        "example": "First, wash the apple. Then, put it in the bowl.",
         "more": "Listen for warnings: Be careful… Don't…"
       },
       "items": [
@@ -223,20 +223,20 @@
           "answer": [
             "fill the pot with soil",
             "make a small hole",
-            "put the seed in",
-            "water it every day"
+            "put the seed in and cover it",
+            "water the soil when it starts to dry out"
           ],
           "hint": "نص جديد: تعليمات الزراعة.",
-          "explain": "Fill the pot, make a hole, put the seed in, then water it every day.",
+          "explain": "First fill the pot. Next make a hole. Then put the seed in and cover it. Finally, water the soil when it starts to dry out.",
           "layout": "lines",
           "passage": {
-            "audioText": "To plant a seed, first fill the pot with soil. Next, make a small hole with your finger. Then put the seed in and cover it. Finally, water it every day."
+            "audioText": "To plant the seed, first fill the pot with soil. Next, make a small hole with your finger. Then put the seed in and cover it. Finally, water the soil when it starts to dry out."
           },
           "id": "g8-liste-s2-4"
         }
       ],
       "passage": {
-        "audioText": "Today we're making a fruit salad. First, wash the fruit. Then, cut it into small pieces. Be careful with the knife. After that, add some orange juice. Finally, put it in the fridge."
+        "audioText": "Today we're making a fruit salad. First, wash the fruit. Then, ask an adult to help you cut it into small pieces. Be careful with the knife. After that, add some orange juice. Finally, put it in the fridge."
       }
     },
     {
@@ -252,7 +252,7 @@
       },
       "lesson": {
         "en": "Listen for prices (riyals), quantities (a kilo of, a dozen) and totals.",
-        "ar": "انتبه للأسعار والكميات والمجموع.",
+        "ar": "انتبه إلى الأسعار والكميات والمجموع.",
         "example": "A kilo of dates costs thirty riyals.",
         "more": "a dozen = 12 · half a kilo = 500 grams"
       },
@@ -274,7 +274,7 @@
           "type": "mcq",
           "prompt": "How many eggs does the customer buy?",
           "hint": "a dozen تعني عددًا معينًا.",
-          "explain": "The customer says: “A dozen eggs, please.” A dozen = twelve.",
+          "explain": "The customer asks for ‘a dozen eggs’. A dozen means twelve.",
           "recovery": {
             "type": "mcq",
             "prompt": "How many grams of tomatoes?",
@@ -301,7 +301,7 @@
           "type": "mcq",
           "prompt": "How much does the customer pay in total?",
           "hint": "استمع للجملة الأخيرة عن المجموع.",
-          "explain": "The seller says: “That's forty-five riyals altogether.” altogether = total.",
+          "explain": "The seller says, ‘That's forty-five riyals altogether.’ ‘Altogether’ means ‘in total’.",
           "recovery": {
             "type": "mcq",
             "prompt": "What is the total?",
@@ -359,7 +359,7 @@
       "lesson": {
         "en": "Messages often change plans: but, instead, not… but… Listen for the NEW information.",
         "ar": "الرسائل قد تغيّر الخطط؛ استمع جيدًا للمعلومة الجديدة بعد but وinstead.",
-        "example": "The trip was on Tuesday, but now it is on Thursday.",
+        "example": "The trip was planned for Tuesday, but now it is on Thursday.",
         "more": "instead = in place of the first plan"
       },
       "items": [
@@ -367,7 +367,7 @@
           "type": "mcq",
           "prompt": "Why was the trip moved?",
           "hint": "ابحث عن السبب.",
-          "explain": "The speaker says: “The weather was windy, so the teacher moved the trip.”",
+          "explain": "The message says the weather was windy, so the teacher moved the trip.",
           "options": [
             "because the bus was late",
             "because of exams",
@@ -378,9 +378,9 @@
         },
         {
           "type": "mcq",
-          "prompt": "When is the new trip?",
+          "prompt": "When is the trip now?",
           "hint": "انتبه للمعلومة الجديدة، لا القديمة.",
-          "explain": "Tuesday was the old plan. The speaker says: “The teacher moved it to Thursday.”",
+          "explain": "Tuesday was the original day. The message says that the teacher ‘moved it to Thursday’.",
           "recovery": {
             "type": "mcq",
             "prompt": "When does the match start now?",
@@ -406,7 +406,7 @@
         {
           "type": "mcq",
           "prompt": "What should students bring instead of a towel?",
-          "hint": "انتبه إلى instead.",
+          "hint": "استمع إلى الجملة الأخيرة: Bring …, not …",
           "explain": "The trip changed from the beach to the aquarium, so students should bring a notebook instead of a towel.",
           "recovery": {
             "type": "mcq",
@@ -434,12 +434,12 @@
           "type": "mcq",
           "prompt": "Where will Khalid meet his friend now?",
           "hint": "نص جديد: ما المكان الجديد؟",
-          "explain": "The message says: “Let's not meet at the mall. Meet me at the bus stop instead.”",
+          "explain": "At first, Saeed mentions the shopping centre. Then he says, ‘Meet me at the bus stop instead’. The bus stop is the new place.",
           "passage": {
-            "audioText": "Hi Khalid, it's Saeed. Let's not meet at the mall. It's too crowded. Meet me at the bus stop instead, at six."
+            "audioText": "Hi Khalid, it's Saeed. Let's not meet at the shopping centre. It's too crowded. Meet me at the bus stop instead, at six."
           },
           "options": [
-            "at the mall",
+            "at the shopping centre",
             "at the bus stop",
             "at school"
           ],
@@ -463,17 +463,17 @@
         "ar": "المشاعر والآراء"
       },
       "lesson": {
-        "en": "Tone and words show feelings: I'm thrilled (very happy), I'm worried, I'm disappointed.",
-        "ar": "الكلمات ونبرة الصوت تكشف مشاعر المتحدث ورأيه.",
+        "en": "Words and tone can show feelings: I'm thrilled (very happy), I'm worried, I'm disappointed. In these activities, listen for the words that name or suggest a feeling.",
+        "ar": "قد تدلّ الكلمات ونبرة الصوت على مشاعر المتحدّث. في هذه الأنشطة، استمع إلى الكلمات التي تسمّي الشعور أو تشير إليه.",
         "example": "I'm a bit worried about the exam.",
         "more": "I think… / In my opinion… show an opinion."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "How does Noura feel about the project?",
+          "prompt": "How does Noura feel about the project at first?",
           "hint": "ابحث عن كلمة تدل على الشعور.",
-          "explain": "Noura says: “I'm a bit worried because the project is due tomorrow.”",
+          "explain": "Noura says, ‘I'm a bit worried because it's due tomorrow.’ At first she feels worried.",
           "options": [
             "angry",
             "worried",
@@ -485,7 +485,7 @@
         {
           "type": "mcq",
           "prompt": "Who offers to help?",
-          "hint": "من قال: I can help you؟",
+          "hint": "من الشخص الذي يعرض عليها المساعدة؟",
           "explain": "The speaker says: “Her sister offers to help.”",
           "recovery": {
             "type": "mcq",
@@ -538,11 +538,11 @@
         },
         {
           "type": "mcq",
-          "prompt": "What is Ali's opinion of the new park?",
-          "hint": "نص جديد: ابحث عن I think أو I love.",
+          "prompt": "What does Ali like about the new park?",
+          "hint": "استمع إلى العبارة التي تبدأ بـ I love.",
           "explain": "Ali says: “I love the shady trees. It's perfect in the afternoon.”",
           "passage": {
-            "audioText": "Have you been to the new park? I love the shady trees. It's perfect in the afternoon, but the car park is a bit small."
+            "audioText": "I'm Ali. Have you been to the new park? I love the shady trees. It's perfect in the afternoon, but the car park is a bit small."
           },
           "options": [
             "He likes the shady trees.",
@@ -586,11 +586,6 @@
             "old coins"
           ],
           "answer": 0,
-          "icons": [
-            "⛵",
-            "👘",
-            "🪙"
-          ],
           "id": "g8-liste-s6-1"
         },
         {
@@ -646,9 +641,9 @@
           "type": "mcq",
           "prompt": "What did pearl divers use to protect their noses?",
           "hint": "نص جديد: معلومة عن الغوص.",
-          "explain": "The guide says: “Divers wore a small nose clip called a fattam.” It stopped water entering the nose.",
+          "explain": "The guide says the divers used a small nose clip called al fatam to keep water out of their noses.",
           "passage": {
-            "audioText": "In the past, pearl divers held their breath for about a minute. They wore a small nose clip called a fattam. A rope helped them return to the boat."
+            "audioText": "In the past, pearl divers worked from wooden boats. They used a small nose clip called al fatam to keep water out of their noses. A rope helped them return to the boat."
           },
           "options": [
             "a nose clip",

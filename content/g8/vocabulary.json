@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "Words for journeys: depart, arrive, delay, platform, passenger.",
-        "ar": "كلمات الرحلات: المغادرة والوصول والتأخير والرصيف والراكب.",
+        "ar": "مفردات السفر: غادرَ، ووصلَ، وتأخُّر، ورصيف القطار، وراكب.",
         "example": "The train departs at 8:10 and arrives at 9:00.",
         "more": "A passenger travels; a driver or pilot controls the vehicle."
       },
@@ -88,9 +88,9 @@
         },
         {
           "type": "mcq",
-          "prompt": "A person who pays for a ticket to travel on a bus or plane is a ___.",
-          "hint": "هو من يشتري التذكرة، لا من يقود المركبة.",
-          "explain": "passenger = a traveller. pilot = flies the plane. porter = carries bags.",
+          "prompt": "A person travelling on a bus or plane who is not driving it or working on it is a ___.",
+          "hint": "فكّر في الشخص المسافر، لا فيمن يقود المركبة أو يعمل فيها.",
+          "explain": "A passenger travels in the vehicle. A pilot flies a plane. A porter carries luggage.",
           "recovery": {
             "type": "mcq",
             "prompt": "The ___ flies the aeroplane.",
@@ -121,11 +121,6 @@
             "double"
           ],
           "answer": 0,
-          "icons": [
-            "➡️",
-            "🔁",
-            "✌️"
-          ],
           "id": "g8-vocab-s1-4"
         }
       ]
@@ -239,9 +234,9 @@
         },
         {
           "type": "mcq",
-          "prompt": "Choose the best word: 'Sea turtles are ___ animals, so we must protect their beaches.'",
+          "prompt": "Choose the best word: ‘Hawksbill turtles are ___, so we must protect the beaches where they lay their eggs.’",
           "hint": "انتبه: endangered ليست dangerous.",
-          "explain": "endangered = in danger of disappearing. dangerous = can hurt you. domestic = lives with people.",
+          "explain": "Endangered means at risk of dying out. Dangerous means able to cause harm. Domestic describes animals kept by people.",
           "options": [
             "endangered",
             "domestic",
@@ -264,17 +259,17 @@
         "ar": "المشاعر: الصفات المنتهية بـ ed وing"
       },
       "lesson": {
-        "en": "-ed = how a person feels · -ing = what causes the feeling",
-        "ar": "الصفة المنتهية بـ ed تصف شعور الشخص، والمنتهية بـ ing تصف الشيء المسبّب للشعور.",
+        "en": "In adjective pairs about feelings, -ed describes who feels it; -ing describes who or what causes it: a bored student / a boring film.",
+        "ar": "في أزواج صفات المشاعر، تدلّ الصفة المنتهية بـ ‎-ed على من يشعر، وتدلّ الصفة المنتهية بـ ‎-ing على من أو ما يسبّب الشعور.",
         "example": "The film was boring, so I was bored.",
-        "more": "The news was surprising. We were surprised."
+        "more": "I was surprised. The news was surprising. A person can cause a feeling too: The speaker was entertaining."
       },
       "items": [
         {
           "type": "gap_fill",
           "prompt": "The documentary was very ___.",
           "hint": "نصف الفيلم نفسه، لا شعور الشخص.",
-          "explain": "-ing describes the thing: an interesting documentary. -ed describes the person: I was interested.",
+          "explain": "An interesting documentary makes you feel interested. Interesting describes the cause; interested describes the feeling.",
           "options": [
             "interesting",
             "interested",
@@ -311,18 +306,18 @@
           "answer": 2,
           "optionHints": {
             "tiring": "tiring تصف الرحلة نفسها.",
-            "tire": "tire فعل وليست صفة."
+            "tire": "tire فعل، والمطلوب هنا صفة."
           },
           "id": "g8-vocab-s3-2"
         },
         {
           "type": "mcq",
-          "prompt": "Reem's sister got the highest mark in the class. Reem smiled and hugged her sister. How did Reem feel?",
+          "prompt": "Reem's sister got the highest mark in the class. Reem smiled and hugged her sister. How did Reem probably feel?",
           "hint": "ابتسمت ريم وعانقت أختها؛ ما الشعور الذي يدل عليه ذلك؟",
-          "explain": "proud = happy about someone's success. We feel proud of our family when they work hard.",
+          "explain": "Reem's smile and hug suggest that she probably felt proud of her sister's achievement.",
           "recovery": {
             "type": "mcq",
-            "prompt": "You forgot your friend's name. You feel ___.",
+            "prompt": "You forget a new classmate's name while you are introducing them. You blush and say sorry. You feel ___.",
             "explain": "embarrassed = uncomfortable after a small mistake.",
             "options": [
               "embarrassed",
@@ -464,7 +459,7 @@
           "type": "gap_fill",
           "prompt": "Please drive ___ near the school.",
           "hint": "نصف كيف تكون القيادة (فعل).",
-          "explain": "To describe a verb we use an adverb (-ly): drive carefully, speak quietly.",
+          "explain": "Here the adverb tells us how to drive: drive carefully. Many adverbs of manner end in -ly, but not all do: drive fast.",
           "options": [
             "care",
             "carefully",
@@ -488,7 +483,7 @@
       },
       "lesson": {
         "en": "A verb + a small word can make a new meaning: look for, turn off, give up, find out.",
-        "ar": "الفعل مع حرف صغير قد يعطي معنى جديدًا، مثل look for = يبحث عن.",
+        "ar": "قد يتغيّر معنى الفعل إذا جاء بعده حرف جرّ أو أداة، مثل look for، أي يبحث عن.",
         "example": "I'm looking for my keys.",
         "more": "find out = discover information · give up = stop trying"
       },
@@ -545,7 +540,7 @@
         {
           "type": "mcq",
           "prompt": "My grandmother ___ my little brother when my parents are at work.",
-          "hint": "من يعتني بالطفل؟",
+          "hint": "ما الفعل المركّب الذي يعني «يعتني بـ»؟",
           "explain": "look after = take care of. Families in our community look after each other.",
           "recovery": {
             "type": "mcq",
@@ -648,15 +643,15 @@
           "type": "mcq",
           "prompt": "In the past, pearl ___ was an important job in the Gulf.",
           "hint": "عمل البحث عن اللؤلؤ تحت الماء.",
-          "explain": "pearl diving = swimming down to collect oysters with pearls.",
+          "explain": "Pearl diving means diving to collect pearl oysters. Only some of the oysters contain pearls.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Sadu weaving is a traditional Bedouin ___.",
-            "explain": "Sadu weaving is a handmade craft.",
+            "prompt": "Why did pearl divers bring oysters back to the boat?",
+            "explain": "Pearl divers collected oysters because some contained pearls.",
             "options": [
-              "craft",
-              "sport",
-              "meal"
+              "to look for pearls inside them",
+              "to dry their ropes",
+              "to repair the boat"
             ],
             "answer": 0
           },

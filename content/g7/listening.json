@@ -34,13 +34,13 @@
         "en": "Listen for numbers and times: seven thirty = 7:30, quarter past eight = 8:15.",
         "ar": "انتبه للأرقام والأوقات، فهي غالبًا الإجابة عن أسئلة When وHow many.",
         "example": "School starts at seven fifteen.",
-        "more": "thirteen (13) and thirty (30) sound similar — listen to the stress: thirTEEN, THIRty."
+        "more": "Compare thirteen (13) and thirty (30). Listen to the vowel and, when the numbers are spoken alone, to the usual stress: thirTEEN, THIRty."
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "What time does the first lesson start?",
-          "hint": "استمع إلى الجملة الأولى؛ الدقائق fifteen.",
+          "hint": "بعد التحية، استمع إلى الجملة التي تذكر بداية الحصة الأولى، وميّز بين «fifteen» و«fifty».",
           "explain": "The speaker says: “The first lesson starts at seven fifteen.” Fifteen (15) is not fifty (50).",
           "options": [
             "6:15",
@@ -58,7 +58,7 @@
           "recovery": {
             "type": "mcq",
             "prompt": "How old is the brother?",
-            "explain": "fourTEEN (14) has the stress at the end; FORty (40) at the start.",
+            "explain": "Fourteen means 14, not forty (40). Listen to the two numbers in the same sentence frame and compare them.",
             "passage": {
               "audioText": "My brother is fourteen years old."
             },
@@ -82,7 +82,7 @@
           "prompt": "Break time is at ten o'clock.",
           "answer": false,
           "hint": "استمع جيدًا لوقت الاستراحة: هل هو عشرة أم تسعة ونصف؟",
-          "explain": "The speaker says: “Break time is at half past nine,” which is 9:30, not 10:00.",
+          "explain": "The speaker says that break time is at half past nine. That is 9:30, not 10:00.",
           "recovery": {
             "type": "mcq",
             "prompt": "When does the bus leave?",
@@ -103,7 +103,7 @@
           "type": "mcq",
           "prompt": "What time does the club finish?",
           "hint": "النص جديد: ابحث عن finishes.",
-          "explain": "The speaker says: “The art club finishes at half past four.” Half past four = 4:30.",
+          "explain": "The speaker says the art club ‘finishes at half past four’. Half past four means 4:30.",
           "passage": {
             "audioText": "The art club meets on Tuesdays. It starts at a quarter to three and finishes at half past four."
           },
@@ -208,7 +208,7 @@
         {
           "type": "mcq",
           "prompt": "Where are the keys?",
-          "hint": "نص جديد: استمع لنهاية الجملة الثانية.",
+          "hint": "استمع بعد السؤال إلى المكان المذكور في آخر الحوار.",
           "explain": "The speaker says: “They aren't in the drawer. They're under the newspaper on the table.”",
           "passage": {
             "audioText": "Mum, where are the car keys? — They aren't in the drawer. They're under the newspaper on the table."
@@ -289,7 +289,7 @@
           "type": "true_false",
           "prompt": "Mariam goes to school by car.",
           "answer": false,
-          "hint": "استمع للجملة الأخيرة عن طريقة الذهاب.",
+          "hint": "استمع إلى الجملة الأخيرة لتعرف كيف تذهب مريم إلى المدرسة.",
           "explain": "The speaker says: “Finally, I walk to school with my friend.” She walks; she doesn't go by car.",
           "recovery": {
             "type": "mcq",
@@ -412,10 +412,10 @@
         {
           "type": "mcq",
           "prompt": "Which falcon is Rashid's?",
-          "hint": "نص جديد: انتبه لترتيب الألوان.",
+          "hint": "استمع أولًا إلى لون الصقر، ثم إلى لون البقع.",
           "explain": "The speaker says: “Mine is the brown one with white spots.” Colour of the bird = brown; spots = white.",
           "passage": {
-            "audioText": "There are three falcons at the show. Mine is the brown one with white spots. The white one belongs to my uncle."
+            "audioText": "Hello, I'm Rashid. There are three falcons at the show. Mine is the brown one with white spots. The white one belongs to my uncle."
           },
           "options": [
             "the white one with brown spots",
@@ -451,8 +451,8 @@
         {
           "type": "mcq",
           "prompt": "Why does Omar wait?",
-          "hint": "ابحث عن السبب بعد so أو because.",
-          "explain": "The speaker says: “It is very hot outside, so he waits.” The heat is the reason.",
+          "hint": "استمع إلى السبب قبل so؛ ما حالة الجو؟",
+          "explain": "It is very hot outside, so Omar waits until the evening. The words before ‘so’ give the reason: it is very hot.",
           "options": [
             "because his ball is lost",
             "because he is tired",
@@ -465,7 +465,7 @@
           "type": "mcq",
           "prompt": "When will he play?",
           "hint": "متى يلعب؟ استمع للكلمة بعد until.",
-          "explain": "The speaker says: “He waits until the evening.”",
+          "explain": "Listen for ‘until the evening to play football’. Omar plans to play in the evening.",
           "recovery": {
             "type": "mcq",
             "prompt": "When will they go?",
@@ -495,17 +495,17 @@
           "explain": "The speaker says: “He takes a bottle of water with him.” Water is important in hot weather.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Why does Noora take her coat?",
-            "explain": "because it is cold.",
+            "prompt": "What does Noora take with her?",
+            "explain": "She takes a coat. Listen for the thing mentioned after ‘takes’.",
             "passage": {
               "audioText": "Noora takes her coat because it is cold in the mountains."
             },
             "options": [
-              "It is new.",
-              "It is cold.",
-              "It is raining."
+              "a coat",
+              "a bottle of water",
+              "a hat"
             ],
-            "answer": 1
+            "answer": 0
           },
           "options": [
             "a sandwich",
@@ -519,7 +519,7 @@
           "type": "mcq",
           "prompt": "Why is the trip changed?",
           "hint": "نص جديد: ابحث عن because.",
-          "explain": "The speaker says: “We can't go to the beach because it is too windy.”",
+          "explain": "The speaker says it is too windy to go to the beach today, so the group suggests visiting the museum instead.",
           "passage": {
             "audioText": "We can't go to the beach today because it is too windy. Let's visit the museum instead."
           },
@@ -549,7 +549,7 @@
       },
       "lesson": {
         "en": "Announcements give key facts: what, when, where and what to bring.",
-        "ar": "الإعلانات تعطي معلومات أساسية: ماذا ومتى وأين وماذا تحضر.",
+        "ar": "تتضمّن الإعلانات معلومات أساسية: ما الحدث؟ ومتى وأين سيُقام؟ وماذا ينبغي إحضاره؟",
         "example": "The book fair is on Wednesday in the hall.",
         "more": "Listen for: please bring…, don't forget…"
       },
@@ -570,7 +570,7 @@
         {
           "type": "mcq",
           "prompt": "Where will it happen?",
-          "hint": "استمع إلى كلمة where أو on/in.",
+          "hint": "استمع إلى الجملة التي تذكر مكان إقامة اليوم الرياضي، وانتبه إلى العبارة بعد «on».",
           "explain": "The speaker says: “It will be on the school field.”",
           "recovery": {
             "type": "mcq",
@@ -623,16 +623,16 @@
         },
         {
           "type": "mcq",
-          "prompt": "What time should parents arrive?",
+          "prompt": "What is the earliest time parents are welcome?",
           "hint": "نص جديد: ركّز على الوقت.",
-          "explain": "The speaker says: “Parents are welcome from nine o'clock.”",
+          "explain": "‘Parents are welcome from nine o'clock.’ From gives the earliest time.",
           "passage": {
             "audioText": "Dear parents, the Grade 7 science exhibition is on Monday. Parents are welcome from nine o'clock. Students will show their projects until half past ten."
           },
           "options": [
-            "at 8:00",
-            "at 9:00",
-            "at 9:30"
+            "8:00",
+            "9:00",
+            "9:30"
           ],
           "answer": 1,
           "id": "g7-liste-s6-4"

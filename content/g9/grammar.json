@@ -58,7 +58,7 @@
           "type": "gap_fill",
           "prompt": "She has ___ this book before.",
           "hint": "read تُكتب كما هي في التصريف الثالث لكنها تُنطق red.",
-          "explain": "has + past participle. read – read – read (pronounced 'red'). Another example: He has written two stories.",
+          "explain": "After has, use the past participle read, pronounced /red/ (like the colour). The base form read is pronounced /riːd/. Another example: He has written two stories.",
           "recovery": {
             "type": "mcq",
             "prompt": "They have ___ the new exhibition.",
@@ -92,7 +92,9 @@
             "visited",
             "the",
             "National",
-            "Museum."
+            "Museum",
+            "of",
+            "Qatar."
           ],
           "answer": 2,
           "fix": "has",
@@ -152,7 +154,7 @@
       "lesson": {
         "en": "for + a period (for two years) · since + a starting point (since 2023) · past simple + finished time (yesterday)",
         "ar": "for مع المدة، وsince مع نقطة البداية، والماضي البسيط مع وقت منتهٍ ومحدد.",
-        "example": "We have lived here for five years / since 2021. We moved here in 2021.",
+        "example": "We have lived here for five years. My aunt has lived there since 2021. We moved here last year.",
         "more": "Not: I have seen him yesterday → I saw him yesterday."
       },
       "items": [
@@ -277,7 +279,7 @@
       },
       "lesson": {
         "en": "am / is / are + past participle — when the action matters more than who does it",
-        "ar": "نستخدم المبني للمجهول حين يهمنا الحدث أكثر من فاعله: is/are + التصريف الثالث.",
+        "ar": "نستخدم المبني للمجهول حين يهمنا الفعل أكثر من القائم به: am أو is أو are، ثم التصريف الثالث للفعل.",
         "example": "The classroom is cleaned every day. Dates are grown in many Gulf countries.",
         "more": "by + person if needed: The posters are made by Grade 9 students."
       },
@@ -331,7 +333,7 @@
           "type": "mcq",
           "prompt": "Which sentence is in the passive?",
           "hint": "ابحث عن is/are + التصريف الثالث.",
-          "explain": "are found = passive. The first and third sentences show who does the action (active).",
+          "explain": "Are found is passive: the subject, pearls, receives the action. In both other examples, divers do the action, so those sentences are active.",
           "recovery": {
             "type": "mcq",
             "prompt": "Which sentence is passive?",
@@ -463,7 +465,7 @@
         {
           "type": "mcq",
           "prompt": "Choose the passive form of: 'Volunteers collected the rubbish.'",
-          "hint": "اجعل المفعول به فاعلًا، ثم استخدم was + التصريف الثالث.",
+          "hint": "ابدأ بالمفعول به في الجملة الأصلية، ثم استخدم was متبوعًا بالتصريف الثالث للفعل.",
           "explain": "Object → subject, was + past participle, by + doer: The rubbish was collected by volunteers.",
           "options": [
             "The rubbish collected volunteers.",
@@ -490,7 +492,7 @@
         "en": "If + present simple, will + base verb — a real possibility in the future",
         "ar": "الشرط الأول لاحتمال حقيقي في المستقبل: If + المضارع البسيط، ثم will + أصل الفعل.",
         "example": "If we recycle more, we will reduce waste.",
-        "more": "Do not use will in the if-part: If it rains (not If it will rain)."
+        "more": "In this first-conditional pattern, use the present simple in the if-clause: If it rains, we will stay inside."
       },
       "items": [
         {
@@ -533,7 +535,7 @@
           ],
           "answer": 0,
           "optionHints": {
-            "will rain": "لا نستخدم will في جملة if.",
+            "will rain": "في هذا النمط من الشرط الأول، نستخدم المضارع البسيط بعد if.",
             "rained": "rained للماضي."
           },
           "id": "g9-gramm-s5-2"
@@ -584,9 +586,9 @@
             "pass."
           ],
           "answer": 2,
-          "fix": "remove will → If you study hard",
+          "fix": "Remove the first ‘will’: If you study hard, you will pass.",
           "hint": "انظر إلى جزء if: هل نستخدم فيه will؟",
-          "explain": "No will in the if-part: If you study hard, you will pass.",
+          "explain": "Use the present simple in the if-clause of this pattern: If you study hard, you will pass.",
           "id": "g9-gramm-s5-4"
         }
       ]
@@ -603,10 +605,10 @@
         "ar": "جمل الصلة: who وwhich وwhere"
       },
       "lesson": {
-        "en": "who for people · which for things · where for places",
-        "ar": "نستخدم who للأشخاص، وwhich للأشياء، وwhere للأماكن.",
+        "en": "Use who for people, which for things and for places treated as things, and where when the clause says what happens in a place.",
+        "ar": "نستخدم who للأشخاص، وwhich للأشياء ومنها المكان إذا وصفناه بوصفه شيئًا، وwhere عندما نذكر ما يحدث في مكان.",
         "example": "A pharmacist is a person who sells medicine. A ruler is a tool which measures length. A library is a place where you borrow books.",
-        "more": "that can replace who / which in many sentences."
+        "more": "A museum which opened last year; a museum where we saw old boats. In many defining relative clauses, that may replace who or which."
       },
       "items": [
         {
@@ -684,7 +686,7 @@
         },
         {
           "type": "order",
-          "prompt": "Join the ideas into one sentence.",
+          "prompt": "Put the words in order to make a sentence with a relative clause.",
           "answer": [
             "The",
             "girl",

@@ -12,7 +12,7 @@ Approved by the owner on 2026-12-03. Built on top of the branch head, which incl
 | G9 Writing · session 4 | "A formal request" to the principal (I would be grateful…, Yours sincerely) | **"An informal email: invitation"**: thank the friend → news → invitation with when and where → friendly ending. Includes a polite way to decline. |
 | G9 Vocabulary · session 6 | "Formal and informal words" (receive, assist, request, Yours sincerely) | **"Words for friendly emails"**: Hi …, How are you?, Thank you for your email, Take care, Best wishes, See you soon |
 
-Models, hints, distractors and checklists were rewritten to match. Formal phrases appear only as clearly wrong options ("Yours faithfully," in an email to a cousin). A test now fails if an email task's model uses *Dear Sir/Madam*, *Yours sincerely/faithfully* or *I am writing to*. Every short or informal email model must end with *Best wishes,*, *Take care,* or *See you soon,*.
+Scope: **friendly correspondence only — greeting, message and friendly closing** (المراسلات الودّية فقط: التحية، متن الرسالة، وخاتمة ودّية). Models, hints, distractors and checklists were rewritten to match; after the 2026-12 pedagogical review no formal phrase remains anywhere in the bank, not even as a distractor, and a test enforces this for every string including recovery tasks. Letter and email models put the greeting, message, closing and name on separate lines. A test now fails if an email task's model uses *Dear Sir/Madam*, *Yours sincerely/faithfully* or *I am writing to*. Every short or informal email model must end with *Best wishes,*, *Take care,* or *See you soon,*.
 
 ## 2. Corrections from the full manual review
 I read all 594 activities (432 main + 162 recovery) in their source, including prompts, options, answer keys, hints, explanations, models and audio scripts.
@@ -69,6 +69,6 @@ The first local release run flagged «قريبًا» on the home page. It was a 
 
 ## 8. Remaining limits
 - Tested in Chromium (desktop and iPhone 13 emulation), not on physical phones or Safari.
-- Speech recognition was simulated; the browser voices and the phone share menu vary by device.
+- Speech recognition is not part of the pupil release. Browser voices and the phone share menu vary by device: check the British voice, the text fallback and line breaks on the school's devices.
 - Session length (3–5 min) is an estimate, not measured with students.
 - Future updates: change `main`, then update `gh-pages` to the same commit; GitHub republishes automatically.

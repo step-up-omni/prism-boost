@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "I am · he / she / it is · we / you / they are",
-        "ar": "نستخدم am مع I، وis مع المفرد (he/she/it)، وare مع الجمع ومع you.",
+        "ar": "نستخدم «am» مع «I»، و«is» مع «he / she / it» والأسماء المفردة، و«are» مع «you / we / they» والأسماء في صيغة الجمع.",
         "example": "I am ready. Salma is in Grade 7. We are classmates.",
         "more": "Two names = they: Ali and Omar are brothers."
       },
@@ -40,8 +40,8 @@
         {
           "type": "gap_fill",
           "prompt": "I ___ a student in Grade 7.",
-          "hint": "انظر إلى الفاعل: I دائمًا تأتي معها am.",
-          "explain": "With I we always use am. Another example: I am happy today.",
+          "hint": "انظر إلى الفاعل: مع «I» نستخدم «am» في المضارع البسيط.",
+          "explain": "Use am with I in the present simple of be. Another example: I am happy today.",
           "options": [
             "are",
             "am",
@@ -105,7 +105,7 @@
           ],
           "answer": 1,
           "optionHints": {
-            "is": "is لشخص واحد فقط.",
+            "is": "نستخدم «is» مع المفرد الغائب. هنا نتحدث عن شخصين.",
             "am": "am تأتي مع I فقط."
           },
           "id": "g7-gramm-s1-3"
@@ -187,7 +187,7 @@
           "answer": 0,
           "optionHints": {
             "has": "has مع he وshe وit فقط.",
-            "are": "نقول have English أي لدينا حصة إنجليزي."
+            "are": "نقول «have English»، أي: لدينا حصة في اللغة الإنجليزية."
           },
           "id": "g7-gramm-s2-2"
         },
@@ -262,10 +262,10 @@
         "ar": "المضارع البسيط: إضافة s مع he وshe"
       },
       "lesson": {
-        "en": "He / She / It + verb + s: She reads. · I / We / They + verb: We read.",
-        "ar": "في المضارع البسيط نضيف s أو es للفعل مع he وshe وit فقط.",
+        "en": "In affirmative present-simple sentences, the verb usually takes -s or -es with he, she or it. Use the base form with I, you, we and they.",
+        "ar": "في جملة الإثبات بالمضارع البسيط، نضيف عادةً «s» أو «es» مع المفرد الغائب، ونستخدم أصل الفعل مع «I / you / we / they».",
         "example": "Ahmed walks to school. My parents work in Doha.",
-        "more": "Verbs ending in -ch, -sh, -o add -es: watch → watches, go → goes."
+        "more": "Common examples: watch → watches, wash → washes, go → goes, do → does, study → studies."
       },
       "items": [
         {
@@ -288,7 +288,7 @@
         {
           "type": "gap_fill",
           "prompt": "My sister ___ her homework after lunch.",
-          "hint": "do مع she تصبح does (نضيف es).",
+          "hint": "الفاعل «My sister» يعادل «she». مع «she» نستخدم «does» بدلًا من «do» هنا.",
           "explain": "Do → does with he / she / it. Another example: He goes to bed at nine.",
           "recovery": {
             "type": "mcq",
@@ -343,7 +343,7 @@
         },
         {
           "type": "order",
-          "prompt": "Put the words in order.",
+          "prompt": "Put the words in order. Start with My uncle and end with the time phrase.",
           "answer": [
             "My",
             "uncle",
@@ -390,7 +390,7 @@
           "answer": 0,
           "optionHints": {
             "Does": "Does مع he وshe وit.",
-            "Are": "Are لا تأتي مع فعل مثل like في المضارع البسيط."
+            "Are": "لا نستخدم «Are» قبل الفعل «like» لتكوين هذا السؤال في المضارع البسيط."
           },
           "id": "g7-gramm-s4-1"
         },
@@ -429,13 +429,12 @@
             "Does",
             "she",
             "plays",
-            "the",
-            "piano?"
+            "football?"
           ],
           "answer": 2,
           "fix": "play",
           "hint": "بعد does يعود الفعل إلى أصله.",
-          "explain": "After does the verb has no -s: Does she play the piano?",
+          "explain": "Use the base form after does: Does she play football? Another example: Does he read every day?",
           "recovery": {
             "type": "mcq",
             "prompt": "Choose the correct question.",
@@ -453,7 +452,7 @@
           "type": "mcq",
           "prompt": "Choose the correct sentence.",
           "hint": "We جمع، ثم انتبه إلى الفعل بعد don't.",
-          "explain": "We + don't + base verb: We don't have a test today.",
+          "explain": "Use don't with we, then the base verb have: We don't have a test today. Another example: We don't start until nine.",
           "options": [
             "We doesn't have a test today.",
             "We don't have a test today.",
@@ -476,8 +475,8 @@
         "ar": "There is وThere are وأداتا a وan"
       },
       "lesson": {
-        "en": "There is + one thing · There are + two or more things · a + consonant sound, an + vowel sound",
-        "ar": "نستخدم There is للمفرد وThere are للجمع، ونستخدم an قبل الكلمة التي تبدأ بصوت متحرك.",
+        "en": "Use there is with a singular or uncountable noun and there are with plural nouns. Choose a before a consonant sound and an before a vowel sound.",
+        "ar": "نستخدم «There is» مع الاسم المفرد و«There are» مع الاسم في صيغة الجمع. ونستخدم «a» قبل الصوت الساكن و«an» قبل الصوت المتحرّك.",
         "example": "There is a mosque near my house. There are three parks in our area.",
         "more": "an apple, an hour (silent h) · a uniform (sounds like 'you')"
       },
@@ -545,44 +544,28 @@
           },
           "options": [
             "a",
-            "the two",
+            "two",
             "an"
           ],
           "answer": 2,
           "optionHints": {
-            "a": "a قبل الصوت الساكن مثل a banana.",
-            "the two": "orange هنا مفردة."
+            "a": "نستخدم «a» قبل الصوت الساكن، مثل «a banana».",
+            "two": "نتحدث هنا عن ثمرة واحدة؛ ومع two نحتاج الجمع oranges."
           },
           "id": "g7-gramm-s5-3"
         },
         {
-          "type": "categorize",
-          "prompt": "Which needs There is and which needs There are?",
-          "categories": [
-            "There is …",
-            "There are …"
+          "id": "g7-gramm-s5-4",
+          "type": "gap_fill",
+          "prompt": "Choose the phrase: There ___ umbrella near the door.",
+          "options": [
+            "is an",
+            "are an",
+            "is a"
           ],
-          "items": [
-            [
-              "a bus stop near the school",
-              0
-            ],
-            [
-              "many shops in the souq",
-              1
-            ],
-            [
-              "an old fort in the town",
-              0
-            ],
-            [
-              "two libraries in our area",
-              1
-            ]
-          ],
-          "hint": "عُدّ الأشياء: واحد أم أكثر؟",
-          "explain": "One thing → There is (a bus stop, an old fort). Two or more → There are (many shops, two libraries).",
-          "id": "g7-gramm-s5-4"
+          "answer": 0,
+          "hint": "تشير «umbrella» إلى شيء واحد، وتبدأ بصوت متحرّك.",
+          "explain": "Use there is for one umbrella and an before a vowel sound. Another example: There is an orange on the desk."
         }
       ]
     },
@@ -632,7 +615,7 @@
             "explain": "Right now + they → are cooking.",
             "options": [
               "are cooking",
-              "cooks",
+              "cook",
               "cooking"
             ],
             "answer": 0
@@ -645,7 +628,7 @@
           "answer": 0,
           "optionHints": {
             "waiting": "ينقصها are.",
-            "wait": "wait بلا ing لا تدل على أن الحدث يحدث الآن."
+            "wait": "في هذه الجملة نصف انتظارًا جاريًا الآن؛ استخدم are مع صيغة -ing."
           },
           "id": "g7-gramm-s6-2"
         },
@@ -675,7 +658,7 @@
         },
         {
           "type": "order",
-          "prompt": "Put the words in order.",
+          "prompt": "Put the words in order. Start with The students and end with now.",
           "answer": [
             "The",
             "students",

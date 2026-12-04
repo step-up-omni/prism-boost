@@ -81,8 +81,8 @@
           ],
           "answer": 2,
           "optionHints": {
-            "unagree": "لا توجد كلمة unagree.",
-            "reagree": "لا توجد كلمة reagree بهذا المعنى."
+            "unagree": "الكلمة المطلوبة هنا هي disagree: وتعني «لا أوافق».",
+            "reagree": "هنا نحتاج كلمة تدل على عدم الموافقة؛ re- لا تؤدي هذا المعنى."
           },
           "id": "g9-vocab-s1-2"
         },
@@ -145,7 +145,7 @@
       "items": [
         {
           "type": "gap_fill",
-          "prompt": "A smartphone without power is ___.",
+          "prompt": "My torch is ___ without batteries: it cannot give any light.",
           "hint": "بدون فائدة.",
           "explain": "-less = without: useless, careless, endless.",
           "options": [
@@ -192,8 +192,8 @@
           "type": "categorize",
           "prompt": "-ful or -less?",
           "categories": [
-            "-ful (full of)",
-            "-less (without)"
+            "-ful",
+            "-less"
           ],
           "items": [
             [
@@ -213,8 +213,8 @@
               0
             ]
           ],
-          "hint": "هل المعنى مليء بالشيء أم من دونه؟",
-          "explain": "helpful, useful (full of) · cloudless, careless (without).",
+          "hint": "هل الصفة تدل على وجود الصفة أو فائدتها، أم على غياب شيء؟",
+          "explain": "Helpful means giving help, and useful means serving a purpose. Cloudless means without clouds, and careless means without enough care.",
           "recovery": {
             "type": "mcq",
             "prompt": "He made many ___ mistakes because he rushed.",
@@ -230,15 +230,15 @@
         },
         {
           "type": "mcq",
-          "prompt": "Choose the correct noun: 'The ___ of the new library was on Sunday.'",
-          "hint": "نحتاج اسمًا يدل على الحدث.",
-          "explain": "opening = the event when something opens. opener = a tool.",
+          "prompt": "Choose the noun: ‘The ___ of the new library took two years.’",
           "options": [
-            "opening",
-            "open",
-            "opener"
+            "construct",
+            "construction",
+            "constructed"
           ],
-          "answer": 0,
+          "answer": 1,
+          "hint": "نحتاج اسمًا يدلّ على عملية البناء.",
+          "explain": "Construct is a verb; construction is the noun. The suffix -tion helps form nouns.",
           "id": "g9-vocab-s2-4"
         }
       ]
@@ -285,7 +285,7 @@
           "explain": "watch = look at something for a period of time (a match, a film).",
           "recovery": {
             "type": "mcq",
-            "prompt": "Look! Did you ___ that shooting star?",
+            "prompt": "I only caught a split-second glimpse. Did you ___ the shooting star too?",
             "explain": "A quick moment → see.",
             "options": [
               "watch",
@@ -313,7 +313,7 @@
           "explain": "shorter = takes less time. The detail '20 minutes instead of 40' tells us exactly what changed.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Choose the most precise word: 'The medicine ___ his pain.'",
+            "prompt": "Choose the most precise word: ‘The new bins ___ litter in the playground.’",
             "explain": "reduced = made less — exact meaning.",
             "options": [
               "made",
@@ -375,7 +375,7 @@
           "type": "gap_fill",
           "prompt": "Many students ___ part in the science fair.",
           "hint": "التعبير الصحيح take part in.",
-          "explain": "take part in = join an activity. Another example: Twenty schools took part in the race.",
+          "explain": "Take part in means join an activity. In this sentence, took is the past form of take. Another example: Twenty schools took part in the race.",
           "options": [
             "made",
             "took",
@@ -427,14 +427,14 @@
           "explain": "do your best = try as hard as you can.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Our class has ___ great progress this term.",
-            "explain": "make progress → made progress.",
+            "prompt": "Even if the task is hard, please ___ your best.",
             "options": [
-              "taken",
-              "done",
-              "made"
+              "take",
+              "make",
+              "do"
             ],
-            "answer": 2
+            "answer": 2,
+            "explain": "Do your best means try as hard as you can."
           },
           "options": [
             "do",
@@ -494,7 +494,7 @@
           "type": "mcq",
           "prompt": "A ___ website gives correct, trustworthy information.",
           "hint": "موقع يمكن أن تثق بمعلوماته.",
-          "explain": "reliable = can be trusted. Check the author and the date of a website.",
+          "explain": "Reliable means trustworthy. Check who wrote the information, its date and evidence, and compare it with another trustworthy source.",
           "recovery": {
             "type": "mcq",
             "prompt": "Before you use information, check that the source is ___.",
@@ -531,7 +531,7 @@
               1
             ],
             [
-              "asking an adult about a strange message",
+              "showing a strange message to a trusted adult",
               0
             ],
             [
@@ -540,7 +540,7 @@
             ]
           ],
           "hint": "هل يحمي هذا السلوك معلوماتك؟",
-          "explain": "Strong passwords and asking an adult keep you safe. Sharing personal details and clicking unknown links are risky.",
+          "explain": "A strong password helps protect your account. Show suspicious messages to a trusted adult. Do not share your home address or click a suspicious link.",
           "recovery": {
             "type": "mcq",
             "prompt": "You receive a message from a stranger. What should you do?",
@@ -583,7 +583,7 @@
       "lesson": {
         "en": "Friendly emails: Hi … · How are you? · Thank you for your email. · Best wishes, / Take care, / See you soon,",
         "ar": "في البريد الودّي إلى صديق نستخدم عبارات بسيطة ولطيفة للتحية والسؤال عن الحال والشكر والختام.",
-        "example": "Hi Reem, How are you? Thank you for your email. See you soon, Mona",
+        "example": "Hi Reem,\n\nHow are you? Thank you for your email.\n\nSee you soon,\nMona",
         "more": "Take care = I hope you stay well · Best wishes = I wish you good things · See you soon = we will meet soon"
       },
       "items": [
@@ -643,14 +643,14 @@
           "explain": "Thank you for + noun: Thank you for your email. Another example: Thank you for the lovely gift.",
           "recovery": {
             "type": "mcq",
-            "prompt": "I'm writing ___ tell you about my holiday.",
-            "explain": "writing to + verb: I'm writing to tell you …",
+            "prompt": "Thank you ___ your help.",
             "options": [
               "for",
               "to",
               "at"
             ],
-            "answer": 1
+            "answer": 0,
+            "explain": "Use Thank you for before a noun or an -ing form."
           },
           "options": [
             "for",

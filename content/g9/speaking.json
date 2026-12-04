@@ -10,12 +10,12 @@
   "status": "reviewed",
   "learn": [
     {
-      "en": "Listen to the model, then say it slowly and clearly.",
-      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+      "en": "Listen to the model if audio is available, or read it first. Then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج إن كان الصوت متاحًا، أو اقرأه أولًا، ثم قله ببطء ووضوح."
     },
     {
-      "en": "Change the words to talk about yourself. There is no single right answer.",
-      "ar": "غيّر الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+      "en": "Use invented details if you like. Do not say your full name, address, school name or other private details. More than one answer is possible.",
+      "ar": "يمكنك استخدام تفاصيل من خيالك. لا تذكر اسمك الكامل أو عنوانك أو اسم مدرستك أو أي معلومات خاصة. قد تصحّ أكثر من إجابة."
     }
   ],
   "sets": [
@@ -53,12 +53,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "In my opinion, reading is useful because it improves vocabulary.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s1-2"
         },
@@ -68,7 +68,7 @@
           "prompt": "Build your opinion, then say it.",
           "model": "I believe teamwork is important because it builds trust.",
           "checklist": [
-            "I chose my own words.",
+            "I chose a word to complete the opinion.",
             "My sentence is complete.",
             "I spoke clearly and not too fast."
           ],
@@ -84,12 +84,12 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Should students use phones at school? Give your opinion with two reasons.",
-          "model": "In my opinion, students shouldn't use phones in lessons. Firstly, they can be distracting. Secondly, it is better to talk to friends face to face.",
+          "prompt": "Should students use phones during lessons? Give your opinion and explain two reasons.",
+          "model": "In my opinion, students shouldn’t use their phones during lessons unless the teacher asks them to. Firstly, notifications can distract students. Secondly, putting phones away makes it easier to listen and join in.",
           "checklist": [
             "I answered the question.",
             "I used full sentences.",
-            "I gave a reason or an example.",
+            "I gave two different reasons for my opinion.",
             "I spoke clearly and calmly."
           ],
           "id": "g9-speak-s1-4"
@@ -130,19 +130,19 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "That's a good point, but I'm not sure I agree.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s2-2"
         },
         {
           "type": "speak",
           "mode": "swap",
-          "prompt": "Build your reply, then say it.",
+          "prompt": "Your friend says, ‘We should organise the files before class.’ Build a polite reply and say it.",
           "model": "I agree with you because it saves time.",
           "checklist": [
             "I chose my own words.",
@@ -152,9 +152,9 @@
           "frame": "I agree with you because it ___.",
           "choices": [
             "saves time",
-            "helps everyone",
-            "is fair",
-            "is safer"
+            "makes the files easier to find",
+            "helps us prepare",
+            "keeps our work tidy"
           ],
           "id": "g9-speak-s2-3"
         },
@@ -162,12 +162,11 @@
           "type": "speak",
           "mode": "free",
           "prompt": "Your friend says: 'Online classes are better than school.' Respond politely with your view.",
-          "model": "I see your point, because online classes are flexible. However, I think school is better because we learn teamwork and meet our teachers.",
+          "model": "I see your point: online classes are flexible. However, I prefer in-person classes because we can work in teams and ask teachers questions face to face.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
-            "I spoke clearly and calmly."
+            "I acknowledged my friend's point and explained my own view politely.",
+            "I used clear sentences or short instructions.",
+            "I spoke clearly and at a steady pace."
           ],
           "id": "g9-speak-s2-4"
         }
@@ -207,12 +206,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
-          "model": "Our classroom has too much rubbish, so we should use recycling bins.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
+          "model": "Our classroom has too much paper waste, so we should put clean, used paper in the recycling bin.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s3-2"
         },
@@ -220,7 +219,7 @@
           "type": "speak",
           "mode": "swap",
           "prompt": "Build your solution, then say it.",
-          "model": "One solution is to turn off lights when we leave.",
+          "model": "One solution is to switch off the lights when we leave.",
           "checklist": [
             "I chose my own words.",
             "My sentence is complete.",
@@ -228,7 +227,7 @@
           ],
           "frame": "One solution is to ___.",
           "choices": [
-            "turn off lights when we leave",
+            "switch off the lights when we leave",
             "use both sides of the paper",
             "walk short distances",
             "bring reusable bottles"
@@ -238,12 +237,12 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Describe a problem at school or in your area and suggest a solution.",
+          "prompt": "Describe a real or invented problem at a school or in a neighbourhood, and suggest a solution. Do not name people or places.",
           "model": "The problem is that students waste a lot of food. One solution is to take smaller portions. This would reduce waste and save money.",
           "checklist": [
             "I answered the question.",
             "I used full sentences.",
-            "I gave a reason or an example.",
+            "I stated the problem and suggested a solution that could help.",
             "I spoke clearly and calmly."
           ],
           "id": "g9-speak-s3-4"
@@ -284,12 +283,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
-          "model": "I want to improve my English. I will practise speaking every day.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
+          "model": "I’m going to improve my English. First, I will practise speaking for five minutes every day.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s4-2"
         },
@@ -315,12 +314,12 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Present a personal goal for this term and explain the steps you will take.",
+          "prompt": "Present a real or invented learning goal for this term and explain two steps. Do not include private details.",
           "model": "My goal is to improve my writing. First, I will write a short paragraph every week. Then I will ask my teacher for feedback. By the end of the term, I will write more confidently.",
           "checklist": [
             "I answered the question.",
             "I used full sentences.",
-            "I gave a reason or an example.",
+            "I stated a goal and explained two steps I will take.",
             "I spoke clearly and calmly."
           ],
           "id": "g9-speak-s4-4"
@@ -361,12 +360,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "First, the dates are washed. Next, they are dried in the sun.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s5-2"
         },
@@ -392,12 +391,12 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Explain how to make something you know (tea, a sandwich, a paper boat) in four steps.",
-          "model": "First, boil some water. Next, put a tea bag in a cup. After that, pour the water and wait two minutes. Finally, add milk if you like.",
+          "prompt": "Explain how to make a paper boat, pack a school bag, or organise some books. Use four steps.",
+          "model": "First, put your books on the desk. Next, choose the books you need tomorrow. After that, put them in your school bag. Finally, check that you have your pencil case.",
           "checklist": [
             "I answered the question.",
             "I used full sentences.",
-            "I gave a reason or an example.",
+            "I explained four steps in the right order.",
             "I spoke clearly and calmly."
           ],
           "id": "g9-speak-s5-4"
@@ -417,7 +416,7 @@
       },
       "lesson": {
         "en": "We should… / Imagine… / Together, we can…",
-        "ar": "أقنع جمهورك بفكرة: ابدأ بسؤال، وقدّم سببين، واختم بدعوة إلى العمل.",
+        "ar": "أقنع جمهورك بفكرة: ابدأ بسؤال أو عبارة تلفت الانتباه، وقدّم سببين، واختم بدعوة إلى العمل.",
         "example": "Imagine a school with no litter. We should all use the bins.",
         "more": "End with a call to action: Let's start today!"
       },
@@ -438,12 +437,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "We should reuse bags and save water. These small actions protect the environment.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g9-speak-s6-2"
         },
@@ -474,7 +473,7 @@
           "checklist": [
             "I answered the question.",
             "I used full sentences.",
-            "I gave a reason or an example.",
+            "I gave two reasons and ended with a call to action.",
             "I spoke clearly and calmly."
           ],
           "id": "g9-speak-s6-4"

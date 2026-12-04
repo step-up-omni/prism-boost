@@ -1,7 +1,7 @@
 import { GRADES, SKILLS, SKILL_IDS, SPECTRUM, packPath, CONTENT_ROOT } from "./config.js";
 import { parseRoute, pathLink } from "./router.js";
 import { validatePack } from "./validate.js";
-import { renderItem, speak, stopSpeech, hasTTS, h, put, en } from "./activities.js";
+import { renderItem, speak, stopSpeech, hasTTS, gbVoice, GB_FALLBACK, h, put, en } from "./activities.js";
 import { planSession, evaluateSession, recommend, recordAttempt, STATUS, PRODUCTIVE } from "./boost-session.js";
 import { ICONS, icon } from "./icons.js";
 import { parseImpact, summarise, newAttemptId, message, adviceAr, finalAr, sessionLabel } from "./impact.js";
@@ -125,16 +125,18 @@ async function path(route) {
             h("span", { class: "t-st" }, st ? (st.stars && !prod ? `${"★".repeat(st.stars)}${"☆".repeat(3 - st.stars)} · ${st.ar}` : `✓ ${st.ar}`) : "لم تبدأ بعد"));
         })));
     });
-    const allDone = rec.reason === "complete";
+    const allDone = done === pack.sets.length;              // every session mastered or self-reviewed
+    const triedAll = !allDone && rec.reason === "complete"; // attempts used up without meeting the criteria
     screen(head(), banner(),
       h("section", { class: "hero small-hero" }, prism(lit, "md"), h("div", {},
         h("h2", { tabindex: "-1", "data-focus": "" }, allDone ? "أكملت المسار كله!" : "خريطة المسار"),
         h("p", {}, `${done} من ${pack.sets.length} جلسات مكتملة · 3 مستويات · كل جلسة 4 أنشطة`),
+        triedAll ? h("p", { class: "small" }, "جرّبت جميع الجلسات. يمكنك العودة للتدرّب من جديد.") : null,
         rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, `ابدأ: ${rec.set.session.ar} ←`) : null,
         allDone ? h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade, skill, kind: "path", done }) }, "🏆 بطاقة إتمام المسار") : null)),
       h("details", { class: "how" }, h("summary", {}, "كيف أتعلّم في هذا المسار؟"),
         pack.learn.map((c) => h("div", { class: "how-card" }, en(c.en), h("p", {}, c.ar))),
-        h("p", { class: "small" }, "اكتشف ← تعلّم ← العب ← أتقِن ← تألّق. الخطأ فرصة للتعلّم: ستحصل على تلميح ومحاولة ثانية ونشاط علاجي قصير.")),
+        h("p", { class: "small" }, "اكتشف ← تعلّم ← العب ← أتقِن ← تألّق. في الأسئلة ذات الإجابة المحددة قد يظهر تلميح ومحاولة أخرى، وفي بعض الأنشطة يظهر تدريب علاجي قصير. في التحدث والكتابة استخدم النموذج وقائمة التحقق الذاتي.")),
       levels, h("div", { class: "row center" }, h("a", { class: "ghost", href: "./" + (PREVIEW ? "?preview=1" : "") }, "كل المسارات")));
   };
 
@@ -152,26 +154,51 @@ async function path(route) {
     const top = (phase) => [head(), banner(), rail(phase),
       h("p", { class: "set-title" }, h("span", { class: "lvl" }, `${set.title.ar} · `, h("span", { dir: "ltr" }, set.title.en)), " — ", h("span", {}, set.session.ar), " · ", h("bdi", { dir: "ltr" }, set.session.en))];
 
+    let readFallback = false; // a listening text was read (no British voice / no audio) before answering
     const passageEl = (P, revealLater) => {
       if (!P) return { el: null, reveal: () => {} };
       const audio = Boolean(P.audioText || P.audioSrc);
       const tts = hasTTS();
-      let transcript = null;
+      let transcript = null; let answered = false;
+      const gbNote = h("p", { class: "small notice-inline", hidden: true }, GB_FALLBACK);
       if (P.audioText) {
-        transcript = h("details", { class: "transcript" }, h("summary", {}, "📄 النص المكتوب"), h("p", { class: "en", dir: "ltr", lang: "en" }, P.audioText));
-        if (tts && revealLater) transcript.hidden = true; else if (!tts) transcript.open = true;
+        const turns = P.audioText.split(/\s+—\s+/);
+        const body = turns.length > 1
+          ? turns.map((t, i) => h("p", { class: "en turn" }, h("span", { class: "who", dir: "rtl", lang: "ar" }, i % 2 ? "المتحدث الثاني: " : "المتحدث الأول: "), h("span", { dir: "ltr", lang: "en" }, t)))
+          : [h("p", { class: "en", dir: "ltr", lang: "en" }, P.audioText)];
+        transcript = h("details", { class: "transcript" }, h("summary", {}, "📄 النص المكتوب"), body);
+        if (tts && revealLater) transcript.hidden = true; else if (!tts) { transcript.open = true; if (revealLater) readFallback = true; }
+      }
+      const readBtn = h("button", { type: "button", class: "link read-fallback" }, "الصوت لا يعمل؟ اقرأ النص للتدرّب.");
+      const fallback = (why) => {
+        if (!transcript || !tts) return;
+        if (why !== "user") gbNote.hidden = false;
+        transcript.hidden = false; transcript.open = true; readBtn.hidden = true;
+        if (revealLater && !answered) readFallback = true;
+      };
+      readBtn.addEventListener("click", () => fallback("user"));
+      if (P.audioText && tts) {
+        const st = gbVoice();
+        if (st === "none") fallback();
+        else if (st === "unknown") {
+          try {
+            const vs = window.speechSynthesis;
+            const once = () => { vs.removeEventListener("voiceschanged", once); if (gbVoice() === "none") fallback(); };
+            vs.addEventListener("voiceschanged", once);
+          } catch { /* older browsers */ }
+        }
       }
       const el = h("div", { class: `passage${audio ? " audio" : ""}` },
         audio ? h("p", { class: "p-label" }, icon("ear", "ico tiny"), " استمع للمقطع") : h("p", { class: "p-label" }, "📖 اقرأ النص"),
         P.text && !audio ? h("p", { class: "en", dir: "ltr", lang: "en" }, P.text) : null,
         P.audioSrc ? h("audio", { controls: "", src: `${CONTENT_ROOT}/${P.audioSrc}`, preload: "none" }) : null,
         P.audioText && tts ? h("div", { class: "row tight" },
-          h("button", { type: "button", class: "primary", onclick: () => speak(P.audioText) }, "🔊 استمع"),
-          h("button", { type: "button", class: "ghost", onclick: () => speak(P.audioText, 0.7) }, "🐢 أبطأ")) : null,
-        P.audioText && tts ? h("p", { class: "small" }, "الصوت مولَّد آليًا من متصفحك، وقد تختلف جودته ولهجته بين الأجهزة. يظهر النص المكتوب بعد إجابتك.") : null,
+          h("button", { type: "button", class: "primary", onclick: () => speak(P.audioText, 0.92, fallback) }, "🔊 استمع"),
+          h("button", { type: "button", class: "ghost", onclick: () => speak(P.audioText, 0.7, fallback) }, "🐢 أبطأ")) : null,
+        P.audioText && tts ? h("p", { class: "small" }, "الصوت مولَّد آليًا من متصفحك بلهجة بريطانية عند توفرها، وقد تختلف جودته بين الأجهزة. يظهر النص المكتوب بعد إجابتك.") : null,
         P.audioText && !tts ? h("p", { class: "small notice-inline" }, "الصوت غير متاح في هذا المتصفح، فاقرأ النص بدلًا من الاستماع.") : null,
-        transcript);
-      return { el, reveal: () => { if (transcript) transcript.hidden = false; } };
+        P.audioText && tts && revealLater ? readBtn : null, gbNote, transcript);
+      return { el, reveal: () => { answered = true; readBtn.hidden = true; if (transcript) transcript.hidden = false; } };
     };
 
     const itemScreen = (k, phase, after) => {
@@ -180,7 +207,7 @@ async function path(route) {
       const recoveryZone = h("div", { class: "recovery-zone" });
       const P = passageEl(item.passage || set.passage, true);
       const label = { discover: ["🔎 اكتشف", "نشاط تشخيصي سريع — لا بأس إن أخطأت؛ سيساعدنا على اختيار الشرح المناسب."],
-        play: ["🎯 العب", "تدرّب: إن أخطأت ستحصل على تلميح ومحاولة ثانية."],
+        play: ["🎯 العب", productive ? "تدرّب باستخدام النموذج وقائمة التحقق الذاتي." : "تدرّب: إن أخطأت في سؤال ذي إجابة محددة سيظهر تلميح ومحاولة أخرى."],
         master: ["🏅 أتقِن", "طبّق وحدك في موقف جديد. إن احتجت تلميحًا سيظهر، لكنه يُحسب تدرّبًا بمساعدة."] }[phase];
       const r = renderItem(item, (res) => {
         P.reveal();
@@ -188,8 +215,9 @@ async function path(route) {
           records.push({ phase, type: item.type, firstCorrect: res.firstCorrect, correct: res.correct, supported: res.supported });
           if (phase === "discover") discoverOk = res.firstCorrect;
           if (phase === "play" && !res.firstCorrect && item.recovery) {
-            const RP = passageEl(item.recovery.passage, false);
+            const RP = passageEl(item.recovery.passage, true);
             const rr = renderItem(item.recovery, (rres) => {
+              RP.reveal();
               records.push({ phase: "recovery", type: item.recovery.type, firstCorrect: rres.firstCorrect, correct: rres.correct, supported: true });
               next.disabled = false; next.focus();
             }, { mode: "recovery" });
@@ -217,17 +245,22 @@ async function path(route) {
     };
 
     const shine = () => {
-      const ev = evaluateSession(records); const st = STATUS[ev.status];
+      const ev = evaluateSession(records);
+      const viaText = readFallback && skill === "listening";
+      if (viaText && ev.status === "mastered") ev.status = "supported";   // reading the transcript is not independent listening
+      const st = STATUS[ev.status];
       const prog = recordAttempt(progress(), set.id, ev.status); store.set(key, prog);
       const rec = recommend(pack, prog);
       const result = { grade, skill, session: set.id, status: ev.status, code: imp.code, attempt: newAttemptId(), ...summarise(records) };
-      const msg = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
+      const msg0 = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
+      const msg = viaText ? "أكملت التدرّب بالبديل النصي — تدرّب بمساعدة النص." : msg0;
       const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
       screen(...top("shine"),
         h("div", { class: "card shine" }, prism(5, "md"),
           h("h2", { tabindex: "-1", "data-focus": "" }, msg),
-          st.stars && !productive ? h("div", { class: "stars", "aria-label": `${st.stars} من 3 نجوم` }, "★".repeat(st.stars) + "☆".repeat(3 - st.stars)) : h("div", { class: "self-badge" }, "✓"),
-          h("p", { class: "status" }, h("strong", {}, st.ar), " · ", h("span", { dir: "ltr" }, st.en)),
+          viaText ? h("p", { class: "small" }, "تدرّبت بقراءة النص لأن الصوت لم يكن متاحًا؛ هذا تدريب على الفهم، ولا يُعدّ إتقانًا للاستماع. جرّب الجلسة بالصوت حين يتوفر.") : null,
+          st.stars && !productive && !viaText ? h("div", { class: "stars", "aria-label": `${st.stars} من 3 نجوم` }, "★".repeat(st.stars) + "☆".repeat(3 - st.stars)) : h("div", { class: "self-badge" }, "✓"),
+          viaText ? h("p", { class: "status" }, h("strong", {}, "تدرّب بمساعدة النص")) : h("p", { class: "status" }, h("strong", {}, st.ar), " · ", h("span", { dir: "ltr" }, st.en)),
           productive ? h("p", { class: "small" }, "التحدث والكتابة يعتمدان على مراجعتك الذاتية أو مراجعة معلمك؛ لذلك لا تُمنح نجوم إتقان آلية فيهما.") : null,
           h("p", { class: "small", dir: "ltr" }, "Small steps. Brighter skills."),
           h("div", { class: "row center" },

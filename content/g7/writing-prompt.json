@@ -14,8 +14,8 @@
       "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
     },
     {
-      "en": "Check: capital letters, full stops, linking words and spelling. Quality matters more than length.",
-      "ar": "راجع الحروف الكبيرة والنقاط وأدوات الربط والإملاء؛ الجودة أهم من الطول."
+      "en": "Check capital letters, punctuation, linking words and spelling. Quality matters more than length.",
+      "ar": "راجع الحروف الكبيرة وعلامات الترقيم وأدوات الربط والإملاء؛ فالجودة أهمّ من الطول."
     }
   ],
   "sets": [
@@ -31,8 +31,8 @@
         "ar": "بناء جملة كاملة"
       },
       "lesson": {
-        "en": "A sentence = capital letter + subject + verb + full stop.",
-        "ar": "الجملة الكاملة تبدأ بحرف كبير، وفيها فاعل وفعل، وتنتهي بنقطة.",
+        "en": "A simple statement usually has a subject and a verb. It begins with a capital letter and ends with a full stop.",
+        "ar": "تتضمّن الجملة الخبرية البسيطة عادةً فاعلًا وفعلًا في الإنجليزية، وتبدأ بحرف كبير وتنتهي بنقطة.",
         "example": "My school bag is blue.",
         "more": "Not a sentence: 'blue bag' (no verb)."
       },
@@ -67,7 +67,7 @@
           "recovery": {
             "type": "mcq",
             "prompt": "Which one is a complete sentence?",
-            "explain": "Capital + subject + verb + full stop.",
+            "explain": "‘The library is quiet.’ is a complete statement: it has a subject, a verb and suitable punctuation.",
             "options": [
               "The library is quiet.",
               "The quiet library",
@@ -184,10 +184,11 @@
         {
           "type": "write",
           "prompt": "Write a short description (3 sentences) of a good friend. Use a made-up name.",
-          "model": "My friend is kind and funny. We study together after school. He always shares his books with me.",
+          "model": "My friend Omar is kind and funny. We study together after school. He always shares his books with me.",
           "checklist": [
             "I described looks or character.",
             "I gave an example action.",
+            "I used a made-up name.",
             "I used capital letters and full stops.",
             "I checked my spelling."
           ],
@@ -212,15 +213,15 @@
         "ar": "الربط بـ and وbut"
       },
       "lesson": {
-        "en": "and = add a similar idea · but = add a different idea",
-        "ar": "and تضيف فكرة مشابهة، وbut تضيف فكرة مختلفة أو معاكسة.",
+        "en": "Use and to add information; use but to show contrast.",
+        "ar": "نستخدم «and» لإضافة معلومة، ونستخدم «but» لإظهار التضادّ بين فكرتين.",
         "example": "I like fish and I like rice. · I like fish but my brother doesn't.",
         "more": "Use a comma before but in longer sentences."
       },
       "items": [
         {
           "type": "gap_fill",
-          "prompt": "I like apples ___ I don't like bananas.",
+          "prompt": "Which word clearly shows the contrast? I like apples, ___ I don't like bananas.",
           "hint": "الفكرة الثانية عكس الأولى.",
           "explain": "Different ideas → but. Another example: The test was hard, but I finished it.",
           "options": [
@@ -230,7 +231,7 @@
           ],
           "answer": 1,
           "optionHints": {
-            "and": "and للأفكار المتشابهة.",
+            "and": "يمكن أن تربط «and» بين الفكرتين، لكن «but» توضّح التضاد المطلوب هنا.",
             "so": "so للنتيجة."
           },
           "id": "g7-writi-s3-1"
@@ -306,14 +307,14 @@
         "en": "because + reason: I like reading because it is relaxing.",
         "ar": "because تأتي قبل السبب، وتجعل كتابتك أقوى وأوضح.",
         "example": "I go to bed early because I wake up at six.",
-        "more": "Not: Because it is relaxing. (half a sentence)"
+        "more": "In this writing exercise, give both the main idea and the reason: I like reading because it is relaxing."
       },
       "items": [
         {
           "type": "mcq",
           "prompt": "Which sentence is complete?",
-          "hint": "الجملة التي تبدأ بـ Because وحدها ناقصة.",
-          "explain": "A complete sentence needs the main idea + because + reason.",
+          "hint": "ابحث عن عبارة فيها فكرة رئيسة وسبب. السبب وحده لا يكفي في هذا النشاط.",
+          "explain": "‘I drink water’ is the main clause. ‘Because it keeps me healthy’ gives the reason. A because-clause may also come before the main clause.",
           "options": [
             "I drink water because it keeps me healthy.",
             "Because it keeps me healthy.",
@@ -324,12 +325,12 @@
         },
         {
           "type": "gap_fill",
-          "prompt": "I wear a hat in summer ___ the sun is strong.",
+          "prompt": "Which word introduces the reason? I wear a hat in summer ___ the sun is strong.",
           "hint": "الجزء الثاني يشرح السبب.",
           "explain": "Reason → because. Another example: I stayed home because I was ill.",
           "recovery": {
             "type": "mcq",
-            "prompt": "We stayed indoors ___ it was very dusty.",
+            "prompt": "Which word introduces the reason? We stayed indoors ___ it was very dusty.",
             "explain": "Reason → because.",
             "options": [
               "because",
@@ -394,7 +395,7 @@
         "en": "Sequence words organise writing: First, … Then, … After that, … Finally, …",
         "ar": "كلمات التسلسل تنظّم الكتابة وتسهّل قراءتها.",
         "example": "First, I wake up. Then, I pray. Finally, I go to school.",
-        "more": "Put a comma after First, Then, Finally."
+        "more": "A comma often follows an opening phrase such as First, After that or Finally. You can also write ‘Then I …’ without a comma."
       },
       "items": [
         {
@@ -453,7 +454,7 @@
         {
           "type": "write",
           "prompt": "Write a short paragraph (4 sentences) about your morning. Use First, Then, After that, Finally.",
-          "model": "First, I wake up at six. Then, I pray Fajr. After that, I have breakfast with my family. Finally, I walk to school.",
+          "model": "First, I get up in time for Fajr. Then I pray. After that, I have breakfast with my family. Finally, I walk to school.",
           "checklist": [
             "I used four sequence words.",
             "My ideas are in a logical order.",
@@ -483,8 +484,8 @@
       },
       "lesson": {
         "en": "A note: greeting (Hi…,) + message + ending (See you soon, …)",
-        "ar": "الرسالة القصيرة تبدأ بتحية، ثم الرسالة، ثم خاتمة.",
-        "example": "Hi Omar, Can you bring my book tomorrow? Thanks, Salem",
+        "ar": "ابدأ الرسالة الودّية بتحية، ثم اكتب مضمونها، واختمها بعبارة ودّية.",
+        "example": "Hi Omar,\n\nCan you bring my book tomorrow?\n\nThanks,\nSalem",
         "more": "Use made-up names. Never write your real address or phone number."
       },
       "items": [
@@ -492,11 +493,11 @@
           "type": "mcq",
           "prompt": "Which is the best greeting for a note to a friend?",
           "hint": "صديق = أسلوب غير رسمي.",
-          "explain": "Friends → informal greeting: Hi + name. 'Dear Sir' is formal.",
+          "explain": "Hi + name starts a friendly note. ‘See you soon’ is a closing, and ‘Thanks for your note’ can start the message after the greeting.",
           "options": [
             "Hi Huda,",
-            "To whom it may concern,",
-            "Dear Sir,"
+            "See you soon,",
+            "Thanks for your note."
           ],
           "answer": 0,
           "id": "g7-writi-s6-1"
@@ -508,7 +509,7 @@
             "Hi Faisal,",
             "The football match is at five on Friday.",
             "Can you come with me?",
-            "See you soon, Ahmed"
+            "See you soon,\nAhmed"
           ],
           "hint": "تحية ← رسالة ← سؤال ← خاتمة.",
           "explain": "Greeting → information → question → ending.",
@@ -516,10 +517,10 @@
           "recovery": {
             "type": "mcq",
             "prompt": "Which is a friendly ending?",
-            "explain": "Friendly ending → See you soon.",
+            "explain": "‘See you soon’ is a friendly ending. ‘Hi Faisal’ opens the note.",
             "options": [
-              "Dear Madam,",
-              "Yours faithfully,",
+              "Hi Faisal,",
+              "The match is on Friday.",
               "See you soon,"
             ],
             "answer": 2
@@ -528,12 +529,13 @@
         },
         {
           "type": "write",
-          "prompt": "Write ONE sentence inviting a friend to your house.",
+          "prompt": "Write ONE question inviting a friend to an imaginary event at your house. Say when, but do not include an address.",
           "model": "Would you like to come to my house on Saturday?",
           "checklist": [
-            "My invitation is clear.",
+            "My invitation is clear and friendly.",
             "I said when.",
-            "I used capital letters and full stops."
+            "I used a capital letter and a question mark.",
+            "I did not include a real address."
           ],
           "tips": [
             "Would you like to …?",
@@ -543,19 +545,21 @@
         },
         {
           "type": "write",
-          "prompt": "Write a short note (3–4 sentences) to a friend about a school event. Include a greeting and an ending. Use made-up names.",
-          "model": "Hi Mona, Our school has a book fair on Wednesday. You can buy and exchange books. Would you like to go with me? See you soon, Sara",
+          "prompt": "Write a note to a friend about a school event. Use three or four sentences in the message. Say what it is, when and where, and invite your friend. Add a greeting and a friendly ending. Use made-up names.",
+          "model": "Hi Mona,\n\nOur school has a book fair in the main hall on Wednesday. You can buy and exchange books there. Would you like to go with me?\n\nSee you soon,\nSara",
           "checklist": [
-            "I wrote a greeting and an ending.",
+            "I wrote a greeting and a sign-off.",
             "I said what, when and where.",
+            "I wrote 3–4 sentences in the message.",
             "I used made-up names.",
-            "I used capital letters and full stops."
+            "I used a capital letter and the right punctuation for each sentence."
           ],
           "tips": [
             "Hi …,",
-            "Our school has …",
+            "Our school has … in … on …",
             "Would you like …?",
-            "See you soon,"
+            "See you soon,",
+            "Use a made-up name."
           ],
           "id": "g7-writi-s6-4"
         }

@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "Regular past = verb + -ed: visit → visited, study → studied, stop → stopped",
-        "ar": "نضيف ed للفعل المنتظم في الماضي، وتتغير الكتابة أحيانًا (y تصبح ied، ونضاعف الحرف الأخير في بعض الأفعال).",
+        "ar": "نضيف -ed إلى معظم الأفعال المنتظمة في الماضي. إذا انتهى الفعل بحرف ساكن ثم y، نبدّل y بـ -ied، ونضاعف الحرف الأخير في بعض الأفعال، مثل stop → stopped.",
         "example": "Yesterday, I visited my uncle. Last night, we watched a documentary.",
         "more": "Time words for the past: yesterday, last week, two days ago."
       },
@@ -61,8 +61,8 @@
           "explain": "Consonant + y → -ied: study → studied, carry → carried.",
           "recovery": {
             "type": "mcq",
-            "prompt": "He ___ the heavy box to the car.",
-            "explain": "carry → carried (y becomes ied).",
+            "prompt": "Yesterday, he ___ the heavy box to the car.",
+            "explain": "Yesterday makes this a past action. After a consonant, change y to i and add ed: carry → carried.",
             "options": [
               "carried",
               "carryed",
@@ -115,8 +115,8 @@
         {
           "type": "gap_fill",
           "prompt": "The bus ___ suddenly, so we were late.",
-          "hint": "فعل قصير ينتهي بحرف متحرك ثم ساكن: نضاعف الحرف الأخير.",
-          "explain": "Short verb (consonant–vowel–consonant) → double the last letter: stop → stopped, plan → planned.",
+          "hint": "في stop، نضاعف الحرف p قبل إضافة ‎-ed.",
+          "explain": "In these one-syllable verbs ending in one vowel letter followed by p or n, double the final consonant before -ed: stop → stopped; plan → planned.",
           "options": [
             "stopped",
             "stops",
@@ -136,7 +136,7 @@
       },
       "session": {
         "en": "Past simple: irregular verbs and questions",
-        "ar": "الماضي البسيط: الأفعال الشاذة والأسئلة"
+        "ar": "الماضي البسيط: الأفعال غير المنتظمة والأسئلة"
       },
       "lesson": {
         "en": "Irregular: go → went, see → saw, buy → bought · Questions: Did you…? + base verb",
@@ -148,7 +148,7 @@
         {
           "type": "gap_fill",
           "prompt": "They ___ to the park last week.",
-          "hint": "go فعل شاذ في الماضي.",
+          "hint": "go فعل غير منتظم في الماضي.",
           "explain": "Go is irregular: go → went. Another example: I saw my friend yesterday (see → saw).",
           "options": [
             "went",
@@ -157,7 +157,7 @@
           ],
           "answer": 0,
           "optionHints": {
-            "goed": "go لا تأخذ ed؛ ماضيها went.",
+            "goed": "لا نضيف ‎-ed إلى go؛ صيغة الماضي هي went.",
             "go": "last week تدل على الماضي."
           },
           "id": "g8-gramm-s2-1"
@@ -239,7 +239,7 @@
               "made"
             ]
           ],
-          "hint": "هذه أفعال شاذة؛ تذكّر صيغها في الماضي.",
+          "hint": "هذه أفعال غير منتظمة؛ تذكّر صيغها في الماضي.",
           "explain": "Irregular past forms must be learnt: buy → bought, write → wrote, take → took, make → made.",
           "id": "g8-gramm-s2-4"
         }
@@ -276,7 +276,7 @@
           "answer": 2,
           "optionHints": {
             "more large": "large قصيرة، فنضيف er ولا نستخدم more.",
-            "largest": "largest للتفضيل بين أكثر من اثنين مع the."
+            "largest": "نستخدم larger هنا مع than للمقارنة. ونستخدم the largest للتفضيل ضمن مجموعة."
           },
           "id": "g8-gramm-s3-1"
         },
@@ -340,7 +340,7 @@
           "type": "mcq",
           "prompt": "Choose the correct sentence.",
           "hint": "مقارنة بين اثنين بصفة قصيرة.",
-          "explain": "fast is short → faster than.",
+          "explain": "‘A plane is faster than a train’ is the correct model: fast → faster + than. Another example is ‘This train is slower than that one’.",
           "options": [
             "A plane is fastest than a train.",
             "A plane is faster than a train.",
@@ -363,10 +363,10 @@
         "ar": "المعدود وغير المعدود"
       },
       "lesson": {
-        "en": "many + countable (many books) · much + uncountable (much water) · some in positive, any in questions and negatives",
-        "ar": "نستخدم many مع ما يُعدّ، وmuch مع ما لا يُعدّ، وsome في الإثبات، وany في السؤال والنفي.",
+        "en": "Use many with plural countable nouns and much with uncountable nouns. Use some in most positive statements and any in most negatives and open questions. Offers and requests can use some: ‘Would you like some water?’",
+        "ar": "نستخدم many مع جمع الاسم المعدود، وmuch مع غير المعدود. ونستخدم some غالبًا في الإثبات، وany غالبًا في النفي والأسئلة المفتوحة. وقد نستخدم some في العرض والطلب.",
         "example": "How many dates? How much milk? We have some rice. We don't have any bread.",
-        "more": "Uncountable: water, rice, sugar, information, advice, homework."
+        "more": "Uncountable nouns: water, rice, information, advice and homework. Some can also appear in offers and requests: Would you like some tea?"
       },
       "items": [
         {
@@ -390,13 +390,13 @@
           "type": "gap_fill",
           "prompt": "We don't have ___ milk at home.",
           "hint": "الجملة منفية.",
-          "explain": "Negatives and questions → any. Another example: Is there any juice?",
+          "explain": "Here any suits an ordinary negative sentence: ‘We don't have any milk’. Any is also common in open questions: ‘Is there any juice?’",
           "recovery": {
             "type": "mcq",
             "prompt": "Do you have ___ questions?",
-            "explain": "Question → any.",
+            "explain": "In this open question, ‘any questions’ means questions of any number. ‘Questions’ is plural, so neither ‘a’ nor ‘much’ fits.",
             "options": [
-              "some",
+              "a",
               "any",
               "much"
             ],
@@ -474,9 +474,9 @@
             "advice."
           ],
           "answer": 4,
-          "fix": "some / a lot of",
+          "fix": "some",
           "hint": "advice في الإنجليزية لا تُعدّ.",
-          "explain": "Advice is uncountable: My teacher gave me some advice (or a piece of advice).",
+          "explain": "Advice is uncountable: ‘My teacher gave me some advice’. You can also say ‘a lot of advice’ or ‘a piece of advice’.",
           "id": "g8-gramm-s4-4"
         }
       ]
@@ -493,9 +493,9 @@
         "ar": "المستقبل: will وgoing to"
       },
       "lesson": {
-        "en": "going to = a plan · will = a quick decision or a prediction",
-        "ar": "نستخدم going to للخطة المقررة مسبقًا، وwill للقرار المفاجئ أو التوقع.",
-        "example": "I'm going to visit my grandparents on Friday. — It's hot. I'll open the window.",
+        "en": "Use be going to for plans already made and for predictions based on signs we can see. Use will for decisions made as we speak and for predictions such as ‘I think it will rain’.",
+        "ar": "نستخدم going to للخطة المقرّرة مسبقًا، أو للتوقّع اعتمادًا على دليل حاضر. ونستخدم will للقرار وقت الكلام، وللتوقّع في عبارات مثل I think it will rain.",
+        "example": "I've bought a ticket. I'm going to visit my grandparents. Look at those clouds! It's going to rain. It's hot. I'll open the window.",
         "more": "After will, use the base verb: will help (not will helps)."
       },
       "items": [
@@ -626,12 +626,12 @@
         },
         {
           "type": "gap_fill",
-          "prompt": "You ___ run near the swimming pool. It's dangerous.",
-          "hint": "الجملة الثانية تقول إنه خطر.",
+          "prompt": "The pool sign says ‘No running’. You ___ run near the swimming pool.",
+          "hint": "ما الكلمة التي تدلّ على أن اللافتة تمنع الجري؟",
           "explain": "Not allowed → mustn't. Another example: You mustn't touch the exhibits in the museum.",
           "recovery": {
             "type": "mcq",
-            "prompt": "You ___ talk during the exam.",
+            "prompt": "The exam rules say ‘No talking’. You ___ talk during the exam.",
             "explain": "Not allowed → mustn't.",
             "options": [
               "should",
@@ -656,7 +656,7 @@
           "type": "mcq",
           "prompt": "Your friend is always tired in the morning. Which advice is best?",
           "hint": "النصيحة تكون بـ should + أصل الفعل.",
-          "explain": "Advice → should + base verb: You should sleep earlier.",
+          "explain": "For advice, use should + base verb: You should go to bed earlier.",
           "recovery": {
             "type": "mcq",
             "prompt": "Your brother has a headache. Choose the advice.",
@@ -669,9 +669,9 @@
             "answer": 1
           },
           "options": [
-            "You must to sleep earlier.",
-            "You should sleep earlier.",
-            "You mustn't sleep."
+            "You must to go to bed earlier.",
+            "You should go to bed earlier.",
+            "You mustn't go to bed."
           ],
           "answer": 1,
           "id": "g8-gramm-s6-3"

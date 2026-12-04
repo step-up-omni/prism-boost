@@ -10,12 +10,12 @@
   "status": "reviewed",
   "learn": [
     {
-      "en": "Listen to the model, then say it slowly and clearly.",
-      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+      "en": "Listen to the model if audio is available, or read it first. Then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج إن كان الصوت متاحًا، أو اقرأه أولًا، ثم قله ببطء ووضوح."
     },
     {
-      "en": "Change the words to talk about yourself. There is no single right answer.",
-      "ar": "غيّر الكلمات لتتحدث عن نفسك؛ لا توجد إجابة واحدة صحيحة."
+      "en": "Change the words to talk about an imaginary person or to practise with made-up personal details. There is no single right answer.",
+      "ar": "غيّر الكلمات لتتحدث عن شخصية خيالية أو لتتدرّب باستخدام بيانات شخصية غير حقيقية. لا توجد إجابة صحيحة واحدة."
     }
   ],
   "sets": [
@@ -40,7 +40,7 @@
         {
           "type": "mcq",
           "prompt": "Someone says, 'Nice to meet you.' What is the best reply?",
-          "hint": "هذا لقاء أول؛ ماذا نرد عادة؟",
+          "hint": "هذا أول لقاء. ما الردّ المهذّب على التحية؟",
           "explain": "'Nice to meet you, too' is the polite reply. 'I'm fine' answers 'How are you?'",
           "options": [
             "Goodbye.",
@@ -53,16 +53,16 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Hello! My name is Ali. I'm twelve years old.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the greeting and both sentences clearly.",
+            "I said the model again without looking."
           ],
           "tips": [
             "Use a made-up name and age.",
-            "Your voice is not recorded or saved."
+            "Practise aloud. Prism Boost does not use the microphone."
           ],
           "id": "g7-speak-s1-2"
         },
@@ -88,17 +88,16 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Introduce yourself in three sentences: a made-up name, a made-up age and one thing you like.",
+          "prompt": "Introduce yourself in three sentences: give a made-up name, a made-up age and one thing you like. In the last sentence, say why you like it.",
           "model": "Hi, I'm Sara. I'm thirteen years old. I like drawing because it relaxes me.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
-            "I spoke clearly and calmly."
+            "I gave a made-up name and age, and said what I like.",
+            "I used clear sentences or short instructions.",
+            "I spoke clearly and at a steady pace."
           ],
           "tips": [
             "Name → age → something you like + because.",
-            "Your voice is not recorded or saved."
+            "Practise aloud. Prism Boost does not use the microphone."
           ],
           "id": "g7-speak-s1-4"
         }
@@ -138,12 +137,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
-          "model": "I usually wake up at six and pray Fajr.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
+          "model": "I usually wake up for Fajr and pray with my family.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g7-speak-s2-2"
         },
@@ -172,9 +171,8 @@
           "prompt": "Describe your school day in three or four sentences. Use first, then, after that.",
           "model": "First, I wake up at six. Then I have breakfast. After that, I go to school by bus. In the evening, I do my homework.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I described my school day in three or four full sentences.",
+            "I used first, then and after that in a logical order.",
             "I spoke clearly and calmly."
           ],
           "id": "g7-speak-s2-4"
@@ -215,12 +213,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "May I borrow a pencil, please?",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g7-speak-s3-2"
         },
@@ -249,9 +247,8 @@
           "prompt": "You are in a shop. Ask for something politely and thank the person.",
           "model": "Excuse me, could I have a bottle of water, please? Thank you very much.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I asked for something politely.",
+            "I thanked the person.",
             "I spoke clearly and calmly."
           ],
           "id": "g7-speak-s3-4"
@@ -292,12 +289,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "There is a small garden next to my house.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g7-speak-s4-2"
         },
@@ -326,9 +323,9 @@
           "prompt": "Describe a favourite room in three sentences. It can be real or imaginary.",
           "model": "My favourite room is the living room. It is big and bright. There is a comfortable sofa where my family sits together.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I named the room.",
+            "I used three full sentences.",
+            "I described the room and mentioned one thing in it.",
             "I spoke clearly and calmly."
           ],
           "id": "g7-speak-s4-4"
@@ -369,12 +366,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
-          "model": "I don't like fast food because it isn't healthy.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
+          "model": "I don't like crowded places because it is difficult to talk quietly there.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g7-speak-s5-2"
         },
@@ -382,7 +379,7 @@
           "type": "speak",
           "mode": "swap",
           "prompt": "Build your own sentence, then say it.",
-          "model": "I love maths because it is like a puzzle.",
+          "model": "I love maths because it is interesting.",
           "checklist": [
             "I chose my own words.",
             "My sentence is complete.",
@@ -403,9 +400,9 @@
           "prompt": "Talk about one thing you like and one thing you don't like. Give a reason for each.",
           "model": "I like reading because I learn new things. I don't like waking up late because I feel rushed.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I said one thing I like and one thing I don't like.",
+            "I used a full sentence for each idea.",
+            "I gave a reason for each idea.",
             "I spoke clearly and calmly."
           ],
           "id": "g7-speak-s5-4"
@@ -421,7 +418,7 @@
       },
       "session": {
         "en": "Giving simple directions",
-        "ar": "إعطاء اتجاهات بسيطة"
+        "ar": "إرشاد الآخرين إلى مكانٍ ما"
       },
       "lesson": {
         "en": "Go straight. / Turn left / right. / It's on your left. / It's next to…",
@@ -446,12 +443,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Go straight and turn left. It's on your right.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said both sentences clearly.",
+            "I said the directions again without looking."
           ],
           "id": "g7-speak-s6-2"
         },
@@ -477,12 +474,12 @@
         {
           "type": "speak",
           "mode": "free",
-          "prompt": "Explain how to go from your classroom to the school gate.",
+          "prompt": "Imagine a school. Explain how to go from a classroom to its main entrance. Give two or three steps and use a landmark. Do not name your real school or share its layout.",
           "model": "Leave the classroom and turn left. Go straight past the library. The gate is in front of you.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I gave two or three steps in a clear order.",
+            "I used direction words and a landmark.",
+            "I did not name my real school or give its layout.",
             "I spoke clearly and calmly."
           ],
           "id": "g7-speak-s6-4"

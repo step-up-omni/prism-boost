@@ -97,3 +97,25 @@ test("speaking/writing never gate on word count and always offer a checklist + m
     assert.equal(it.minWords, undefined, `${it.id} minWords not used as a quality gate`);
   }
 });
+test("friendly correspondence only: no formal letter phrases anywhere in the bank, recovery tasks included", () => {
+  const strings = (o) => (typeof o === "string" ? [o] : Array.isArray(o) ? o.flatMap(strings) : o && typeof o === "object" ? Object.values(o).flatMap(strings) : []);
+  const formal = /Dear (Mr|Mrs|Ms|Sir|Madam)\b|Yours (sincerely|faithfully)|To whom it may concern|I am writing to (complain|request|ask|apply)/i;
+  for (const { g, s, p } of packs) for (const t of strings(p)) assert.ok(!formal.test(t), `g${g}/${s}: ${t}`);
+});
+test("letter and email models put the greeting, message, closing and name on separate lines", () => {
+  for (const { it } of all) if (it.type === "write" && /\b(note|email)\b/i.test(it.prompt) && /^(Hi|Hello|Dear) /.test(it.model)) {
+    assert.ok(/^(Hi|Hello|Dear) [^\n]+,\n/.test(it.model), `${it.id}: greeting on its own line`);
+    if (/(Best wishes|Take care|See you soon|Thanks),/.test(it.model)) assert.ok(/(Best wishes|Take care|See you soon|Thanks),\n[^\n]+$/.test(it.model), `${it.id}: closing then name on its own line`);
+  }
+});
+test("every recovery task keeps a valid answer and option hints that match its options", () => {
+  for (const { it } of all) for (const x of [it, it.recovery].filter(Boolean)) {
+    if (Array.isArray(x.options) && Number.isInteger(x.answer)) assert.ok(x.answer >= 0 && x.answer < x.options.length, x.id || `${it.id}/recovery`);
+    for (const k of Object.keys(x.optionHints || {})) assert.ok((x.options || []).includes(k), `${it.id}: hint key ${k}`);
+    if (x.icons) assert.ok(x.icons.length === x.options.length && x.icons.every(Boolean), `${it.id}: icons`);
+  }
+});
+test("no literal dotted keys (e.g. \"passage.audioText\") in any activity or recovery task", () => {
+  const walk = (o, at) => { if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) { assert.ok(Array.isArray(o) || !k.includes("."), `${at}: key ${k}`); walk(v, `${at}.${k}`); } };
+  for (const { g, s, p } of packs) walk(p, `g${g}/${s}`);
+});

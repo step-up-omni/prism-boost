@@ -47,14 +47,14 @@ Reviewers open any path with `&preview=1`, for example `?grade=8&skill=grammar&p
 
 **Linguistic.** British English throughout (colour, favourite, organise, centre, practise as a verb, petrol station, car park, revise, timetable, "Yours sincerely"). Every gap has one grammatical answer; distractors are real learner errors (e.g. *studyed*, *goed*, *more large*, *Although…, but*). Arabic hints and lessons use Modern Standard Arabic and were proofread for grammar and spelling.
 
-**Progression differs by grade, not only difficulty.** G7 works on core forms and literal detail (be/have, routines, finding details). G8 works on past narrative, comparison, instructions, inference from context and fact versus opinion. G9 works on present perfect and passive, the speaker's or writer's purpose, reference words, comparing texts, summarising, and formal and persuasive writing.
+**Progression differs by grade, not only difficulty.** G7 works on core forms and literal detail (be/have, routines, finding details). G8 works on past narrative, comparison, instructions, inference from context and fact versus opinion. G9 works on present perfect and passive, the speaker's or writer's purpose, reference words, comparing texts, summarising, friendly correspondence only (greeting, message and friendly closing) and persuasive writing.
 
 **Cultural and values check.** The themes are family, school, honesty, cooperation, volunteering, Ramadan giving, the environment, and Gulf heritage: Al Zubarah Fort, pearl diving and the *fattam*, Sadu weaving, Arabic coffee, dates, falcons, the Arabian oryx and Souq Waqif. Names are Arab and gender roles are neutral. There are no inappropriate topics, and an automated screen backs this up. Speaking and writing prompts never ask for real personal data; students use a made-up name and age.
 
 ## 4. Privacy and speaking
 - No accounts, database, analytics or external requests; the tests confirm **0 requests outside the site**.
 - The device stores only session statuses, for example `pb2:g8:grammar → {"start-1":{"attempts":1,"best":"mastered","last":"mastered"}}`. Answers and writing are not stored.
-- **Microphone**: off by default. It starts only after a consent notice, and "No, thanks" is respected. The notice says the browser may send the voice to its provider's speech service and that Prism Boost does not record it. The result reads "the browser recognised X of Y words" with a clear statement that **this is rough word matching, not pronunciation assessment**. It never affects progress.
+- **Microphone**: removed from the pupil release after the 2026-12 independent review (PB-001). Speaking is practised aloud with the model and the self-check; no audio is captured or sent anywhere. If a school later approves it, only strictly on-device recognition may be considered.
 - **Listening audio** is synthetic speech from the student's browser, and the page says so. The transcript appears after answering; it opens immediately if there is no voice.
 
 ## 5. Evidence (all in `docs/evidence/`)
@@ -80,7 +80,7 @@ The full runs above came before two final wording fixes (G8 grammar comparatives
 
 ## 6. Limits and what was not tested
 - **Real devices:** tested in Chromium (desktop and iPhone 13 emulation), not on physical iPhones, Android phones or Safari. Still to check: the native share menu, synthetic voices per device, and Safari's speech recognition.
-- **Real speech recognition** was simulated; the provider service was not called.
+- **Speech recognition** is not part of the pupil release (removed after the 2026-12 review).
 - **Session length (3–5 min)** is an estimate, not measured with students.
 - **Low-power mode** is chosen automatically from browser hints (memory, CPU, data saver) or `?lite=1`; it was not measured on a real low-end phone.
 - **Human review:** the bank is original and carefully reviewed, but it should still be read by a second English teacher before approval.

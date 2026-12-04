@@ -10,8 +10,8 @@
   "status": "reviewed",
   "learn": [
     {
-      "en": "Listen to the model, then say it slowly and clearly.",
-      "ar": "استمع إلى النموذج، ثم قله ببطء ووضوح."
+      "en": "Listen to the model if audio is available, or read it first. Then say it slowly and clearly.",
+      "ar": "استمع إلى النموذج إن كان الصوت متاحًا، أو اقرأه أولًا، ثم قله ببطء ووضوح."
     },
     {
       "en": "Change the words to talk about yourself. There is no single right answer.",
@@ -41,7 +41,7 @@
           "type": "mcq",
           "prompt": "A friend asks, 'What did you do at the weekend?' Which answer fits?",
           "hint": "السؤال بالماضي (did).",
-          "explain": "Questions with did need a past answer: I went…",
+          "explain": "‘What did you do …?’ asks about a finished past event. The matching reply is ‘I went to the museum with my cousins’.",
           "options": [
             "I went to the museum with my cousins.",
             "I will go to the museum.",
@@ -53,12 +53,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Yesterday, I visited my grandfather and we had lunch together.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s1-2"
         },
@@ -77,7 +77,7 @@
             "the beach",
             "the park",
             "my uncle's farm",
-            "the mall"
+            "the shopping centre"
           ],
           "id": "g8-speak-s1-3"
         },
@@ -87,9 +87,9 @@
           "prompt": "Talk about a weekend (real or invented): where you went, what you did and how it was.",
           "model": "Last weekend, I went to the desert with my family. We had a barbecue and looked at the stars. It was amazing.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I said where I went.",
+            "I said what I did and how I felt about it.",
+            "I used the past tense in full sentences.",
             "I spoke clearly and calmly."
           ],
           "id": "g8-speak-s1-4"
@@ -130,12 +130,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "How about organising a school clean-up?",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s2-2"
         },
@@ -162,11 +162,11 @@
           "type": "speak",
           "mode": "free",
           "prompt": "Suggest an activity for your class at the end of term, and give one reason.",
-          "model": "Why don't we plant trees in the school garden? It will make the playground cooler.",
+          "model": "Why don't we plant shade trees in the school garden? When they grow, their shade will give us a cooler place to sit.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I suggested one activity.",
+            "I used a polite suggestion such as ‘Why don't we …?’",
+            "I explained why I suggested it.",
             "I spoke clearly and calmly."
           ],
           "id": "g8-speak-s2-4"
@@ -207,12 +207,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Would you like to come to my house on Friday?",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s3-2"
         },
@@ -239,11 +239,11 @@
           "type": "speak",
           "mode": "free",
           "prompt": "Invite a friend (use a made-up name) to an event. Say what, when and where.",
-          "model": "Would you like to come to the science fair with me? It's on Thursday at ten in the main hall.",
+          "model": "Hi Omar! Would you like to come to the science fair with me? It's on Thursday at ten in the main hall.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I invited a friend politely and used a made-up name.",
+            "I said what the event was.",
+            "I said when and where it was.",
             "I spoke clearly and calmly."
           ],
           "id": "g8-speak-s3-4"
@@ -272,7 +272,7 @@
           "type": "mcq",
           "prompt": "Which sentence compares correctly?",
           "hint": "صفة قصيرة: er + than.",
-          "explain": "Short adjective + -er + than: hotter than.",
+          "explain": "Use ‘hotter than’ to compare two seasons. Double the final t in ‘hot’ before adding -er.",
           "options": [
             "Summer is more hot winter.",
             "Summer is hotter than winter.",
@@ -284,12 +284,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Reading a book is more relaxing than watching TV.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s4-2"
         },
@@ -316,12 +316,11 @@
           "type": "speak",
           "mode": "free",
           "prompt": "Compare two places you know (for example, the beach and the desert). Say which you prefer and why.",
-          "model": "The beach is cooler than the desert in summer, but the desert is quieter. I prefer the beach because I love swimming.",
+          "model": "In summer, the beach near my town often feels cooler than the desert, but the desert is usually quieter. I prefer the beach because I enjoy the sea breeze.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
-            "I spoke clearly and calmly."
+            "I compared two places and explained which one I prefer.",
+            "I used clear sentences or short instructions.",
+            "I spoke clearly and at a steady pace."
           ],
           "id": "g8-speak-s4-4"
         }
@@ -341,7 +340,7 @@
       "lesson": {
         "en": "What should I do? / You should… / You shouldn't… / If I were you, I'd…",
         "ar": "اطلب النصيحة وقدّمها باستخدام should.",
-        "example": "You should sleep earlier.",
+        "example": "You should go to bed earlier.",
         "more": "Give a reason: …because it helps you focus."
       },
       "items": [
@@ -349,7 +348,7 @@
           "type": "mcq",
           "prompt": "Your friend says, 'I'm always tired in class.' Which is good advice?",
           "hint": "النصيحة المفيدة تحل المشكلة.",
-          "explain": "Sleeping earlier solves the problem of tiredness.",
+          "explain": "‘You should go to bed earlier’ is suitable advice. Getting enough sleep can help if your friend is tired because they stay up late.",
           "options": [
             "Don't sleep.",
             "You should go to bed earlier.",
@@ -361,12 +360,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "You shouldn't use your phone before bed.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s5-2"
         },
@@ -395,9 +394,9 @@
           "prompt": "A classmate is nervous about a presentation. Give two pieces of advice.",
           "model": "You should practise in front of your family. You should also speak slowly and breathe calmly.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I gave two different pieces of advice.",
+            "I used ‘should’ with the base form of a verb.",
+            "I spoke in full sentences.",
             "I spoke clearly and calmly."
           ],
           "id": "g8-speak-s5-4"
@@ -438,12 +437,12 @@
         {
           "type": "speak",
           "mode": "repeat",
-          "prompt": "Listen and repeat.",
+          "prompt": "Listen to the model if audio is available, or read it. Then say it aloud.",
           "model": "Suddenly, the lights went out, but we stayed calm.",
           "checklist": [
-            "I listened to the model first.",
-            "I said the whole sentence clearly.",
-            "I said it again without looking."
+            "I listened to or read the model first.",
+            "I said the complete model clearly.",
+            "I tried saying it again without looking."
           ],
           "id": "g8-speak-s6-2"
         },
@@ -472,9 +471,9 @@
           "prompt": "Tell a short story (true or invented) in four sentences using first, then, suddenly, in the end.",
           "model": "First, we went to the beach. Then we built a sandcastle. Suddenly, a big wave destroyed it. In the end, we laughed and built a bigger one.",
           "checklist": [
-            "I answered the question.",
-            "I used full sentences.",
-            "I gave a reason or an example.",
+            "I told a story in four sentences.",
+            "I used first, then, suddenly and in the end in order.",
+            "I used the past tense.",
             "I spoke clearly and calmly."
           ],
           "id": "g8-speak-s6-4"

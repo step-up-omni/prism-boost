@@ -40,8 +40,8 @@
         {
           "type": "mcq",
           "prompt": "Where are the speakers?",
-          "hint": "ابحث عن كلمات مثل medicine وtablets.",
-          "explain": "Clues: “Take two tablets a day after meals” and “cough tablets” → a pharmacy.",
+          "hint": "استمع إلى الكلمات الدالة على مكان بيع الأدوية، مثل pharmacist.",
+          "explain": "The words pharmacist and medicine label tell us they are at a pharmacy.",
           "options": [
             "at a restaurant",
             "at a pharmacy",
@@ -58,8 +58,8 @@
         {
           "type": "mcq",
           "prompt": "Who is the second speaker?",
-          "hint": "من يعطي تعليمات الدواء؟",
-          "explain": "The second speaker explains how to take the medicine, so it is the pharmacist.",
+          "hint": "استمع إلى الشخص الثاني: ماذا يقول عن وظيفته؟",
+          "explain": "The second speaker says, “I’m the pharmacist.”",
           "recovery": {
             "type": "mcq",
             "prompt": "Who is speaking?",
@@ -86,18 +86,18 @@
           "type": "mcq",
           "prompt": "What is the customer's problem?",
           "hint": "ماذا طلب الزبون؟",
-          "explain": "The customer says: “I need something for a bad cough.”",
+          "explain": "The customer says, “I have a bad cough.”",
           "recovery": {
             "type": "mcq",
-            "prompt": "Where is the speaker?",
-            "explain": "savings account → bank.",
+            "prompt": "What is the speaker's problem?",
+            "explain": "‘My library card is missing’ tells you what the speaker needs help with.",
             "passage": {
-              "audioText": "I'd like to open a savings account, please."
+              "audioText": "Excuse me, my library card is missing. Could you help me get a new one?"
             },
             "options": [
-              "at a school",
-              "at a bank",
-              "at a library"
+              "The library is closed.",
+              "The library card is missing.",
+              "A book is late."
             ],
             "answer": 1
           },
@@ -127,7 +127,7 @@
         }
       ],
       "passage": {
-        "audioText": "Good afternoon. I need something for a bad cough. — Try these cough tablets. Take two tablets a day after meals, and drink lots of warm water."
+        "audioText": "Good afternoon. I have a bad cough. Could I speak to the pharmacist? — Of course. I’m the pharmacist. I can help you understand the label, and please ask a parent or carer before taking any medicine."
       }
     },
     {
@@ -143,7 +143,7 @@
       },
       "lesson": {
         "en": "The main idea is the big message, not one small detail.",
-        "ar": "الفكرة الرئيسة هي الرسالة العامة للحديث، لا تفصيلة صغيرة فيه.",
+        "ar": "الفكرة الرئيسة هي الرسالة العامة للحديث، وليست تفصيلًا صغيرًا فيه.",
         "example": "Talk: saving water at home → main idea: small actions save a lot of water.",
         "more": "Details support the main idea."
       },
@@ -168,17 +168,17 @@
           "explain": "Turning off the tap is one of the small actions in the talk.",
           "recovery": {
             "type": "mcq",
-            "prompt": "What is the main idea?",
-            "explain": "Both details support one idea: walking is healthy.",
+            "prompt": "Which detail supports the idea that walking is good for health?",
+            "explain": "‘May help you sleep better’ is a specific benefit mentioned in the talk.",
             "passage": {
-              "audioText": "Walking for thirty minutes a day keeps your heart healthy and helps you sleep better."
+              "audioText": "Regular walking can help keep your heart healthy and may help you sleep better."
             },
             "options": [
-              "Hearts are strong.",
-              "Sleep is important.",
-              "Walking is good for your health."
+              "It is free.",
+              "It helps you sleep better.",
+              "It takes place outdoors."
             ],
-            "answer": 2
+            "answer": 1
           },
           "options": [
             "Turn off the tap while brushing your teeth.",
@@ -196,17 +196,17 @@
           "explain": "The speaker says: “Water gardens early in the morning, when it is cooler.” At noon the water evaporates quickly.",
           "recovery": {
             "type": "mcq",
-            "prompt": "When should you charge your phone?",
-            "explain": "before you go to bed.",
+            "prompt": "What is the main idea of the talk?",
             "passage": {
-              "audioText": "Charge your phone before you go to bed, not during lessons."
+              "audioText": "You can make the school garden better for butterflies. Plant flowers and leave a quiet corner for insects."
             },
             "options": [
-              "during lessons",
-              "before bed",
-              "at lunch"
+              "Small changes can help butterflies in the school garden.",
+              "All insects eat leaves.",
+              "School gardens need more desks."
             ],
-            "answer": 1
+            "answer": 0,
+            "explain": "Both tips show how small changes can make the garden better for butterflies."
           },
           "id": "g9-liste-s2-3"
         },
@@ -216,7 +216,7 @@
           "hint": "نص جديد: ما الرسالة العامة؟",
           "explain": "Vocabulary, focus and imagination are all benefits of daily reading → the main idea.",
           "passage": {
-            "audioText": "Reading for just twenty minutes a day helps you learn new vocabulary. It also improves your focus and develops your imagination."
+            "audioText": "Reading regularly can help you learn new words. It can also help you concentrate and imagine new places and ideas."
           },
           "options": [
             "Libraries are quiet places.",
@@ -243,15 +243,15 @@
         "ar": "حقيقة أم رأي؟"
       },
       "lesson": {
-        "en": "A fact can be checked. An opinion shows what someone thinks: I think, the best, beautiful.",
-        "ar": "الحقيقة يمكن التحقق منها، والرأي يعبّر عن وجهة نظر المتحدث.",
+        "en": "A factual claim can be checked against evidence. A fact is a factual claim shown to be true. An opinion expresses a judgement or preference, often with clues such as I think or the best.",
+        "ar": "يمكن التحقق من صحة الادعاء بالرجوع إلى الأدلة. والحقيقة معلومة ثبتت صحتها، أما الرأي فيعبّر عن حكم أو تفضيل شخصي.",
         "example": "Fact: The museum opened in 2019. Opinion: It's the most beautiful building in the city.",
-        "more": "Opinion words: I believe, amazing, boring, should."
+        "more": "Expressions such as I believe, amazing and boring can signal an opinion. If a claim includes a number, check the source."
       },
       "items": [
         {
           "type": "mcq",
-          "prompt": "Which sentence from the talk is a FACT?",
+          "prompt": "Which sentence from this fictional talk gives a detail that could be checked?",
           "hint": "الحقيقة يمكن التحقق منها بالأرقام.",
           "explain": "40,000 seats can be checked. 'the best' and 'should' show opinions.",
           "options": [
@@ -291,14 +291,14 @@
         },
         {
           "type": "categorize",
-          "prompt": "Fact or opinion?",
+          "prompt": "Listen and sort the statements from the talk.",
           "categories": [
             "Fact",
             "Opinion"
           ],
           "items": [
             [
-              "The metro opened in 2019.",
+              "Passenger services on the Doha Metro began in 2019.",
               0
             ],
             [
@@ -306,7 +306,7 @@
               1
             ],
             [
-              "Trains come every five minutes.",
+              "The Red Line serves Hamad International Airport.",
               0
             ],
             [
@@ -315,13 +315,13 @@
             ]
           ],
           "hint": "هل يمكن إثباتها أم أنها رأي شخصي؟",
-          "explain": "Dates and times are facts. 'fun' and 'the cleanest I've seen' are opinions.",
+          "explain": "The opening year and the route can be checked. ‘Fun’ and ‘the cleanest metro I've seen’ express the speaker's opinion.",
           "recovery": {
             "type": "mcq",
             "prompt": "Is this a fact or an opinion?",
-            "explain": "A height can be measured → fact.",
+            "explain": "The mountain's height can be measured. ‘About’ shows the figure is rounded.",
             "passage": {
-              "audioText": "Mount Everest is 8,849 metres high."
+              "audioText": "Mount Everest is about 8,849 metres high."
             },
             "options": [
               "an opinion",
@@ -330,7 +330,10 @@
             ],
             "answer": 2
           },
-          "id": "g9-liste-s3-3"
+          "id": "g9-liste-s3-3",
+          "passage": {
+            "audioText": "Passenger services on the Doha Metro began in 2019. In my opinion, travelling by metro is fun. The Red Line serves Hamad International Airport. It's the cleanest metro I've seen."
+          }
         },
         {
           "type": "mcq",
@@ -341,7 +344,7 @@
             "audioText": "This adventure book has twelve chapters. I think the beginning is exciting, but the ending is disappointing. Still, it's one of the best books of the year."
           },
           "options": [
-            "It's the best book of the year.",
+            "It's one of the best books of the year.",
             "The book has twelve chapters.",
             "The ending is disappointing."
           ],
@@ -452,7 +455,7 @@
           "explain": "roast → grind → boil → add cardamom.",
           "layout": "lines",
           "passage": {
-            "audioText": "To make Arabic coffee, the beans are roasted first. Then they are ground. After that, they are boiled with water. Finally, cardamom is added for flavour."
+            "audioText": "Here is one way to make Arabic coffee. The beans are roasted first. Then they are ground. After that, the ground coffee is boiled with water. Finally, cardamom is added for flavour."
           },
           "id": "g9-liste-s4-4"
         }
@@ -605,7 +608,7 @@
           "type": "mcq",
           "prompt": "What is the speaker's purpose?",
           "hint": "استمع إلى Don't وdangerous.",
-          "explain": "“Don't swim here. The current is dangerous.” → a warning.",
+          "explain": "Don’t swim here and dangerous current are clues that the speaker is warning someone.",
           "recovery": {
             "type": "mcq",
             "prompt": "What is the speaker doing?",
@@ -621,7 +624,7 @@
             "answer": 1
           },
           "passage": {
-            "audioText": "Excuse me, please don't swim here. The current is very dangerous today. Use the area near the lifeguard instead."
+            "audioText": "Excuse me, please don't swim here. The current is very dangerous today. Stay out of the water and follow the lifeguard’s advice."
           },
           "options": [
             "to invite",
@@ -635,18 +638,18 @@
           "type": "mcq",
           "prompt": "What is the speaker's purpose?",
           "hint": "ابحث عن I'm sorry.",
-          "explain": "“I'm really sorry I broke your pen. I'll buy you a new one.” → an apology.",
+          "explain": "I’m really sorry signals an apology; the speaker also offers to replace the pen.",
           "recovery": {
             "type": "mcq",
-            "prompt": "What is the purpose?",
-            "explain": "Thank you = to thank.",
+            "prompt": "What is the speaker's main purpose?",
+            "explain": "‘I'm sorry I returned your book late’ gives the main purpose: to apologise.",
             "passage": {
-              "audioText": "Thank you so much for helping me carry the boxes."
+              "audioText": "I'm sorry I returned your book late. Thank you for waiting."
             },
             "options": [
-              "to thank",
-              "to warn",
-              "to complain"
+              "to apologise for returning the book late",
+              "to invite someone to read",
+              "to complain about a book"
             ],
             "answer": 0
           },
@@ -665,7 +668,7 @@
           "type": "mcq",
           "prompt": "What is the speaker's purpose?",
           "hint": "ابحث عن You should.",
-          "explain": "“You should make a timetable and start early.” → advice.",
+          "explain": "You should make a timetable and start revising early → advice.",
           "passage": {
             "audioText": "If you want to do well in the exams, you should make a timetable and start revising early. Try to sleep well, too."
           },

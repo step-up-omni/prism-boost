@@ -16,19 +16,42 @@ export const shuffle = (a) => { const b = [...a]; for (let i = b.length - 1; i >
 export const en = (text, cls = "") => h("p", { class: `en ${cls}`, dir: "ltr", lang: "en" }, text);
 export const hasTTS = () => typeof window !== "undefined" && "speechSynthesis" in window && typeof window.SpeechSynthesisUtterance === "function";
 
-export function speak(text, rate = 0.92) {
-  if (!hasTTS() || !text) return false;
+// Voice check: "gb" when an en-GB voice exists, "none" when voices are listed but none is British,
+// "unknown" while the browser has not listed its voices yet.
+export function gbVoice() {
+  if (!hasTTS()) return "none";
   try {
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-GB"; u.rate = rate;
-    const v = window.speechSynthesis.getVoices().find((x) => /^en(-|_)GB/i.test(x.lang)) || window.speechSynthesis.getVoices().find((x) => /^en(-|_)/i.test(x.lang));
-    if (v) u.voice = v;
-    window.speechSynthesis.speak(u);
+    const vs = window.speechSynthesis.getVoices();
+    if (!vs.length) return "unknown";
+    return vs.some((x) => /^en(-|_)GB/i.test(x.lang)) ? "gb" : "none";
+  } catch { return "unknown"; }
+}
+export const GB_FALLBACK = "الصوت البريطاني غير متاح على هذا الجهاز؛ يمكنك التدرّب باستخدام النص.";
+
+export function speak(text, rate = 0.92, onFail = null) {
+  if (!hasTTS() || !text) { if (onFail) onFail(); return false; }
+  try {
+    const ss = window.speechSynthesis;
+    ss.cancel();
+    const gb = ss.getVoices().filter((x) => /^en(-|_)GB/i.test(x.lang));
+    if (onFail && gbVoice() === "none") onFail();
+    const turns = String(text).split(/\s+—\s+/);   // dialogue: one utterance per speaker turn, never the dash itself
+    turns.forEach((t, i) => {
+      const u = new SpeechSynthesisUtterance(t);
+      u.lang = "en-GB"; u.rate = rate;
+      const v = gb.length ? gb[(i % 2) % gb.length] : null;
+      if (v) u.voice = v;
+      if (turns.length > 1 && i % 2 && gb.length < 2) u.pitch = 0.8;   // only one British voice: lower pitch marks the second speaker
+      if (onFail) u.onerror = (e) => { if (!e || (e.error !== "interrupted" && e.error !== "canceled")) onFail(); };
+      ss.speak(u);
+    });
     return true;
-  } catch { return false; }
+  } catch { if (onFail) onFail(); return false; }
 }
 export const stopSpeech = () => { try { if (hasTTS()) window.speechSynthesis.cancel(); } catch { /* ignore */ } };
+
+export const FICTION_NOTE = "استخدم أسماءً وتفاصيلَ خيالية، ولا تذكر اسمك الحقيقي أو عنوانك أو رقم هاتفك أو أي معلومات شخصية.";
+const fiction = () => h("p", { class: "small notice-inline fiction" }, "🛡️ ", FICTION_NOTE);
 
 const MSG = {
   right: "✓ صحيح!", rightSecond: "✓ صحيح بعد المحاولة الثانية — أحسنت التصحيح",
@@ -185,8 +208,6 @@ function spot(it, done, retry) {
 }
 
 // ---------- speaking ----------
-let micConsent = false; // asked once per page visit; never stored
-const words = (s) => s.toLowerCase().replace(/[’]/g, "'").replace(/[^a-z' ]/g, " ").split(/\s+/).filter(Boolean);
 
 function checklist(points) {
   const boxes = points.map((c) => h("label", { class: "check", dir: "ltr" }, h("input", { type: "checkbox" }), " ", h("span", { lang: "en" }, c)));
@@ -195,7 +216,6 @@ function checklist(points) {
 
 function speakItem(it, done) {
   const box = h("div", { class: "feedback", "aria-live": "polite" });
-  const mbox = h("div", { class: "feedback", "aria-live": "polite" });
   const tts = hasTTS();
   let current = it.model;
   const modelLine = en(`“${it.model}”`, "model");
@@ -214,50 +234,19 @@ function speakItem(it, done) {
     parts.push(modelLine);
     if (it.tips) parts.push(h("ul", { class: "tips", dir: "ltr" }, it.tips.map((t) => h("li", { lang: "en" }, t))));
   }
+  const gbNote = h("p", { class: "small notice-inline", hidden: true }, GB_FALLBACK);
+  const noGB = () => { gbNote.hidden = false; };
   if (it.mode !== "free") parts.push(h("div", { class: "row" },
-    tts ? h("button", { type: "button", class: "ghost", onclick: () => speak(current) }, "🔊 استمع") : null,
-    tts ? h("button", { type: "button", class: "ghost", onclick: () => speak(current, 0.7) }, "🐢 أبطأ") : null));
+    tts ? h("button", { type: "button", class: "ghost", onclick: () => speak(current, 0.92, noGB) }, "🔊 استمع") : null,
+    tts ? h("button", { type: "button", class: "ghost", onclick: () => speak(current, 0.7, noGB) }, "🐢 أبطأ") : null), gbNote);
   if (!tts && it.mode !== "free") parts.push(h("p", { class: "small notice-inline" }, "الصوت غير متاح في هذا المتصفح؛ اقرأ النموذج بصوتك."));
-  const SR = typeof window !== "undefined" && (window.SpeechRecognition || window.webkitSpeechRecognition);
-  if (SR) {
-    const run = () => {
-      let r;
-      try { r = new SR(); } catch { mbox.className = "feedback info"; put(mbox, h("strong", {}, "أداة التعرف على الكلمات غير متاحة في هذا المتصفح.")); return; }
-      r.lang = "en-GB"; r.interimResults = false; r.maxAlternatives = 1; mic.disabled = true; mic.textContent = "🎙️ أستمع الآن…";
-      const target = words(it.mode === "free" ? "" : current);
-      r.onresult = (e) => {
-        const said = e.results[0][0].transcript; const got = new Set(words(said));
-        mbox.className = "feedback info";
-        put(mbox,
-          target.length ? h("strong", {}, `تعرّف المتصفح على ${target.filter((w) => got.has(w)).length} من ${target.length} كلمات النموذج`) : h("strong", {}, "هذا ما تعرّف عليه المتصفح:"),
-          en(`“${said}”`),
-          h("p", { class: "small" }, "هذه مطابقة كلمات تقريبية وليست تقييمًا للنطق. قد يخطئ التعرف بسبب الضوضاء أو اللهجة أو الميكروفون. قيّم نفسك بقائمة التحقق."));
-      };
-      r.onerror = (e) => { mbox.className = "feedback info"; put(mbox, h("strong", {}, e.error === "not-allowed" ? "لم يُسمح باستخدام الميكروفون. تدرّب بصوتك دون الأداة." : "لم نتمكن من التعرف على الكلام. لا بأس — تدرّب بصوتك وقيّم نفسك.")); };
-      const guard = setTimeout(() => { try { r.abort(); } catch { /* already stopped */ } }, 12000);
-      r.onend = () => { clearTimeout(guard); mic.disabled = false; mic.textContent = "🎙️ جرّب التعرف على الكلمات (اختياري)"; };
-      try { r.start(); } catch { r.onend(); }
-    };
-    const consent = h("div", { class: "consent", role: "group", "aria-label": "موافقة الميكروفون", hidden: true },
-      h("strong", {}, "قبل استخدام الميكروفون"),
-      h("ul", {},
-        h("li", {}, "هذه الأداة اختيارية ومعطّلة افتراضيًا، ويمكنك التدرّب دونها."),
-        h("li", {}, "قد يرسل المتصفح صوتك إلى خدمة التعرف على الكلام لدى مزوّد المتصفح (مثل Google أو Apple) لتحويله إلى نص."),
-        h("li", {}, "Prism Boost لا يسجّل صوتك ولا يحفظه ولا يرسله إلى أي جهة."),
-        h("li", {}, "النتيجة مطابقة كلمات تقريبية، وليست تقييمًا للنطق، ولا تؤثر في التقدم.")),
-      h("div", { class: "row" },
-        h("button", { type: "button", class: "primary", onclick: () => { micConsent = true; consent.hidden = true; run(); } }, "موافق، جرّب"),
-        h("button", { type: "button", class: "ghost", onclick: () => { consent.hidden = true; mic.focus(); } }, "لا، شكرًا")));
-    const mic = h("button", { type: "button", class: "ghost", onclick: () => { if (micConsent) run(); else { consent.hidden = false; consent.querySelector("button").focus(); } } }, "🎙️ جرّب التعرف على الكلمات (اختياري)");
-    parts.push(h("div", { class: "row" }, mic), consent, mbox);
-  } else {
-    parts.push(h("p", { class: "small" }, "الميكروفون غير متاح في هذا المتصفح — لا بأس، تدرّب بصوتك وقيّم نفسك بقائمة التحقق."));
-  }
+  // Pupil release: no speech recognition (no audio can reach a browser provider). Oral practice + self-check only.
+  parts.push(fiction(), h("p", { class: "small notice-inline" }, "🎙️ تدرّب بصوتك، ثم راجع قائمة التحقق. لا يحتاج هذا النشاط إلى الميكروفون."));
   const cl = checklist(it.checklist);
   const fin = h("button", { type: "button", class: "primary", onclick: () => {
     fin.disabled = true; cl.lock(); const all = cl.all();
     box.className = "feedback ok";
-    put(box, h("strong", {}, all ? "✓ أحسنت! راجعت كل بنود التحقق" : `✓ تدرّبت. راجعت ${cl.count()} من ${it.checklist.length} بنود`),
+    put(box, h("strong", {}, all ? "✓ أحسنت! راجعت كل بنود التحقق" : `✓ راجعتَ ${cl.count()} من ${it.checklist.length} بنود. يمكنك التدرّب مجددًا لمراجعة البنود المتبقية.`),
       h("p", { class: "small" }, "مهارة التحدث تعتمد على مراجعتك الذاتية أو مراجعة معلمك؛ لا يقيّم التطبيق نطقك آليًا."),
       it.mode !== "repeat" ? h("details", {}, h("summary", {}, "قارن بنموذج"), modelLine.cloneNode(true)) : null);
     done({ reviewed: all });
@@ -268,7 +257,7 @@ function speakItem(it, done) {
 
 // ---------- writing ----------
 function writeItem(it, done) {
-  const ta = h("textarea", { dir: "ltr", lang: "en", rows: "5", placeholder: "Write here…", "aria-label": "كتابتك", autocomplete: "off", spellcheck: "true" });
+  const ta = h("textarea", { dir: "ltr", lang: "en", rows: "5", placeholder: "Write here…", "aria-label": "كتابتك", autocomplete: "off", spellcheck: "false", autocorrect: "off", autocapitalize: "off" });
   const wc = () => ta.value.trim().split(/\s+/).filter(Boolean).length;
   const count = h("span", { class: "count", dir: "ltr", "aria-live": "off" }, "0 words");
   ta.addEventListener("input", () => { count.textContent = `${wc()} words`; });
@@ -284,12 +273,14 @@ function writeItem(it, done) {
     if (!wc()) { hint(box, "اكتب محاولتك أولًا، ولو جملة واحدة."); return; }
     finish.disabled = true; cl.lock(); const all = cl.all();
     box.className = "feedback ok";
-    put(box, h("strong", {}, all ? "✓ ممتاز! راجعت كل البنود" : `✓ أحسنت! راجعت ${cl.count()} من ${it.checklist.length} بنود — عُد إلى الباقي`),
+    put(box, h("strong", {}, all ? "✓ ممتاز! راجعت كل البنود" : `✓ راجعتَ ${cl.count()} من ${it.checklist.length} بنود. يمكنك التدرّب مجددًا لمراجعة البنود المتبقية.`),
       h("p", {}, "قارن كتابتك بهذا النموذج؛ هو مثال واحد وليس الإجابة الوحيدة:"), en(it.model, "model"),
-      h("p", { class: "small" }, "عدد الكلمات لا يدل على جودة الكتابة؛ المهم وضوح الفكرة وصحة الجمل. لا تُحفظ كتابتك ولا تُرسل إلى أي مكان."));
+      h("p", { class: "small" }, "عدد الكلمات لا يدل على جودة الكتابة؛ المهم وضوح الفكرة وصحة الجمل. لا يحفظ Prism Boost ما تكتبه، ولا يرسله إلى خادم للتطبيق."));
     done({ reviewed: all });
   } }, "أنهيت الكتابة");
-  return h("div", { class: "act" }, en(it.prompt, "prompt"), helpBtn, helpBox, ta, count, cl.el, h("div", { class: "row" }, finish), box);
+  const peek = h("details", { class: "peek" }, h("summary", {}, "اطّلع على النموذج قبل الإنهاء (اختياري)"),
+    h("p", { class: "small" }, "مثال واحد وليس الإجابة الوحيدة. اكتب بأسلوبك، ثم راجع نفسك بقائمة التحقق."), en(it.model, "model"));
+  return h("div", { class: "act" }, en(it.prompt, "prompt"), helpBtn, helpBox, fiction(), ta, count, peek, cl.el, h("div", { class: "row" }, finish), box);
 }
 
 export function renderItem(item, done, { mode = "practice" } = {}) {

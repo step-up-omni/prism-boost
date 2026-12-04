@@ -10,8 +10,8 @@
   "status": "reviewed",
   "learn": [
     {
-      "en": "Read the question, then find the sentence in the text that answers it.",
-      "ar": "اقرأ السؤال، ثم ابحث في النص عن الجملة التي تجيب عنه."
+      "en": "Read the question first. For details, find words that support your answer. For the main idea, use clues from across the text.",
+      "ar": "اقرأ السؤال أولًا. وللإجابة عن التفاصيل، ابحث عن الكلمات التي تؤيد إجابتك. وللفكرة العامة، اجمع القرائن من أجزاء النص المختلفة."
     },
     {
       "en": "A good detective shows evidence: which words in the text prove your answer?",
@@ -31,8 +31,8 @@
         "ar": "القراءة السريعة لفهم الفكرة العامة"
       },
       "lesson": {
-        "en": "Skim: read the title, first sentence and last sentence to get the gist (general idea).",
-        "ar": "القراءة السريعة: اقرأ العنوان والجملة الأولى والأخيرة لتلتقط الفكرة العامة.",
+        "en": "Skim for the general idea. Read the title if there is one, then look quickly at the first and last sentences and any repeated key words.",
+        "ar": "لتمييز الفكرة العامة، اقرأ العنوان إن وُجد، وألقِ نظرة سريعة على أول جملة وآخر جملة والكلمات الرئيسة المتكررة.",
         "example": "Title: Why sleep matters → gist: sleep is important for health and learning.",
         "more": "Don't stop at every new word when you skim."
       },
@@ -57,15 +57,15 @@
           "explain": "The text says: “A school started a reading club to help students enjoy books.”",
           "recovery": {
             "type": "mcq",
-            "prompt": "Why were the lanes built?",
-            "explain": "to + purpose.",
+            "prompt": "What is this notice mainly about?",
+            "explain": "All three sentences concern the new cycle lanes and what they make possible.",
             "passage": {
-              "text": "The council built new cycle lanes to make the roads safer for cyclists."
+              "text": "The council built new cycle lanes to make trips safer. The lanes connect homes, schools and shops. More people can now cycle across town."
             },
             "options": [
-              "to make the roads safer",
-              "to save money",
-              "to stop cars"
+              "New cycle lanes make trips around town safer.",
+              "Shops are open late.",
+              "Schools need more classrooms."
             ],
             "answer": 0
           },
@@ -79,9 +79,9 @@
         },
         {
           "type": "mcq",
-          "prompt": "How often do members meet?",
-          "hint": "ابحث عن عبارة تكرار.",
-          "explain": "The text says: “Members meet once a week.”",
+          "prompt": "Which detail shows how the club helped students build a reading habit?",
+          "hint": "ابحث عن النشاط الذي يكرّره أعضاء النادي ويشجّعهم على القراءة.",
+          "explain": "The members meet every week and share stories they enjoy. This gives them a regular chance to read and talk about books.",
           "recovery": {
             "type": "mcq",
             "prompt": "How often does it meet?",
@@ -97,9 +97,9 @@
             "answer": 0
           },
           "options": [
-            "every day",
-            "twice a month",
-            "once a week"
+            "The club cancels meetings.",
+            "Members must finish ten books.",
+            "Members meet once a week and share their favourite stories."
           ],
           "answer": 2,
           "id": "g9-compr-s1-3"
@@ -108,7 +108,7 @@
           "type": "mcq",
           "prompt": "What is the gist of this text?",
           "hint": "نص جديد: الفكرة العامة.",
-          "explain": "The first and last sentences both talk about benefits for the community and for the volunteer.",
+          "explain": "The opening introduces the benefit to the community. The last sentence adds the benefit to volunteers: confidence and new skills.",
           "passage": {
             "text": "Volunteering helps the community in many ways. Volunteers support the elderly, clean public places and help at events. At the same time, volunteers gain confidence and new skills."
           },
@@ -140,7 +140,7 @@
         "en": "Scan tables and schedules for one fact at a time: a time, a place, a price.",
         "ar": "ابحث بعينك في الجدول عن معلومة واحدة كل مرة.",
         "example": "Science fair — Hall B — 10:00–12:00",
-        "more": "Read the column titles first."
+        "more": "Read the headings if there are columns. In a list, find the event name first and then read its time or place."
       },
       "items": [
         {
@@ -186,7 +186,7 @@
         {
           "type": "mcq",
           "prompt": "How long is the robotics workshop?",
-          "hint": "احسب من 9:00 إلى 10:30.",
+          "hint": "ابحث أولًا عن وقت بداية الورشة ونهايتها في الجدول، ثم احسب الفرق بينهما.",
           "explain": "9:00 to 10:30 = 90 minutes = one and a half hours.",
           "recovery": {
             "type": "mcq",
@@ -266,7 +266,7 @@
           "type": "mcq",
           "prompt": "Which sentence shows the writer is trying to persuade?",
           "hint": "اختر الجملة التي تحثّ القارئ.",
-          "explain": "This sentence encourages the reader to act.",
+          "explain": "‘Together we can make a difference!’ appeals to the reader to act. The other choices give an instruction and a factual reason.",
           "recovery": {
             "type": "mcq",
             "prompt": "What is the purpose?",
@@ -282,9 +282,9 @@
             "answer": 0
           },
           "options": [
-            "The event starts at 7 a.m.",
+            "Bring gloves and a hat.",
             "Together we can make a difference!",
-            "The beach is 2 km long."
+            "Plastic harms turtles and fish."
           ],
           "answer": 1,
           "id": "g9-compr-s3-2"
@@ -319,10 +319,10 @@
         {
           "type": "mcq",
           "prompt": "What is the writer's purpose?",
-          "hint": "نص جديد: حقائق وأرقام فقط.",
-          "explain": "The text gives facts (dates, numbers) without trying to persuade → to inform.",
+          "hint": "هل يقدّم الكاتب معلومات، أم يحاول تغيير رأيك؟",
+          "explain": "The passage gives information about the Arabian oryx and the work to protect it. It does not mainly try to entertain or persuade, so the purpose is to inform.",
           "passage": {
-            "text": "The Arabian oryx is the national animal of Qatar. It can live without drinking water for weeks. By 1972 it had disappeared from the wild, but it was later saved."
+            "text": "The Arabian oryx is Qatar’s national animal. It is adapted to desert life and can get some of the water it needs from plants. It disappeared from the wild in the 1970s, and conservation programmes later returned it to parts of its former range."
           },
           "options": [
             "to entertain",
@@ -349,10 +349,10 @@
         "ar": "إلامَ تعود الضمائر؟"
       },
       "lesson": {
-        "en": "Pronouns (it, they, this, them) refer back to a noun you read earlier.",
-        "ar": "الضمائر مثل it وthey وthis تعود إلى اسم ذُكر قبلها.",
+        "en": "Pronouns such as it, they and them often refer back to a noun or noun phrase. This can also refer back to a whole idea or action.",
+        "ar": "كلمات الإحالة مثل it وthey وthem قد تعود إلى اسم أو عبارة اسمية سبقتها. وقد تشير this إلى فكرة أو فعل ذُكر من قبل.",
         "example": "Rashid made a timetable. It helped him finish tasks early. → It = the timetable",
-        "more": "Read the sentence before the pronoun."
+        "more": "Read the words around the pronoun. Look in the same sentence as well as the one before it."
       },
       "items": [
         {
@@ -399,7 +399,7 @@
           "type": "mcq",
           "prompt": "What was the result of Rashid's change?",
           "hint": "ابحث عن Now.",
-          "explain": "The text says: “Now he has more time to rest.”",
+          "explain": "Now he has more time to rest. Here, he refers to Rashid.",
           "recovery": {
             "type": "mcq",
             "prompt": "What does 'This' refer to?",
@@ -426,9 +426,9 @@
           "type": "mcq",
           "prompt": "What does 'they' refer to in the last sentence?",
           "hint": "نص جديد.",
-          "explain": "The falcons are the ones that fly fast; 'they can fly' refers to the falcons.",
+          "explain": "The falcons see the lure, so ‘they’ refers to the falcons.",
           "passage": {
-            "text": "Falcon owners train their birds for many months. The judges watch carefully during the race. The falcons are amazing because they can fly at more than 80 kilometres per hour."
+            "text": "Falcon owners train their birds for many months. The judges watch carefully during the race. The falcons turn quickly when they see the lure."
           },
           "options": [
             "the falcons",
@@ -484,7 +484,7 @@
             "prompt": "What do both texts agree on?",
             "explain": "Both = shared idea.",
             "passage": {
-              "text": "A: Paper books are easy on the eyes. B: E-books are light to carry. Both help us read more."
+              "text": "Text A: I like paper books because they help me read more often. Text B: I can carry many e-books on one device, so I read more often."
             },
             "options": [
               "Both help us read more.",
@@ -575,7 +575,7 @@
           "options": [
             "Plastic is made from oil.",
             "Volunteers wore blue T-shirts.",
-            "Volunteers collected and sorted bottles to encourage less waste."
+            "Volunteers collected and sorted bottles to encourage people to reduce waste."
           ],
           "answer": 2,
           "id": "g9-compr-s6-1"
@@ -588,12 +588,12 @@
           "recovery": {
             "type": "mcq",
             "prompt": "Best summary?",
-            "explain": "Main points: training → win.",
+            "explain": "The best option combines two central points: the team trained for months and won the final.",
             "passage": {
               "text": "The team trained for months, won the regional final and celebrated with the school."
             },
             "options": [
-              "The team's hard training led to a win.",
+              "The team trained for months and won the regional final.",
               "The school is big.",
               "The team wore red."
             ],
@@ -643,7 +643,7 @@
             "text": "Volunteers planted hundreds of mangrove trees along the coast. The trees protect the land from waves and give young fish a safe place to grow."
           },
           "options": [
-            "Planting mangroves protects the coast and sea life.",
+            "Planting mangroves can protect the coast and provide shelter for young fish.",
             "Fish swim in the sea.",
             "Mangroves are green."
           ],

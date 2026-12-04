@@ -14,8 +14,8 @@
       "ar": "خطّط أولًا: ما فكرتك الرئيسة؟"
     },
     {
-      "en": "Check: capital letters, full stops, linking words and spelling. Quality matters more than length.",
-      "ar": "راجع الحروف الكبيرة والنقاط وأدوات الربط والإملاء؛ الجودة أهم من الطول."
+      "en": "Check capital letters, punctuation, linking words and spelling. Use the length given in the task.",
+      "ar": "راجع الحروف الكبيرة وعلامات الترقيم وأدوات الربط والإملاء. والتزم بالطول المذكور في النشاط."
     }
   ],
   "sets": [
@@ -33,7 +33,7 @@
       "lesson": {
         "en": "Opinion + reason + example: In my opinion… because… For example…",
         "ar": "اكتب رأيك، ثم سببًا، ثم مثالًا يدعمه.",
-        "example": "In my opinion, school sport is important because it builds teamwork. For example, …",
+        "example": "In my opinion, school sport is important because it builds teamwork. For example, football players learn to pass the ball and support one another.",
         "more": "Firstly, … Secondly, … to organise reasons"
       },
       "items": [
@@ -82,7 +82,7 @@
           "checklist": [
             "I gave a clear reason.",
             "My sentence is complete.",
-            "I used capital letters and full stops."
+            "I started with a capital letter and ended with a full stop."
           ],
           "tips": [
             "I study English because …"
@@ -122,7 +122,7 @@
       },
       "lesson": {
         "en": "Although + clause, main clause · Sentence. However, sentence.",
-        "ar": "although تربط فكرتين في جملة واحدة، وhowever تبدأ جملة جديدة وبعدها فاصلة.",
+        "ar": "نستخدم although لربط فكرتين متعارضتين في جملة واحدة. في النمط الذي نتدرّب عليه، نضع However في بداية جملة جديدة، ثم نكتب فاصلة.",
         "example": "Although it was hot, we played outside. · It was hot. However, we played outside.",
         "more": "Not: Although it was hot, but we played. (no but)"
       },
@@ -170,7 +170,7 @@
           ],
           "answer": 0,
           "optionHints": {
-            "Although": "Although تحتاج جملتين في جملة واحدة دون نقطة بينهما.",
+            "Although": "تربط Although بين جزأين في جملة واحدة، ولا تصلح هنا بعد النقطة بهذا التركيب.",
             "Because": "Because للسبب."
           },
           "id": "g9-writi-s2-2"
@@ -191,8 +191,8 @@
         },
         {
           "type": "write",
-          "prompt": "Write a paragraph about a challenge you faced. Use however and although.",
-          "model": "Learning to swim was a challenge for me. Although I was afraid of deep water, I practised every week. At first, I could only float. However, after two months, I could swim across the pool.",
+          "prompt": "Write a paragraph about a real or invented everyday challenge. Use however and although. Do not include private details.",
+          "model": "Learning to swim was a challenge for me. Although I was afraid of deep water, I practised with an instructor every week. At first, I could only float. However, after two months, I could swim across the pool.",
           "checklist": [
             "I used however and although correctly.",
             "My paragraph has a clear beginning and end.",
@@ -222,7 +222,7 @@
       "lesson": {
         "en": "Problem → causes → solution → result",
         "ar": "صف المشكلة وأسبابها، ثم اقترح حلًّا وبيّن نتيجته.",
-        "example": "Many students waste food. One reason is large portions. A solution is to take smaller portions.",
+        "example": "Many students waste food. One reason is large portions. A solution is to take smaller portions. This would reduce the amount of food thrown away.",
         "more": "This would… / As a result…"
       },
       "items": [
@@ -230,7 +230,7 @@
           "type": "mcq",
           "prompt": "Which sentence describes a SOLUTION?",
           "hint": "الحل فعل مقترح.",
-          "explain": "'could add more fountains' suggests an action. The others describe the problem.",
+          "explain": "Could add more water fountains suggests an action. The other sentences describe conditions, not solutions.",
           "options": [
             "The school could add more water fountains.",
             "It is very hot in summer.",
@@ -265,7 +265,7 @@
         },
         {
           "type": "write",
-          "prompt": "Write one sentence suggesting a way to reduce waste.",
+          "prompt": "Write one sentence suggesting a way to reduce waste. Say why it helps.",
           "model": "We should reuse shopping bags to reduce plastic waste.",
           "checklist": [
             "I suggested a clear action.",
@@ -312,7 +312,7 @@
       "lesson": {
         "en": "Informal email: Hi … · Thank you for your email! · news + invitation (when and where) · Best wishes, / Take care, / See you soon,",
         "ar": "في البريد الودّي: تحية، ثم شكر أو سؤال عن الحال، ثم خبر ودعوة مع الزمان والمكان، ثم خاتمة ودّية.",
-        "example": "Hi Maha, Thank you for your email! Would you like to come to the book fair with me on Saturday? Best wishes, Noor",
+        "example": "Hi Maha,\n\nThank you for your email! Would you like to come to the book fair with me on Saturday?\n\nBest wishes,\nNoor",
         "more": "Informal is friendly, but still polite."
       },
       "items": [
@@ -331,67 +331,68 @@
         },
         {
           "type": "categorize",
-          "prompt": "Friendly email or formal letter?",
+          "prompt": "Sort the phrases from friendly emails.",
           "categories": [
-            "Friendly email",
-            "Formal letter"
+            "Greeting or opening",
+            "Friendly sign-off"
           ],
           "items": [
             [
-              "See you soon,",
+              "Hi Maha,",
               0
             ],
             [
-              "Yours faithfully,",
+              "Thanks for your email!",
+              0
+            ],
+            [
+              "See you soon,",
               1
             ],
             [
-              "Thank you for your email!",
-              0
-            ],
-            [
-              "I am writing to complain about the service.",
+              "Take care,",
               1
             ]
           ],
-          "hint": "تخيّل أنك تكتب إلى صديقك المقرّب.",
-          "explain": "Friendly email: See you soon, Thank you for your email! Formal letter: Yours faithfully, I am writing to complain …",
+          "hint": "هل تبدأ العبارة بها رسالتك الودّية أم تختمها؟",
+          "explain": "Hi Maha, and Thanks for your email! open a friendly email. See you soon, and Take care, are friendly sign-offs.",
           "recovery": {
             "type": "mcq",
-            "prompt": "Which ending suits an email to your cousin?",
-            "explain": "Best wishes, / Take care, / See you soon, are friendly endings.",
+            "prompt": "Which phrase can end a friendly email to your cousin?",
             "options": [
-              "Best wishes,",
-              "Yours faithfully,",
-              "To whom it may concern,"
+              "Hi Omar,",
+              "How are you?",
+              "Best wishes,"
             ],
-            "answer": 0
+            "answer": 2,
+            "explain": "Best wishes, is a friendly sign-off. The other phrases can appear at the start."
           },
           "id": "g9-writi-s4-2"
         },
         {
           "type": "write",
           "prompt": "Write ONE sentence inviting a friend to an event. Say when and where.",
-          "model": "Would you like to come to the book fair with me on Saturday at ten?",
+          "model": "Would you like to come to the book fair at the school library with me on Saturday at ten?",
           "checklist": [
             "I invited my friend politely.",
             "I said when and where.",
-            "I used capital letters and full stops."
+            "I started with a capital letter and ended my invitation with the correct punctuation."
           ],
           "tips": [
             "Would you like to come to … with me?",
-            "It's on … at …"
+            "Would you like to come to … on … at …?"
           ],
           "id": "g9-writi-s4-3"
         },
         {
           "type": "write",
-          "prompt": "Write a short informal email (4–5 sentences) to a friend: thank them, share one piece of news and invite them. Use made-up names.",
-          "model": "Hi Maha, Thank you for your email! I joined the school art club this term, and I love it. Would you like to come to our exhibition on Thursday at four? See you soon, Noor",
+          "prompt": "Write a short informal email to a friend. In 4–5 body sentences, thank them, share one piece of news and invite them to an event. Say when and where. Add a greeting and a friendly sign-off, and use made-up names.",
+          "model": "Hi Maha,\n\nThank you for your email! I joined the school art club this term. We are planning an exhibition in the school hall. Would you like to come with me on Thursday at four?\n\nSee you soon,\nNoor",
           "checklist": [
-            "I used a friendly greeting and ending (Best wishes, Take care or See you soon).",
-            "I shared one piece of news.",
-            "I made a clear invitation with when.",
+            "I used a friendly greeting and sign-off.",
+            "I thanked my friend and shared one piece of news.",
+            "I said when and where the event will happen.",
+            "I wrote 4–5 body sentences.",
             "I used made-up names."
           ],
           "tips": [
@@ -437,7 +438,7 @@
         },
         {
           "type": "mcq",
-          "prompt": "Which detail should NOT be in a summary?",
+          "prompt": "Read: Volunteers collected bottles to reduce waste. They wore blue T-shirts. Which detail should NOT be in a summary of this text?",
           "hint": "التفاصيل الصغيرة لا تدخل في الملخص.",
           "explain": "The colour of T-shirts is a small detail; it doesn't help understand the main idea.",
           "recovery": {
@@ -477,7 +478,7 @@
         {
           "type": "write",
           "prompt": "Read the idea: 'Reading daily builds vocabulary, focus and imagination.' Write a short paragraph explaining it, then a one-sentence summary.",
-          "model": "Reading every day has many benefits. It teaches us new words and helps us concentrate. It also develops our imagination. In short, daily reading makes us better learners.",
+          "model": "Reading every day can help us learn new words. For example, a story about the sea might teach us the word tide. Following a story can help us focus, and imagining a scene can encourage us to think creatively.\n\nSummary: Daily reading can build vocabulary, concentration and imagination.",
           "checklist": [
             "I explained the idea with examples.",
             "I ended with a clear one-sentence summary.",
@@ -507,7 +508,7 @@
       "lesson": {
         "en": "Hook + reasons + call to action: Imagine… / We should… / Let's…",
         "ar": "ابدأ بجملة جاذبة، ثم قدّم أسبابًا، واختم بدعوة إلى العمل.",
-        "example": "Imagine a school full of trees! Trees give shade and clean the air. Let's plant one tree in every class.",
+        "example": "Imagine a school full of trees! Trees provide shade and can help improve air quality. Let's ask each class to help plant a tree in the school garden.",
         "more": "Use strong words: important, essential, simple, together."
       },
       "items": [
@@ -556,7 +557,7 @@
           "checklist": [
             "My sentence asks readers to act.",
             "It is short and clear.",
-            "I used capital letters and full stops."
+            "I started with a capital letter and used an appropriate end mark."
           ],
           "tips": [
             "Let's …!",
@@ -566,11 +567,11 @@
         },
         {
           "type": "write",
-          "prompt": "Write a persuasive paragraph encouraging people to protect the environment.",
-          "model": "Imagine a world with clean air and clear water. We can protect the environment through simple daily actions. We should save water, reuse bags and recycle paper. If everyone helps, our community will become cleaner and healthier. Let's start today!",
+          "prompt": "Write a persuasive paragraph encouraging people to protect the environment. Give two practical actions and explain why each one helps. End with a call to action.",
+          "model": "Imagine a world with clean air and clear water! We should save water because fresh water is valuable. We should reuse bags because this can reduce plastic waste. Let’s start today!",
           "checklist": [
             "I started with a hook.",
-            "I gave at least two reasons or actions.",
+            "I gave two practical actions and explained why each one helps.",
             "I ended with a call to action.",
             "I checked spelling and punctuation."
           ],

@@ -130,3 +130,8 @@ textarea{width:100%;font:inherit;font-size:1rem;padding:10px;border-radius:14px;
 .advice { background: #F7EEF2; border-inline-start: 4px solid #8E1E4A; padding: .6rem .8rem; border-radius: 10px; }
 textarea.msg { width: 100%; box-sizing: border-box; font: 500 .85rem/1.5 system-ui, sans-serif; border: 1px solid #D9C6CE; border-radius: 12px; padding: .6rem; background: #FBF8F9; color: #2B1B22; resize: vertical; }
 @media (max-width: 560px) { .facts { grid-template-columns: 1fr; } .facts dd { margin-bottom: .3rem; } }
+
+/* Line breaks in letters, models and answer keys (greeting, body, closing, name) */
+.model,.example .en,.bank.lines .chip,.built.lines .chip,.answer-key li{white-space:pre-line}
+.fiction{margin:6px 0}.peek{margin:8px 0}.peek summary{cursor:pointer;font-weight:700}
+.transcript .turn{margin:4px 0}.transcript .who{font-weight:700;color:var(--ink2);font-size:.9rem}.read-fallback{margin:6px 0}

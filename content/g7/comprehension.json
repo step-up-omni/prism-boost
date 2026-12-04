@@ -32,7 +32,7 @@
       },
       "lesson": {
         "en": "Question words point to details: Who → a person, Where → a place, When → a time.",
-        "ar": "كلمة السؤال تدلّك على نوع التفصيلة: Who لشخص، وWhere لمكان، وWhen لوقت.",
+        "ar": "تدلّك كلمة الاستفهام على نوع المعلومة: «Who» للسؤال عن شخص، و«Where» عن مكان، و«When» عن وقت.",
         "example": "Hamad has a small garden. He waters the plants every morning.",
         "more": "When does he water them? → every morning"
       },
@@ -54,7 +54,7 @@
           "type": "mcq",
           "prompt": "When does he water the plants?",
           "hint": "When تسأل عن الوقت.",
-          "explain": "The text says: “He waters the plants every morning.”",
+          "explain": "The text says: “He waters the plants every morning before school.”",
           "recovery": {
             "type": "mcq",
             "prompt": "How often does Laila feed her cat?",
@@ -84,17 +84,17 @@
           "explain": "The text says: “He grows tomatoes and mint.”",
           "recovery": {
             "type": "mcq",
-            "prompt": "Where does the aunt grow lemons?",
-            "explain": "on her balcony = the place.",
+            "prompt": "What does the aunt grow?",
+            "explain": "She grows lemons. Look for the word after ‘grows’.",
             "passage": {
               "text": "My aunt grows lemons on her balcony."
             },
             "options": [
-              "at school",
-              "on a farm",
-              "on her balcony"
+              "lemons",
+              "dates",
+              "tomatoes"
             ],
-            "answer": 2
+            "answer": 0
           },
           "options": [
             "roses",
@@ -108,7 +108,7 @@
           "type": "mcq",
           "prompt": "Who helps Dana?",
           "hint": "نص جديد: Who تسأل عن شخص.",
-          "explain": "The text says: “Her older brother helps her fix the wheel.”",
+          "explain": "The text says: “Her older brother helps her fix it on Saturday.” ‘It’ means the broken wheel.",
           "passage": {
             "text": "Dana's bicycle has a broken wheel. Her older brother helps her fix it on Saturday. Now she can ride to the park again."
           },
@@ -158,19 +158,19 @@
         },
         {
           "type": "mcq",
-          "prompt": "Which sentence proves that Sara is honest?",
+          "prompt": "Which sentence best shows that Sara acted honestly?",
           "hint": "الدليل يُظهر تصرّفًا أمينًا.",
-          "explain": "Giving back something that is not hers shows honesty.",
+          "explain": "Sara gives the pencil to her teacher because she knows it does not belong to her. This is evidence that she acted honestly.",
           "recovery": {
             "type": "mcq",
             "prompt": "Which words show Majid is helpful?",
             "explain": "His action shows he is helpful.",
             "passage": {
-              "text": "Majid saw an old man carrying heavy bags, so he carried them to his car."
+              "text": "Majid saw an older man carrying heavy bags, so he carried them to the man's car."
             },
             "options": [
-              "an old man",
-              "he carried them to his car",
+              "an older man",
+              "he carried them to the man's car",
               "heavy bags"
             ],
             "answer": 1
@@ -207,7 +207,7 @@
         },
         {
           "type": "mcq",
-          "prompt": "Which sentence proves that Nasser was kind?",
+          "prompt": "Which action shows that Nasser was kind?",
           "hint": "نص جديد: أي تصرف يدل على اللطف؟",
           "explain": "Giving his umbrella to someone else is a kind action.",
           "passage": {
@@ -265,9 +265,9 @@
           "recovery": {
             "type": "mcq",
             "prompt": "What is the main idea?",
-            "explain": "All details explain how camels live in the desert.",
+            "explain": "Going without water, storing fat and having wide feet help camels live in the desert.",
             "passage": {
-              "text": "Camels can walk for days without water. They store fat in their humps. Their feet do not sink in sand."
+              "text": "Camels can go for days without drinking. They store fat in their humps. Their wide feet help them walk on sand without sinking far."
             },
             "options": [
               "Camels are well suited to the desert.",
@@ -329,7 +329,7 @@
         }
       ],
       "passage": {
-        "text": "The library is quiet. Yusuf chooses a book about animals and sits down to read. Students must not eat or talk loudly there. He returns the book before he leaves."
+        "text": "The school library is quiet. Yusuf chooses a book about animals and sits down to read. Students must not eat or talk loudly there. He returns the book before he leaves."
       }
     },
     {
@@ -415,7 +415,7 @@
         },
         {
           "type": "order",
-          "prompt": "Put Aisha's afternoon in order.",
+          "prompt": "Put the events in Aisha’s day in order.",
           "answer": [
             "finished her homework",
             "helped her mother cook",
@@ -495,15 +495,15 @@
         },
         {
           "type": "mcq",
-          "prompt": "What did Ahmed do next time?",
-          "hint": "ابحث عن next time.",
+          "prompt": "What did Ahmed do the next day?",
+          "hint": "ابحث عن The next day لمعرفة ما فعله في اليوم التالي.",
           "explain": "The text says: “The next day, he left home earlier.”",
           "recovery": {
             "type": "mcq",
-            "prompt": "Why did Huda share a sandwich with Reem?",
-            "explain": "The cause comes before so: Reem forgot her lunch.",
+            "prompt": "What helped Ali improve his running?",
+            "explain": "The word ‘by’ introduces the action that helped him improve: practising every day.",
             "passage": {
-              "text": "Reem forgot her lunch, so her friend Huda shared a sandwich with Reem."
+              "text": "Ali improved his running by practising every day. His running improved enough for him to win the race."
             },
             "options": [
               "Reem forgot her lunch.",
@@ -561,9 +561,9 @@
       "items": [
         {
           "type": "mcq",
-          "prompt": "How did Saad feel when he saw his result?",
+          "prompt": "How did Saad probably feel when he saw his result?",
           "hint": "ماذا فعل عندما رأى النتيجة؟",
-          "explain": "Clues: he smiled and ran to tell his father. These actions show he was proud.",
+          "explain": "Saad smiles and runs to tell his father. These clues suggest he probably feels proud of his result.",
           "options": [
             "bored",
             "proud",
@@ -635,7 +635,7 @@
             "text": "Khalid sat in the waiting room with his father. A nurse called his name and said, “The doctor will see you now.”"
           },
           "options": [
-            "at a hospital",
+            "at a hospital or clinic",
             "at a stadium",
             "at a restaurant"
           ],
