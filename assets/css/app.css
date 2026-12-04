@@ -119,3 +119,14 @@ textarea{width:100%;font:inherit;font-size:1rem;padding:10px;border-radius:14px;
 @media (max-width:560px){main{padding:12px 16px}.brand .tag{font-size:.72rem}.hero{flex-direction:column;text-align:center}.small-hero .prism{width:150px}
   .rail li{font-size:.68rem}.tiles{grid-template-columns:1fr}.match{gap:6px}.match .chip{font-size:.92rem;padding:8px 8px}.cat-row{flex-direction:column;align-items:stretch}.cat-btns{justify-content:flex-start}}
 .skip{position:absolute;inset-inline-start:-999px;top:0}.skip:focus{inset-inline-start:8px;z-index:9;background:#fff;padding:8px;border-radius:8px}
+
+/* ---------- Prism Impact · Return Card panel ---------- */
+.card.impact { border-top: 6px solid transparent; border-image: linear-gradient(90deg, #8E1E4A, #1F5FD1, #0E8C8C, #7B3FE4, #E0A21B) 1; }
+.card.impact h3 { margin: 0 0 .6rem; color: var(--ink, #2B1B22); }
+.card.impact h3 span { font-weight: 700; color: #6B0F2F; }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1rem; margin: .4rem 0 .8rem; }
+.facts dt { color: #5A4A52; font-weight: 600; }
+.facts dd { margin: 0; font-weight: 800; color: #2B1B22; overflow-wrap: anywhere; }
+.advice { background: #F7EEF2; border-inline-start: 4px solid #8E1E4A; padding: .6rem .8rem; border-radius: 10px; }
+textarea.msg { width: 100%; box-sizing: border-box; font: 500 .85rem/1.5 system-ui, sans-serif; border: 1px solid #D9C6CE; border-radius: 12px; padding: .6rem; background: #FBF8F9; color: #2B1B22; resize: vertical; }
+@media (max-width: 560px) { .facts { grid-template-columns: 1fr; } .facts dd { margin-bottom: .3rem; } }

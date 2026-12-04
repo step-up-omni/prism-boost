@@ -4,6 +4,7 @@ import { validatePack } from "./validate.js";
 import { renderItem, speak, stopSpeech, hasTTS, h, put, en } from "./activities.js";
 import { planSession, evaluateSession, recommend, recordAttempt, STATUS, PRODUCTIVE } from "./boost-session.js";
 import { ICONS, icon } from "./icons.js";
+import { parseImpact, summarise, newAttemptId, message, adviceAr, finalAr, sessionLabel } from "./impact.js";
 
 const app = document.getElementById("app");
 const params = new URLSearchParams(location.search);
@@ -103,6 +104,8 @@ async function path(route) {
   }
   const banner = () => (!live ? h("div", { class: "notice draft" }, "معاينة للمراجعة — هذا المسار مسودة غير معتمدة للطلاب بعد.") : null);
   const key = `pb2:g${grade}:${skill}`;
+  // Prism Impact: a teacher link may open one session directly and carry a follow-up code (kept in memory only).
+  const imp = parseImpact(location.search, grade);
   const progress = () => store.get(key) || {};
 
   // ----- Path map -----
@@ -217,8 +220,7 @@ async function path(route) {
       const ev = evaluateSession(records); const st = STATUS[ev.status];
       const prog = recordAttempt(progress(), set.id, ev.status); store.set(key, prog);
       const rec = recommend(pack, prog);
-      const eligible = ev.status === "mastered" || ev.status === "self";
-      const firstObj = records.filter((r) => r.phase !== "recovery" && typeof r.firstCorrect === "boolean");
+      const result = { grade, skill, session: set.id, status: ev.status, code: imp.code, attempt: newAttemptId(), ...summarise(records) };
       const msg = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
       const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
       screen(...top("shine"),
@@ -226,19 +228,50 @@ async function path(route) {
           h("h2", { tabindex: "-1", "data-focus": "" }, msg),
           st.stars && !productive ? h("div", { class: "stars", "aria-label": `${st.stars} من 3 نجوم` }, "★".repeat(st.stars) + "☆".repeat(3 - st.stars)) : h("div", { class: "self-badge" }, "✓"),
           h("p", { class: "status" }, h("strong", {}, st.ar), " · ", h("span", { dir: "ltr" }, st.en)),
-          firstObj.length ? h("p", { class: "small" }, `صحيح من المحاولة الأولى: ${firstObj.filter((r) => r.firstCorrect).length} من ${firstObj.length}`) : null,
           productive ? h("p", { class: "small" }, "التحدث والكتابة يعتمدان على مراجعتك الذاتية أو مراجعة معلمك؛ لذلك لا تُمنح نجوم إتقان آلية فيهما.") : null,
           h("p", { class: "small", dir: "ltr" }, "Small steps. Brighter skills."),
           h("div", { class: "row center" },
             rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, rec.set.id === set.id ? "أعد الجلسة ←" : `الجلسة التالية: ${rec.set.session.ar} ←`) : null,
-            eligible ? h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade, skill, kind: "session", status: ev.status, set }, shareBox) }, "📤 بطاقة الإنجاز") : null,
-            h("button", { type: "button", class: "ghost", onclick: map }, "خريطة المسار")),
-          !eligible ? h("p", { class: "small" }, ev.status === "supported" || ev.status === "completed" ? "بطاقة الإنجاز تظهر عند الإتقان المستقل أو المراجعة الذاتية الكاملة." : null) : null,
-          eligible ? h("p", { class: "small" }, "البطاقة لا تحتوي على اسمك أو أي بيانات شخصية.") : null, shareBox));
+            h("button", { type: "button", class: "ghost", onclick: map }, "خريطة المسار"))),
+        returnPanel(result, st, set, shareBox));
     };
     itemScreen(0, "discover", learn);
   };
-  map();
+  const direct = imp.session && pack.sets.find((s) => s.id === imp.session);
+  if (direct) session(direct); else map();
+}
+
+// ---------- Prism Impact return panel: details, card, and the message for the teacher ----------
+function returnPanel(r, st, set, box) {
+  const rows = [];
+  if (r.objective) rows.push(["صحيحة دون مساعدة", `${r.independent} من ${r.objective}`], ["صحيحة بعد مساعدة", String(r.helped)]);
+  if (r.recoveryNeeded) rows.push(["أنشطة علاجية مكتملة", `${r.recoveryDone} من ${r.recoveryNeeded}`]);
+  rows.push(["النشاط الختامي", finalAr(r.final)]);
+  if (r.productive) rows.push(["المراجعة الذاتية", r.self === "Y" ? "مكتملة" : "غير مكتملة"]);
+  rows.push(["رمز المتابعة", r.code || "— (افتح رابط معلمك لتظهر)"]);
+  const text = message(r, st.ar);
+  const area = h("textarea", { class: "msg", readonly: "", rows: "4", dir: "auto", "aria-label": "رسالة النتيجة للمعلم" }, text);
+  const note = h("p", { class: "small", "aria-live": "polite" });
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(text); note.textContent = "✓ نُسخت الرسالة. الصقها في محادثة معلمك."; }
+    catch { area.focus(); area.select(); note.textContent = "حدّد النص وانسخه يدويًا."; }
+  };
+  const shareText = async () => {
+    try { if (navigator.share) { await navigator.share({ text }); note.textContent = "✓ تمت المشاركة"; return; } } catch (e) { if (e && e.name === "AbortError") return; }
+    copy();
+  };
+  return h("section", { class: "card impact" },
+    h("h3", {}, "Return Card · ", h("span", {}, "بطاقة العودة إلى المعلم")),
+    h("dl", { class: "facts" }, rows.map(([k, v]) => [h("dt", {}, k), h("dd", { dir: "auto" }, v)])),
+    h("p", { class: "advice" }, adviceAr(r)),
+    h("div", { class: "row center" },
+      h("button", { type: "button", class: "primary", onclick: shareText }, "📨 أرسل النتيجة لمعلمك"),
+      h("button", { type: "button", class: "ghost", onclick: copy }, "📋 نسخ الرسالة"),
+      h("a", { class: "ghost", href: `https://wa.me/?text=${encodeURIComponent(text)}`, target: "_blank", rel: "noopener" }, "💬 واتساب"),
+      h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade: r.grade, skill: r.skill, kind: "session", status: r.status, set, result: r }, box) }, "📤 بطاقة الإنجاز")),
+    area, note,
+    h("p", { class: "small" }, "لا تكتب اسمك أو أي بيانات شخصية. الرسالة والبطاقة تحملان رمز متابعة فقط، ومعلمك وحده يعرف صاحبه."),
+    box);
 }
 
 // ---------- Achievement card (drawn locally; grade, skill, session and status only) ----------
@@ -263,21 +296,48 @@ function drawCard(c) {
   x.textAlign = "center";
   x.direction = "ltr"; x.fillStyle = "#F3D9B0"; fit("Prism Boost", 76, 800, 900); x.fillText("Prism Boost", 540, 650);
   x.font = "500 34px 'Segoe UI', Arial, sans-serif"; x.fillStyle = "#F7EADF"; x.fillText("Learn · Play · Shine", 540, 700);
-  // panel
-  x.fillStyle = "rgba(255,255,255,.96)"; x.beginPath(); x.roundRect(90, 750, 900, 470, 44); x.fill();
-  x.fillStyle = S.color; x.beginPath(); x.roundRect(90, 750, 900, 16, [44, 44, 0, 0]); x.fill();
-  x.fillStyle = S.color; fit(`${S.exp} · Grade ${c.grade}`, 60, 800, 820); x.fillText(`${S.exp} · Grade ${c.grade}`, 540, 840);
-  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(`${S.ar} · الصف ${c.grade}`, 44, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(`${S.ar} · الصف ${c.grade}`, 540, 905);
-  let line1, line2, stars = 0;
-  if (c.kind === "path") { line1 = "Path complete · 6 sessions"; line2 = "أكملت المسار كاملًا"; }
-  else { const st = STATUS[c.status]; stars = c.status === "self" ? 0 : st.stars; line1 = `${c.set.title.en} · ${c.set.session.en}`; line2 = st.ar; }
-  x.direction = "ltr"; x.fillStyle = "#2B1B22"; fit(line1, 40, 700, 820); x.fillText(line1, 540, 975);
-  if (stars) { x.fillStyle = "#E0A21B"; x.font = "110px Arial, sans-serif"; x.fillText("★".repeat(stars) + "☆".repeat(3 - stars), 540, 1100); }
-  else { x.fillStyle = "#0B6B4A"; x.font = "800 92px Arial, sans-serif"; x.fillText("✓", 540, 1090); }
-  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(line2, 40, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(line2, 540, 1170);
+  if (c.result) { returnCardPanel(x, c, S, fit); }
+  else {
+    // panel
+    x.fillStyle = "rgba(255,255,255,.96)"; x.beginPath(); x.roundRect(90, 750, 900, 470, 44); x.fill();
+    x.fillStyle = S.color; x.beginPath(); x.roundRect(90, 750, 900, 16, [44, 44, 0, 0]); x.fill();
+    x.fillStyle = S.color; fit(`${S.exp} · Grade ${c.grade}`, 60, 800, 820); x.fillText(`${S.exp} · Grade ${c.grade}`, 540, 840);
+    x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(`${S.ar} · الصف ${c.grade}`, 44, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(`${S.ar} · الصف ${c.grade}`, 540, 905);
+    let line1, line2, stars = 0;
+    if (c.kind === "path") { line1 = "Path complete · 6 sessions"; line2 = "أكملت المسار كاملًا"; }
+    else { const st = STATUS[c.status]; stars = c.status === "self" ? 0 : st.stars; line1 = `${c.set.title.en} · ${c.set.session.en}`; line2 = st.ar; }
+    x.direction = "ltr"; x.fillStyle = "#2B1B22"; fit(line1, 40, 700, 820); x.fillText(line1, 540, 975);
+    if (stars) { x.fillStyle = "#E0A21B"; x.font = "110px Arial, sans-serif"; x.fillText("★".repeat(stars) + "☆".repeat(3 - stars), 540, 1100); }
+    else { x.fillStyle = "#0B6B4A"; x.font = "800 92px Arial, sans-serif"; x.fillText("✓", 540, 1090); }
+    x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(line2, 40, 700, 820, "Tahoma, Arial, sans-serif"); x.fillText(line2, 540, 1170);
+  }
   x.direction = "ltr"; x.fillStyle = "#F3D9B0"; x.font = "italic 600 40px 'Segoe UI', Arial, sans-serif"; x.fillText("Small steps. Brighter skills.", 540, 1280);
   x.font = "500 28px 'Segoe UI', Arial, sans-serif"; x.fillStyle = "#E9CFC0"; x.fillText("Powered by Skill Prism · Step Up Omni", 540, 1325);
   return cv;
+}
+// Return Card panel: grade, skill, level and session, follow-up code, and an honest breakdown of the result.
+function returnCardPanel(x, c, S, fit) {
+  const r = c.result; const st = STATUS[r.status];
+  x.fillStyle = "rgba(255,255,255,.97)"; x.beginPath(); x.roundRect(70, 735, 940, 510, 44); x.fill();
+  x.fillStyle = S.color; x.beginPath(); x.roundRect(70, 735, 940, 16, [44, 44, 0, 0]); x.fill();
+  x.textAlign = "center"; x.direction = "ltr"; x.fillStyle = S.color; fit(`${S.exp} · Grade ${r.grade}`, 54, 800, 860); x.fillText(`${S.exp} · Grade ${r.grade}`, 540, 812);
+  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(`${S.ar} · الصف ${r.grade}`, 36, 700, 860, "Tahoma, Arial, sans-serif"); x.fillText(`${S.ar} · الصف ${r.grade}`, 540, 862);
+  x.direction = "ltr"; x.fillStyle = "#2B1B22"; const l1 = `${sessionLabel(r.session)} · ${c.set.session.en}`; fit(l1, 34, 700, 860); x.fillText(l1, 540, 912);
+  const stars = r.productive ? 0 : st.stars;
+  if (stars) { x.fillStyle = "#E0A21B"; x.font = "72px Arial, sans-serif"; x.fillText("★".repeat(stars) + "☆".repeat(3 - stars), 540, 990); }
+  else { x.fillStyle = "#0B6B4A"; x.font = "800 64px Arial, sans-serif"; x.fillText("✓", 540, 985); }
+  x.direction = "rtl"; x.fillStyle = "#3E3036"; fit(st.ar, 34, 700, 860, "Tahoma, Arial, sans-serif"); x.fillText(st.ar, 540, 1035);
+  const cells = r.productive
+    ? [["المراجعة الذاتية", r.self === "Y" ? "مكتملة" : "غير مكتملة"], ["الختامي", r.final === "R" ? "روجِع ذاتيًا" : "غير مكتمل"], ["مراجعة المعلم", "مطلوبة"], ["علاج", r.recoveryNeeded ? `${r.recoveryDone}/${r.recoveryNeeded}` : "—"]]
+    : [["دون مساعدة", `${r.independent}/${r.objective}`], ["بعد مساعدة", String(r.helped)], ["علاج مكتمل", r.recoveryNeeded ? `${r.recoveryDone}/${r.recoveryNeeded}` : "—"], ["الختامي", { I: "مستقل", H: "بمساعدة", X: "لم يُحل" }[r.final]]];
+  cells.forEach(([k, v], i) => {
+    const cx = 880 - i * 228, cy = 1072; // right-to-left reading order
+    x.fillStyle = "#F7EEF2"; x.beginPath(); x.roundRect(cx - 100, cy, 200, 104, 22); x.fill();
+    x.fillStyle = SPECTRUM[i]; x.beginPath(); x.roundRect(cx - 100, cy, 200, 8, [22, 22, 0, 0]); x.fill();
+    x.direction = "rtl"; x.fillStyle = "#2B1B22"; fit(v, 38, 800, 180, "Tahoma, Arial, sans-serif"); x.fillText(v, cx, cy + 58);
+    x.fillStyle = "#5A4A52"; fit(k, 24, 600, 180, "Tahoma, Arial, sans-serif"); x.fillText(k, cx, cy + 92);
+  });
+  x.direction = "ltr"; x.fillStyle = "#6B0F2F"; const code = `Follow-up code · ${r.code || "—"}`; fit(code, 30, 700, 860); x.fillText(code, 540, 1222);
 }
 async function shareCard(card, box) {
   box = box || (() => { const b = h("div", { class: "feedback", "aria-live": "polite" }); app.querySelector(".screen").append(b); return b; })();
