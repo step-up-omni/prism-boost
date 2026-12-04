@@ -262,7 +262,7 @@ function returnPanel(r, st, set, box) {
   };
   return h("section", { class: "card impact" },
     h("h3", {}, "Return Card · ", h("span", {}, "بطاقة العودة إلى المعلم")),
-    h("dl", { class: "facts" }, rows.map(([k, v]) => [h("dt", {}, k), h("dd", { dir: "auto" }, v)])),
+    h("dl", { class: "facts" }, rows.flatMap(([k, v]) => [h("dt", {}, k), h("dd", {}, h("bdi", {}, v))])),
     h("p", { class: "advice" }, adviceAr(r)),
     h("div", { class: "row center" },
       h("button", { type: "button", class: "primary", onclick: shareText }, "📨 أرسل النتيجة لمعلمك"),
