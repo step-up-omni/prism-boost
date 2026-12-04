@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Sound Explorer">
+<defs>
+<linearGradient id="band" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5EE0D6"/><stop offset=".5" stop-color="#14A39A"/><stop offset="1" stop-color="#0A6E69"/></linearGradient>
+<radialGradient id="cup" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#7EF0E6"/><stop offset=".45" stop-color="#16A89E"/><stop offset="1" stop-color="#05514D"/></radialGradient>
+<radialGradient id="pad" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#2F6F6C"/><stop offset="1" stop-color="#0B302E"/></radialGradient>
+<linearGradient id="wave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9BF5EC"/><stop offset="1" stop-color="#0E8C8C"/></linearGradient>
+<radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#0A4F4C" stop-opacity=".35"/><stop offset="1" stop-color="#0A4F4C" stop-opacity="0"/></radialGradient>
+</defs>
+<ellipse cx="64" cy="114" rx="44" ry="7" fill="url(#sh)"/>
+<path d="M22 72V60a42 42 0 0 1 84 0v12" fill="none" stroke="#06504C" stroke-width="13" stroke-linecap="round" opacity=".35" transform="translate(0 3)"/>
+<path d="M22 72V60a42 42 0 0 1 84 0v12" fill="none" stroke="url(#band)" stroke-width="11" stroke-linecap="round"/>
+<path d="M30 52a36 36 0 0 1 22-24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".7"/>
+<g>
+<rect x="10" y="62" width="28" height="44" rx="13" fill="url(#cup)"/>
+<rect x="31" y="66" width="10" height="36" rx="5" fill="url(#pad)"/>
+<path d="M16 70c0-3 2-5 5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8" fill="none"/>
+</g>
+<g>
+<rect x="90" y="62" width="28" height="44" rx="13" fill="url(#cup)"/>
+<rect x="87" y="66" width="10" height="36" rx="5" fill="url(#pad)"/>
+<path d="M96 70c0-3 2-5 5-5" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".8" fill="none"/>
+</g>
+<g fill="url(#wave)">
+<rect x="47" y="78" width="4.5" height="12" rx="2.2"/><rect x="54" y="70" width="4.5" height="28" rx="2.2"/>
+<rect x="61.7" y="62" width="4.5" height="44" rx="2.2"/><rect x="69.5" y="72" width="4.5" height="24" rx="2.2"/>
+<rect x="76.5" y="79" width="4.5" height="10" rx="2.2"/>
+</g>
+</svg>

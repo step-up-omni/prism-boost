@@ -135,3 +135,92 @@ textarea.msg { width: 100%; box-sizing: border-box; font: 500 .85rem/1.5 system-
 .model,.example .en,.bank.lines .chip,.built.lines .chip,.answer-key li{white-space:pre-line}
 .fiction{margin:6px 0}.peek{margin:8px 0}.peek summary{cursor:pointer;font-weight:700}
 .transcript .turn{margin:4px 0}.transcript .who{font-weight:700;color:var(--ink2);font-size:.9rem}.read-fallback{margin:6px 0}
+
+/* =====================================================================
+   Visual Elevation — 3D glass prism, crystal journey, Back/Home navigation
+   Mobile-first; all motion short and calm; honours prefers-reduced-motion.
+   ===================================================================== */
+.brand-link{display:flex;gap:10px;align-items:center;color:#fff;text-decoration:none}
+.brand .gem{width:64px;height:40px;border-radius:0;background:none;box-shadow:none;filter:drop-shadow(0 3px 6px rgba(0,0,0,.35))}
+.brand .name{font-size:1.3rem;font-weight:800;letter-spacing:.3px}
+/* glass prism: soft shadow, gentle float, light bands fade in one by one */
+.prism .band{opacity:.1;transition:opacity .7s ease calc(var(--i)*.08s)}.prism .band.on{opacity:.9}
+.prism.refract .band.on{animation:refract 1.6s ease-out calc(.25s + var(--i)*.12s) both}
+@keyframes refract{0%{opacity:.1;transform:scaleX(.15)}60%{opacity:1}100%{opacity:.9;transform:none}}
+.prism .bands{transform-origin:146px 78px}
+.prism.refract .bands path{transform-origin:146px 78px;transform-box:view-box}
+/* home hero */
+.home-hero{flex-direction:column-reverse;text-align:center;gap:6px;padding:16px;
+  background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(247,231,238,.85));position:relative;overflow:hidden}
+.home-hero::before{content:"";position:absolute;inset:auto -20% -40% -20%;height:60%;background:radial-gradient(closest-side,rgba(224,162,27,.14),transparent);pointer-events:none}
+.home-hero .prism.lg{width:min(190px,52vw)}
+.home-hero h1{font-size:clamp(1.45rem,6vw,2.1rem);font-weight:900;margin:0;color:var(--bur-d);letter-spacing:-.2px}
+.hero-ar{font-size:1.08rem;font-weight:700;color:var(--bur);margin:.25rem 0 .4rem}
+.phases{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;margin:.2rem 0 .5rem;font-weight:800;font-size:.95rem}
+.phases .ph{color:var(--c)}.phases .sep{color:#B9A4AE}
+.hero-note{margin:0;font-size:.9rem;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;display:inline-block}
+/* skill cards with 3D art */
+.skill{padding:12px 12px 14px;background:linear-gradient(170deg,#fff 55%,var(--tint))}
+.skill-top{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.skill-art{width:68px;height:68px;flex:0 0 auto;filter:drop-shadow(0 6px 8px rgba(36,22,29,.18));transition:transform .2s ease}
+.skill:hover .skill-art{transform:translateY(-2px) rotate(-2deg)}
+.skill-top h2{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0;font-size:1.05rem}
+.skill-top h2 small{color:var(--ink2);font-weight:600;font-size:.85rem}
+.grade{display:grid;grid-template-columns:1fr;place-items:center;gap:0;position:relative;padding:8px 4px 10px;box-shadow:0 3px 0 rgba(0,0,0,.18),0 6px 14px color-mix(in srgb,var(--skill) 25%,transparent)}
+.grade .g{font-size:1.05rem}.grade .go{font-size:.7rem;opacity:.85}
+.grade.soon{box-shadow:none}.grade.soon .go{display:none}
+.grade:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+/* navigation bar — sticky, compact, never covers the question or the answer buttons */
+.nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;gap:8px;margin:-4px -4px 10px;padding:6px 4px;
+  background:linear-gradient(var(--pearl) 75%,rgba(250,246,248,0))}
+.nav-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);
+  background:#fff;color:var(--bur-d);font:inherit;font-weight:800;text-decoration:none;cursor:pointer;box-shadow:0 2px 8px rgba(74,10,32,.08)}
+.nav-btn small{font-weight:600;color:var(--ink2);font-size:.75rem}.nav-btn .arr{font-size:1.05rem;line-height:1}
+.nav-btn:hover{border-color:var(--skill)}.nav-btn:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.head-art{width:56px;height:56px;flex:0 0 auto;filter:drop-shadow(0 4px 6px rgba(36,22,29,.18))}
+/* Prism Journey */
+.leg{display:flex;align-items:center;gap:8px;margin:14px 0 6px;font-size:.95rem;color:var(--bur-d)}
+.leg-dot{color:var(--skill);font-size:.7rem;letter-spacing:1px}
+.journey{grid-template-columns:1fr;gap:0;position:relative;padding-inline-start:6px}
+.journey::before{content:"";position:absolute;z-index:1;inset-block:70px 50px;inset-inline-start:41.5px;width:4px;border-radius:4px;pointer-events:none;
+  background:linear-gradient(180deg,var(--skill) calc(var(--p)*100%),#E6D9DF calc(var(--p)*100%))}
+.station{flex-direction:row;align-items:center;gap:12px;min-height:76px;margin:5px 0;padding:10px 12px 10px 10px;border:1.5px solid var(--line);background:rgba(255,255,255,.92)}
+.station .node{position:relative;z-index:2;flex:0 0 auto;width:48px;height:48px;display:grid;place-items:center}
+.station .gem{position:absolute;inset:0;clip-path:polygon(50% 0,100% 38%,82% 100%,18% 100%,0 38%);
+  background:linear-gradient(150deg,#fff 0%,#EFE6EA 45%,#D6C7CE 100%);box-shadow:inset 0 0 0 2px #fff}
+.station .glyph{position:relative;font-weight:900;font-size:1rem;color:var(--ink2)}
+.station .s-text{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.station .badge{position:static;align-self:flex-start;margin-bottom:2px}
+.station.st-mastered .gem{background:linear-gradient(150deg,#fff 0%,color-mix(in srgb,var(--skill) 55%,#fff) 45%,var(--skill) 100%)}
+.station.st-mastered .node{filter:drop-shadow(0 0 6px color-mix(in srgb,var(--skill) 60%,transparent))}
+.station.st-mastered .glyph{color:#fff;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.station.st-self .gem{background:linear-gradient(150deg,#fff 0%,#BFE5D3 45%,var(--ok) 100%)}
+.station.st-self .node{filter:drop-shadow(0 0 6px rgba(11,107,74,.45))}
+.station.st-self .glyph{color:#fff}
+.station.st-supported .gem{background:linear-gradient(150deg,#fff 0%,color-mix(in srgb,var(--skill) 22%,#fff) 60%,color-mix(in srgb,var(--skill) 45%,#fff) 100%)}
+.station.st-supported .glyph{color:var(--skill)}
+.station.st-completed .gem{background:linear-gradient(150deg,#fff,#F1E9EC)}
+.station.st-completed .glyph{color:var(--ink2)}
+.station.rec{border-color:var(--skill);background:#fff}
+.station.rec .node{animation:glow 2.6s ease-in-out infinite}
+.station.rec .node::after{content:"";position:absolute;inset:-5px;border-radius:50%;border:2px dashed var(--skill);opacity:.7}
+@keyframes glow{50%{filter:drop-shadow(0 0 8px color-mix(in srgb,var(--skill) 70%,transparent))}}
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:6px 12px;padding:8px 10px;margin:10px 0;font-size:.82rem;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:14px}
+.legend li{display:flex;align-items:center;gap:4px}.legend b{color:var(--skill)}
+.legend .lg-rec i{width:12px;height:12px;border-radius:4px;border:2px solid var(--skill);display:inline-block}
+.power{margin:.2rem 0}
+/* leave dialog */
+dialog.leave{border:0;border-radius:22px;padding:18px 16px 16px;width:min(420px,calc(100vw - 32px));box-shadow:0 20px 60px rgba(36,22,29,.35);text-align:center;color:var(--ink)}
+dialog.leave::backdrop{background:rgba(36,10,22,.45)}
+dialog.leave h2{display:flex;flex-direction:column;gap:2px;margin:4px 0 8px;color:var(--bur-d)}dialog.leave h2 .ar{font-size:1rem;color:var(--bur)}
+dialog.leave p{margin:4px 0;color:var(--ink2)}.leave-prism{width:120px;margin:0 auto}
+dialog.leave .row{flex-direction:column;align-items:stretch}dialog.leave .primary,dialog.leave .ghost{justify-content:center;--skill:var(--bur)}
+@media (min-width:561px){
+  .home-hero{flex-direction:row;text-align:start;padding:20px 24px}.home-hero .hero-text{flex:1}
+  .phases{justify-content:flex-start}.home-hero::before{inset:-30% -10% auto auto;width:50%;height:120%}
+  .journey{grid-template-columns:1fr}
+  dialog.leave .row{flex-direction:row;justify-content:center}
+}
+@media (max-width:560px){.nav-btn{padding:6px 12px}.skill-art{width:60px;height:60px}}
+.lite .station.rec .node,.lite .prism.refract .band.on{animation:none}
+.station .t-en{text-align:right}

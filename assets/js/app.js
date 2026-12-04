@@ -3,8 +3,9 @@ import { parseRoute, pathLink } from "./router.js";
 import { validatePack } from "./validate.js";
 import { renderItem, speak, stopSpeech, hasTTS, gbVoice, GB_FALLBACK, h, put, en } from "./activities.js";
 import { planSession, evaluateSession, recommend, recordAttempt, STATUS, PRODUCTIVE } from "./boost-session.js";
-import { ICONS, icon } from "./icons.js";
+import { icon } from "./icons.js";
 import { parseImpact, summarise, newAttemptId, message, adviceAr, finalAr, sessionLabel } from "./impact.js";
+import { prismSVG } from "./prism.js";
 
 const app = document.getElementById("app");
 const params = new URLSearchParams(location.search);
@@ -22,7 +23,6 @@ const store = {
   const low = (nav.deviceMemory && nav.deviceMemory <= 2) || (nav.hardwareConcurrency && nav.hardwareConcurrency <= 2) || (nav.connection && nav.connection.saveData);
   if (reduce) root.classList.add("calm");
   if (low || params.has("lite")) root.classList.add("lite");
-  const gem = document.querySelector(".brand .gem"); if (gem) gem.innerHTML = ICONS.prism;
 })();
 
 const theme = (skill) => { const s = SKILLS[skill]; document.documentElement.style.setProperty("--skill", s.color); document.documentElement.style.setProperty("--tint", s.tint); };
@@ -36,26 +36,16 @@ async function loadManifest() {
 const entry = (m, g, s) => { const v = (m.packs || {})[`g${g}/${s}`]; return v && typeof v === "object" ? v : null; };
 const approvedIn = (m, g, s) => (entry(m, g, s) || {}).status === "approved";
 
-// ---------- Prism hero (inline SVG; spectrum bands light up with progress) ----------
-function prism(lit = 0, size = "lg") {
-  const bands = SPECTRUM.map((c, i) => `<path class="band${i < lit ? " on" : ""}" d="M108 ${62 + i * 3} L232 ${30 + i * 22} L232 ${48 + i * 22} L108 ${66 + i * 3}Z" fill="${c}"/>`).join("");
-  const el = h("div", { class: `prism ${size}`, role: "img", "aria-label": `تقدّم المنشور: ${lit} من 5` });
-  el.innerHTML = `<svg viewBox="0 0 240 150" aria-hidden="true" focusable="false">
-    <defs>
-      <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".55" stop-color="#F4E9EE" stop-opacity=".75"/><stop offset="1" stop-color="#D9C3CE" stop-opacity=".6"/></linearGradient>
-      <linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#C9A9B8" stop-opacity=".45"/></linearGradient>
-      <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
-    </defs>
-    <path d="M6 66 L82 62" stroke="url(#beam)" stroke-width="5" stroke-linecap="round"/>
-    <g class="bands">${bands}</g>
-    <g class="glass">
-      <path d="M70 128 L104 18 L142 128 Z" fill="url(#gl)" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
-      <path d="M104 18 L142 128 L160 118 L122 12 Z" fill="url(#gr)" stroke="#fff" stroke-opacity=".8" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M70 128 L142 128 L160 118 L88 118" fill="#fff" fill-opacity=".35"/>
-      <path d="M92 52 L101 26" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".9"/>
-    </g></svg>`;
+// ---------- Prism Power: the glass prism lights one spectrum band per step of real progress ----------
+function prism(lit = 0, size = "lg", { refract = false } = {}) {
+  const el = h("div", { class: `prism ${size}${refract ? " refract" : ""}`, role: "img", "aria-label": `Prism Power: ${lit} / 5`, style: `--lit:${lit}` });
+  el.innerHTML = prismSVG(lit);
   return el;
 }
+// 3D skill art (local, reusable SVG assets in assets/img)
+const ART = { listening: "listening", speaking: "speaking", comprehension: "comprehension", vocabulary: "vocabulary", grammar: "grammar", "writing-prompt": "writing" };
+const skillArt = (skill, cls = "skill-art") => h("img", { class: cls, src: `assets/img/skill-${ART[skill]}.svg`, alt: "", width: "96", height: "96", decoding: "async" });
+const HOME_HREF = "./" + (PREVIEW ? "?preview=1" : "");
 
 // ---------- Home ----------
 async function home(route) {
@@ -66,15 +56,21 @@ async function home(route) {
   screen(
     route.errors.length ? h("div", { class: "notice", role: "alert" }, "الرابط غير مكتمل أو غير صحيح. اختر مسارك من القائمة أدناه.") : null,
     PREVIEW ? h("div", { class: "notice draft" }, "وضع المعاينة للمراجعين: المسارات المعروضة مسودات غير معتمدة للطلاب.") : null,
-    h("section", { class: "hero" }, prism(5, "lg"), h("div", {},
-      h("h1", { tabindex: "-1", "data-focus": "" }, "جلسات قصيرة تُضيء مهاراتك"),
-      h("p", { class: "lead" }, "اكتشف · تعلّم · العب · أتقِن · تألّق — كل جلسة 3 إلى 5 دقائق تقريبًا، دون تسجيل أو تحميل."),
-      !anyLive && !PREVIEW ? h("p", { class: "small" }, "المسارات قيد المراجعة التربوية، وستفتح هنا فور اعتمادها.") : null)),
+    h("section", { class: "hero home-hero" },
+      h("div", { class: "hero-text" },
+        h("h1", { dir: "ltr", lang: "en", tabindex: "-1", "data-focus": "" }, "Small Steps. Brighter Skills."),
+        h("p", { class: "hero-ar" }, "جلسات قصيرة تُضيء مهاراتك"),
+        h("p", { class: "phases", dir: "ltr", lang: "en" }, ["Discover", "Learn", "Play", "Master", "Shine"].flatMap((w, i) => [i ? h("span", { class: "sep", "aria-hidden": "true" }, " · ") : null, h("span", { class: "ph", style: `--c:${SPECTRUM[i]}` }, w)])),
+        h("p", { class: "hero-note" }, "3–5 دقائق تقريبًا لكل جلسة، دون تسجيل أو تحميل."),
+        !anyLive && !PREVIEW ? h("p", { class: "small" }, "المسارات قيد المراجعة التربوية، وستفتح هنا فور اعتمادها.") : null),
+      prism(5, "lg")),
     h("div", { class: "grid" }, SKILL_IDS.map((s) => h("section", { class: "skill", style: `--skill:${SKILLS[s].color};--tint:${SKILLS[s].tint}` },
-      h("h2", {}, icon(s, "ico skill-ic"), h("span", { class: "names" }, h("span", { dir: "ltr", class: "exp" }, SKILLS[s].exp), h("small", {}, `${SKILLS[s].ar} · `, h("span", { dir: "ltr" }, SKILLS[s].en)))),
+      h("div", { class: "skill-top" }, skillArt(s),
+        h("h2", {}, h("span", { dir: "ltr", lang: "en", class: "exp" }, SKILLS[s].exp), h("small", {}, SKILLS[s].ar))),
       h("div", { class: "grades" }, GRADES.map((g) => {
         const on = live(g, s), draft = !on && PREVIEW && entry(manifest, g, s);
-        return h("a", { class: `grade ${on || draft ? "" : "soon"}`, href: pathLink(g, s) + (PREVIEW ? "&preview=1" : "") }, `G${g}`, h("small", {}, on ? "ابدأ" : draft ? "مسودة" : "قريبًا"));
+        return h("a", { class: `grade ${on || draft ? "" : "soon"}`, href: pathLink(g, s) + (PREVIEW ? "&preview=1" : ""), "aria-label": `${SKILLS[s].exp} · G${g} · ${on ? "ابدأ" : draft ? "مسودة" : "قريبًا"}` },
+          h("span", { class: "g" }, `G${g}`), h("small", {}, on ? "ابدأ" : draft ? "مسودة" : "قريبًا"), h("span", { class: "go", "aria-hidden": "true" }, "▶"));
       }))))),
   );
 }
@@ -93,13 +89,13 @@ async function path(route) {
   } catch { pack = null; }
   const live = pack && !problems.length && approvedIn(manifest, grade, skill) && pack.status === "reviewed";
   const reviewable = pack && !problems.length && PREVIEW;
-  const head = () => h("header", { class: "path-head" }, icon(skill, "ico big"),
+  const head = () => h("header", { class: "path-head" }, skillArt(skill, "head-art"),
     h("div", {}, h("p", { class: "exp", dir: "ltr" }, S.exp), h("p", { class: "sub" }, `${S.ar} · الصف ${grade} · `, h("span", { dir: "ltr" }, `${S.en} · Grade ${grade}`))));
   if (!live && !reviewable) {
     screen(head(), h("div", { class: "card soon-card" }, h("h2", { tabindex: "-1", "data-focus": "" }, "✨ قريبًا"),
       h("p", {}, "هذا المسار قيد الإعداد والمراجعة التربوية. احتفظ بالرابط، وسيعمل تلقائيًا عند اعتماده."),
       problems.length && params.has("debug") ? h("pre", { dir: "ltr" }, problems.join("\n")) : null,
-      h("a", { class: "ghost", href: "./" }, "كل المسارات")));
+      h("a", { class: "ghost", href: HOME_HREF }, "كل المسارات")));
     return;
   }
   const banner = () => (!live ? h("div", { class: "notice draft" }, "معاينة للمراجعة — هذا المسار مسودة غير معتمدة للطلاب بعد.") : null);
@@ -108,40 +104,78 @@ async function path(route) {
   const imp = parseImpact(location.search, grade);
   const progress = () => store.get(key) || {};
 
-  // ----- Path map -----
+  // ----- Navigation: Back / Home everywhere, browser & phone Back included -----
+  // A session is one history entry above the path map. Leaving an unfinished session that has answers asks first;
+  // nothing from it is saved or sent (results are recorded only on Shine).
+  const nav = { inSession: false, dirty: false, finished: false };
+  const exitToMap = () => {
+    nav.dirty = false; stopSpeech();
+    if (nav.inSession && history.state && history.state.pb === "s") { nav.inSession = false; history.back(); }  // popstate → map
+    else { nav.inSession = false; map(); }
+  };
+  const mustAsk = () => nav.inSession && nav.dirty && !nav.finished;
+  const leaveThen = (go) => (mustAsk() ? confirmLeave(go) : go());
+  const goBack = () => (nav.inSession ? leaveThen(exitToMap) : (location.href = HOME_HREF));
+  const goHome = (e) => { if (mustAsk()) { e.preventDefault(); confirmLeave(() => { nav.dirty = false; stopSpeech(); location.href = HOME_HREF; }); } else stopSpeech(); };
+  const navBar = () => h("nav", { class: "nav", "aria-label": "التنقل" },
+    h("button", { type: "button", class: "nav-btn back", onclick: goBack }, h("span", { class: "arr", "aria-hidden": "true" }, "→"), h("span", {}, "رجوع"), h("small", { dir: "ltr", lang: "en" }, "Back")),
+    h("a", { class: "nav-btn home", href: HOME_HREF, onclick: goHome }, h("span", { class: "arr", "aria-hidden": "true" }, "⌂"), h("span", {}, "الرئيسية"), h("small", { dir: "ltr", lang: "en" }, "Home")));
+  const enterSession = () => {
+    if (!nav.inSession) { history.pushState({ pb: "s" }, ""); nav.inSession = true; }
+    nav.dirty = false; nav.finished = false;
+  };
+  window.addEventListener("popstate", () => {
+    if (nav.inSession && mustAsk()) { history.pushState({ pb: "s" }, ""); confirmLeave(exitToMap); return; }  // stay until the student decides
+    nav.inSession = false; nav.dirty = false; stopSpeech(); map();
+  });
+  const DIRTY = ".opt,.chip,.tok,.cat-btns button,.match button,.checks input,textarea,.card.play .primary,.card.learn .primary,.recovery .primary";
+  app.addEventListener("click", (e) => { if (nav.inSession && !nav.finished && e.target.closest(DIRTY) && !e.target.closest(".passage")) nav.dirty = true; }, true);
+  app.addEventListener("input", () => { if (nav.inSession && !nav.finished) nav.dirty = true; }, true);
+
+  // ----- Prism Journey: six crystal stations over Start · Grow · Rise -----
+  const GLYPH = { mastered: "★", self: "✓", supported: "◆", completed: "○" };
   const map = () => {
     const prog = progress(); const rec = recommend(pack, prog);
     const done = pack.sets.filter((s) => ["mastered", "self"].includes((prog[s.id] || {}).best)).length;
     const lit = Math.round((done / pack.sets.length) * 5);
-    const levels = [1, 2, 3].map((lv) => {
+    let n = 0;
+    const stations = [1, 2, 3].flatMap((lv) => {
       const sets = pack.sets.filter((s) => s.level === lv);
-      return h("section", { class: "level" }, h("h3", {}, `${"◆".repeat(lv)} ${sets[0].title.ar} · `, h("span", { dir: "ltr" }, sets[0].title.en)),
-        h("div", { class: "tiles" }, sets.map((s) => {
+      return [h("h3", { class: `leg l${lv}` }, h("span", { class: "leg-dot", "aria-hidden": "true" }, "◆".repeat(lv)), h("span", { dir: "ltr", lang: "en" }, sets[0].title.en), " — ", h("span", {}, sets[0].title.ar)),
+        ...sets.map((s) => {
           const p = prog[s.id] || {}; const st = p.best && STATUS[p.best]; const prod = s.items.some((i) => PRODUCTIVE.includes(i.type));
-          const isRec = rec.set && rec.set.id === s.id;
-          return h("button", { type: "button", class: `tile${isRec ? " rec" : ""}${p.best ? ` st-${p.best}` : ""}`, onclick: () => session(s) },
-            isRec ? h("span", { class: "badge" }, rec.reason === "practice" ? "تدرّب مرة أخرى" : "الجلسة المقترحة") : null,
-            h("span", { class: "t-en", dir: "ltr" }, s.session.en), h("span", { class: "t-ar" }, s.session.ar),
-            h("span", { class: "t-st" }, st ? (st.stars && !prod ? `${"★".repeat(st.stars)}${"☆".repeat(3 - st.stars)} · ${st.ar}` : `✓ ${st.ar}`) : "لم تبدأ بعد"));
-        })));
+          const isRec = rec.set && rec.set.id === s.id; n++;
+          return h("button", { type: "button", class: `tile station l${lv}${isRec ? " rec" : ""}${p.best ? ` st-${p.best}` : ""}`, style: `--n:${n}`, onclick: () => session(s) },
+            h("span", { class: "node", "aria-hidden": "true" }, h("span", { class: "gem" }), h("span", { class: "glyph" }, p.best ? GLYPH[p.best] : String(n))),
+            h("span", { class: "s-text" },
+              isRec ? h("span", { class: "badge" }, rec.reason === "practice" ? "تدرّب مرة أخرى" : "الجلسة المقترحة") : null,
+              h("span", { class: "t-en", dir: "ltr" }, s.session.en), h("span", { class: "t-ar" }, s.session.ar),
+              h("span", { class: "t-st" }, st ? (st.stars && !prod ? `${"★".repeat(st.stars)}${"☆".repeat(3 - st.stars)} · ${st.ar}` : `✓ ${st.ar}`) : "لم تبدأ بعد")));
+        })];
     });
     const allDone = done === pack.sets.length;              // every session mastered or self-reviewed
     const triedAll = !allDone && rec.reason === "complete"; // attempts used up without meeting the criteria
-    screen(head(), banner(),
+    screen(navBar(), head(), banner(),
       h("section", { class: "hero small-hero" }, prism(lit, "md"), h("div", {},
-        h("h2", { tabindex: "-1", "data-focus": "" }, allDone ? "أكملت المسار كله!" : "خريطة المسار"),
+        h("h2", { tabindex: "-1", "data-focus": "" }, allDone ? "أكملت المسار كله!" : h("span", {}, h("span", { dir: "ltr", lang: "en" }, "Prism Journey"), " · رحلة المسار")),
         h("p", {}, `${done} من ${pack.sets.length} جلسات مكتملة · 3 مستويات · كل جلسة 4 أنشطة`),
+        h("p", { class: "power small" }, h("span", { dir: "ltr", lang: "en" }, `Prism Power ${lit}/5`), " · يضيء المنشور مع كل جلسة تتقنها وحدك أو تراجعها ذاتيًا."),
         triedAll ? h("p", { class: "small" }, "جرّبت جميع الجلسات. يمكنك العودة للتدرّب من جديد.") : null,
         rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, `ابدأ: ${rec.set.session.ar} ←`) : null,
         allDone ? h("button", { type: "button", class: "ghost", onclick: () => shareCard({ grade, skill, kind: "path", done }) }, "🏆 بطاقة إتمام المسار") : null)),
+      h("div", { class: "tiles journey", style: `--p:${done / pack.sets.length}` }, stations),
+      h("ul", { class: "legend", "aria-label": "دليل الحالات" },
+        h("li", { class: "lg-rec" }, h("i", { "aria-hidden": "true" }), "الجلسة المقترحة"),
+        h("li", {}, h("b", { "aria-hidden": "true" }, "★"), STATUS.mastered.ar), h("li", {}, h("b", { "aria-hidden": "true" }, "◆"), STATUS.supported.ar),
+        h("li", {}, h("b", { "aria-hidden": "true" }, "○"), STATUS.completed.ar), h("li", {}, h("b", { "aria-hidden": "true" }, "✓"), STATUS.self.ar)),
       h("details", { class: "how" }, h("summary", {}, "كيف أتعلّم في هذا المسار؟"),
         pack.learn.map((c) => h("div", { class: "how-card" }, en(c.en), h("p", {}, c.ar))),
-        h("p", { class: "small" }, "اكتشف ← تعلّم ← العب ← أتقِن ← تألّق. في الأسئلة ذات الإجابة المحددة قد يظهر تلميح ومحاولة أخرى، وفي بعض الأنشطة يظهر تدريب علاجي قصير. في التحدث والكتابة استخدم النموذج وقائمة التحقق الذاتي.")),
-      levels, h("div", { class: "row center" }, h("a", { class: "ghost", href: "./" + (PREVIEW ? "?preview=1" : "") }, "كل المسارات")));
+        h("p", { class: "small" }, "اكتشف ← تعلّم ← العب ← أتقِن ← تألّق. في الأسئلة ذات الإجابة المحددة قد يظهر تلميح ومحاولة أخرى، وفي بعض الأنشطة يظهر تدريب علاجي قصير. في التحدث والكتابة استخدم النموذج وقائمة التحقق الذاتي.")));
   };
 
   // ----- Session: Discover → Learn → Play → Master → Shine -----
   const session = (set) => {
+    enterSession();
     const plan = planSession(pack, set.level, pack.sets.filter((s) => s.level === set.level).indexOf(set));
     const records = []; let discoverOk = null;
     const productive = plan.items.some((p) => PRODUCTIVE.includes(p.item.type));
@@ -151,7 +185,7 @@ async function path(route) {
       return h("ol", { class: "rail", "aria-label": "مراحل الجلسة" }, names.map(([id, ar], i) =>
         h("li", { class: i < idx ? "done" : i === idx ? "on" : "", style: `--c:${SPECTRUM[i]}`, "aria-current": i === idx ? "step" : null }, h("span", { class: "dot" }), h("span", {}, ar))));
     };
-    const top = (phase) => [head(), banner(), rail(phase),
+    const top = (phase) => [navBar(), head(), banner(), rail(phase),
       h("p", { class: "set-title" }, h("span", { class: "lvl" }, `${set.title.ar} · `, h("span", { dir: "ltr" }, set.title.en)), " — ", h("span", {}, set.session.ar), " · ", h("bdi", { dir: "ltr" }, set.session.en))];
 
     let readFallback = false; // a listening text was read (no British voice / no audio) before answering
@@ -249,30 +283,55 @@ async function path(route) {
       const viaText = readFallback && skill === "listening";
       if (viaText && ev.status === "mastered") ev.status = "supported";   // reading the transcript is not independent listening
       const st = STATUS[ev.status];
-      const prog = recordAttempt(progress(), set.id, ev.status); store.set(key, prog);
+      const prog = recordAttempt(progress(), set.id, ev.status); store.set(key, prog); nav.finished = true;
+      const doneNow = pack.sets.filter((s) => ["mastered", "self"].includes((prog[s.id] || {}).best)).length;
+      const litNow = Math.round((doneNow / pack.sets.length) * 5);
+      const earned = !viaText && (ev.status === "mastered" || ev.status === "self");   // only real progress refracts the light
       const rec = recommend(pack, prog);
       const result = { grade, skill, session: set.id, status: ev.status, code: imp.code, attempt: newAttemptId(), ...summarise(records) };
       const msg0 = { mastered: "رائع! أثبتّ الفكرة وحدك في موقف جديد.", supported: "أحسنت! تقدّمت بمساعدة التلميحات. جلسة أخرى تثبّت الفكرة.", completed: "بداية جيدة! كل خطوة صغيرة تقرّبك من الإتقان.", self: "أحسنت! تدرّبت وراجعت نفسك بقائمة التحقق." }[ev.status];
       const msg = viaText ? "أكملت التدرّب بالبديل النصي — تدرّب بمساعدة النص." : msg0;
       const shareBox = h("div", { class: "feedback", "aria-live": "polite" });
       screen(...top("shine"),
-        h("div", { class: "card shine" }, prism(5, "md"),
+        h("div", { class: "card shine" }, prism(litNow, "md", { refract: earned }),
+          h("p", { class: "power small" }, h("span", { dir: "ltr", lang: "en" }, `Prism Power ${litNow}/5`), earned ? " · أضاءت جلستك المنشور." : " · يضيء المنشور حين تتقن الجلسة وحدك أو تراجعها ذاتيًا."),
           h("h2", { tabindex: "-1", "data-focus": "" }, msg),
           viaText ? h("p", { class: "small" }, "تدرّبت بقراءة النص لأن الصوت لم يكن متاحًا؛ هذا تدريب على الفهم، ولا يُعدّ إتقانًا للاستماع. جرّب الجلسة بالصوت حين يتوفر.") : null,
           st.stars && !productive && !viaText ? h("div", { class: "stars", "aria-label": `${st.stars} من 3 نجوم` }, "★".repeat(st.stars) + "☆".repeat(3 - st.stars)) : h("div", { class: "self-badge" }, "✓"),
           viaText ? h("p", { class: "status" }, h("strong", {}, "تدرّب بمساعدة النص")) : h("p", { class: "status" }, h("strong", {}, st.ar), " · ", h("span", { dir: "ltr" }, st.en)),
           productive ? h("p", { class: "small" }, "التحدث والكتابة يعتمدان على مراجعتك الذاتية أو مراجعة معلمك؛ لذلك لا تُمنح نجوم إتقان آلية فيهما.") : null,
-          h("p", { class: "small", dir: "ltr" }, "Small steps. Brighter skills."),
+          h("p", { class: "small", dir: "ltr" }, "Small Steps. Brighter Skills."),
           h("div", { class: "row center" },
             rec.set ? h("button", { type: "button", class: "primary", onclick: () => session(rec.set) }, rec.set.id === set.id ? "أعد الجلسة ←" : `الجلسة التالية: ${rec.set.session.ar} ←`) : null,
-            h("button", { type: "button", class: "ghost", onclick: map }, "خريطة المسار"))),
+            h("button", { type: "button", class: "ghost", onclick: exitToMap }, "خريطة المسار"))),
         returnPanel(result, st, set, shareBox));
     };
     itemScreen(0, "discover", learn);
   };
   const direct = imp.session && pack.sets.find((s) => s.id === imp.session);
-  if (direct) session(direct); else map();
+  if (direct) session(direct); else map();   // a direct link still gets Back → path map (session = one entry above it)
 }
+
+// ---------- Leave-session confirmation (unfinished session with answers) ----------
+function confirmLeave(onLeave) {
+  if (document.querySelector("dialog.leave")) return;
+  const keep = h("button", { type: "button", class: "primary" }, "Keep learning — متابعة التعلّم");
+  const leave = h("button", { type: "button", class: "ghost" }, "Leave session — مغادرة الجلسة");
+  const d = h("dialog", { class: "leave", "aria-labelledby": "leave-t", "aria-describedby": "leave-d" },
+    h("div", { class: "leave-prism", "aria-hidden": "true" }),
+    h("h2", { id: "leave-t" }, h("span", { dir: "ltr", lang: "en" }, "Leave this session?"), h("span", { class: "ar" }, "هل تريد مغادرة الجلسة؟")),
+    h("div", { id: "leave-d" }, h("p", { dir: "ltr", lang: "en" }, "Your answers in this unfinished session will not be saved."), h("p", {}, "لن تُحفظ إجابات الجلسة غير المكتملة.")),
+    h("div", { class: "row center" }, keep, leave));
+  d.querySelector(".leave-prism").innerHTML = prismSVG(3);
+  const close = () => { try { d.close(); } catch { /* not open */ } d.remove(); };
+  keep.addEventListener("click", close);
+  leave.addEventListener("click", () => { close(); onLeave(); });
+  d.addEventListener("cancel", (e) => { e.preventDefault(); close(); });   // Esc = keep learning
+  document.body.append(d);
+  if (typeof d.showModal === "function") { d.showModal(); keep.focus(); }
+  else { d.remove(); if (window.confirm("Leave this session? — هل تريد مغادرة الجلسة؟\nلن تُحفظ إجابات الجلسة غير المكتملة.")) onLeave(); }
+}
+window.addEventListener("pagehide", stopSpeech);
 
 // ---------- Prism Impact return panel: details, card, and the message for the teacher ----------
 function returnPanel(r, st, set, box) {

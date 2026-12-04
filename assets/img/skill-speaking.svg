@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Speak with Confidence">
+<defs>
+<radialGradient id="head" cx=".32" cy=".25" r=".95"><stop offset="0" stop-color="#E4D2FF"/><stop offset=".35" stop-color="#9B66F5"/><stop offset=".8" stop-color="#5A22B8"/><stop offset="1" stop-color="#3B1580"/></radialGradient>
+<linearGradient id="ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4A1C9A"/><stop offset=".5" stop-color="#B58CFF"/><stop offset="1" stop-color="#4A1C9A"/></linearGradient>
+<linearGradient id="stand" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3B1580"/><stop offset=".5" stop-color="#9F7AE8"/><stop offset="1" stop-color="#3B1580"/></linearGradient>
+<linearGradient id="arc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E86BD0"/><stop offset="1" stop-color="#8E5CF0"/></linearGradient>
+<radialGradient id="sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3B1580" stop-opacity=".35"/><stop offset="1" stop-color="#3B1580" stop-opacity="0"/></radialGradient>
+<clipPath id="cap"><rect x="42" y="10" width="44" height="62" rx="22"/></clipPath>
+</defs>
+<ellipse cx="64" cy="116" rx="34" ry="6" fill="url(#sh)"/>
+<g fill="none" stroke="url(#arc)" stroke-linecap="round" stroke-width="4">
+<path d="M28 30c-7 9-7 25 0 34" opacity=".9"/><path d="M18 22c-11 14-11 36 0 50" opacity=".55"/>
+<path d="M100 30c7 9 7 25 0 34" opacity=".9"/><path d="M110 22c11 14 11 36 0 50" opacity=".55"/>
+</g>
+<path d="M34 54a30 30 0 0 0 60 0" fill="none" stroke="url(#stand)" stroke-width="6" stroke-linecap="round"/>
+<rect x="60" y="83" width="8" height="18" rx="3" fill="url(#stand)"/>
+<ellipse cx="64" cy="106" rx="22" ry="6.5" fill="#3B1580"/><ellipse cx="64" cy="104" rx="22" ry="6" fill="url(#stand)"/>
+<rect x="42" y="10" width="44" height="62" rx="22" fill="url(#head)"/>
+<g clip-path="url(#cap)" stroke="#2A0E5E" stroke-width="2.4" opacity=".55">
+<path d="M40 22h48M40 29h48M40 36h48M40 43h48"/><path d="M51 8v40M58 8v40M65 8v40M72 8v40M79 8v40" opacity=".6"/>
+</g>
+<rect x="40" y="48" width="48" height="7" rx="3.5" fill="url(#ring)"/>
+<path d="M50 20c2-5 6-7 10-7" stroke="#fff" stroke-width="3.5" stroke-linecap="round" fill="none" opacity=".85"/>
+</svg>
