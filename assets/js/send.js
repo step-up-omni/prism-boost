@@ -20,16 +20,9 @@ import { SKILL_IDS } from "./config.js";
 import { SESSION_IDS, CODE_RE, FILE_KEY_RE } from "./impact.js";
 
 export const SEND_VERSION = "1";
-// main skill + the part of it the plan trains (Reading and Writing have two parts each in Skill Prism)
-const NAMES = {
-  listening: { en: "Listening", ar: "الاستماع" },
-  speaking: { en: "Speaking", ar: "التحدث" },
-  comprehension: { en: "Reading: Comprehension", ar: "القراءة: الفهم القرائي", plan: "القراءة (الفهم القرائي)" },
-  vocabulary: { en: "Reading: Vocabulary", ar: "القراءة: المفردات", plan: "القراءة (المفردات)" },
-  grammar: { en: "Writing: Grammar", ar: "الكتابة: القواعد", plan: "الكتابة (القواعد)" },
-  "writing-prompt": { en: "Writing", ar: "الكتابة" },
-};
 const MAIN = { listening: "L", speaking: "S", comprehension: "R", vocabulary: "R", grammar: "W", "writing-prompt": "W" };
+// the message names the main skill only (one plan per main skill); the link itself carries the exact part trained
+const MAIN_NAME = { L: { en: "Listening", ar: "الاستماع" }, S: { en: "Speaking", ar: "التحدث" }, R: { en: "Reading", ar: "القراءة" }, W: { en: "Writing", ar: "الكتابة" } };
 
 export function parseSend(hash) {
   const h = String(hash || "").replace(/^#/, "");
@@ -61,18 +54,16 @@ export function trainingLink(base, d, it) {
 }
 
 export function buildMessage(base, d) {
+  const many = d.items.length > 1;
   const L = [];
   L.push("السلام عليكم ورحمة الله وبركاته", "");
-  L.push("Prism Boost | الدعم المهاري", "");
-  L.push("عزيزي الطالب،");
-  L.push("حرصًا على تطوير مهاراتك في اللغة الإنجليزية، أُعدّت لك خطة تدريبية تساعدك على تحسين مستواك وتحقيق تقدّم أفضل.", "");
-  L.push("المهارات المستهدفة:");
-  for (const it of d.items) L.push(`• ${NAMES[it.skill].en} – ${NAMES[it.skill].ar}`);
-  L.push("");
-  L.push(d.items.length > 1 ? "يمكنك البدء بالتدريب من خلال الروابط التالية:" : "يمكنك البدء بالتدريب من خلال الرابط التالي:");
-  for (const it of d.items) L.push(`خطة ${NAMES[it.skill].plan || NAMES[it.skill].ar}:`, trainingLink(base, d, it));
-  L.push("");
-  L.push("نتمنى لك دوام التوفيق والتميز.", "");
+  L.push("Prism Boost | تعزيز المهارات", "");
+  L.push(many ? "حرصًا على تطوير مهارات الطالب في اللغة الإنجليزية، نرجو تشجيعه على إكمال التدريبات التالية:"
+              : "حرصًا على تطوير مهارات الطالب في اللغة الإنجليزية، نرجو تشجيعه على إكمال التدريب التالي:", "");
+  // one block per skill, most needed first; the link sits directly under its skill
+  for (const it of d.items) { const m = MAIN_NAME[MAIN[it.skill]]; L.push(`${m.en} | ${m.ar}`, trainingLink(base, d, it), ""); }
+  L.push(many ? "يرجى إرسال نتيجة كل تدريب بعد إكماله." : "يرجى إرسال نتيجة التدريب بعد إكماله.", "");
+  L.push("مع تمنياتنا بدوام التوفيق والتميز.", "");
   L.push("Learn · Play · Shine");
   L.push("قسم اللغة الإنجليزية");
   return L.join("\n");

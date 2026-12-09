@@ -95,13 +95,12 @@ export function adviceAr(f) {
     completed: "راجع الدرس مرة أخرى، وسيقترح عليك معلمك تدريبًا أبسط أو يساعدك مباشرة." }[f.status];
 }
 
-// One line on purpose: pasting a single line into one Excel cell never spills into the rows below.
+// One line on purpose: pasting a single line into one Excel cell never spills into the rows below. Short for the teacher:
+// skill · session · result; everything else (grade, code, final activity, file key) is in the data line after «‖».
+const SKILL_MSG = { listening: "Listening | الاستماع", speaking: "Speaking | التحدث", comprehension: "Reading | القراءة (الفهم)",
+  vocabulary: "Reading | القراءة (المفردات)", grammar: "Writing | الكتابة (القواعد)", "writing-prompt": "Writing | الكتابة" };
 export function message(f, statusAr) {
-  const skill = { listening: "Listening", speaking: "Speaking", comprehension: "Comprehension", vocabulary: "Vocabulary", grammar: "Grammar", "writing-prompt": "Writing Prompt" }[f.skill];
-  const parts = [`Prism Boost ✦ نتيجة جلسة`, `الصف ${f.grade}`, skill, sessionLabel(f.session), statusAr];
-  if (f.objective) parts.push(`صحيحة دون مساعدة ${f.independent} من ${f.objective}`, `بعد مساعدة ${f.helped}`);
-  if (f.recoveryNeeded) parts.push(`أنشطة علاجية مكتملة ${f.recoveryDone} من ${f.recoveryNeeded}`);
-  parts.push(`الختامي: ${finalAr(f.final)}`);
-  parts.push(f.code ? `رمز المتابعة ${f.code}` : "دون رمز متابعة");
+  const parts = [`Prism Boost ✦ نتيجة تدريب`, SKILL_MSG[f.skill], sessionLabel(f.session), statusAr];
+  if (f.objective) parts.push(`صحيحة دون مساعدة ${f.independent} من ${f.objective}`);
   return parts.join(" · ") + " ‖ " + dataLine(f);
 }
